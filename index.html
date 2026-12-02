@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学英语四级 · 学习资料站</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --ink-soft:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+    --tint:#f5f8fc;
+    --tint-warm:#fbf6f2;
+    --ok:#2f7a54;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;
+    color:var(--ink);
+    line-height:1.65;
+    padding:28px 16px 56px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:980px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);
+    overflow:hidden;
+  }
+  /* ---------- 页眉 ---------- */
+  .hero{
+    padding:38px 44px 32px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"CET";
+    position:absolute;
+    right:18px;
+    top:-30px;
+    font-family:Georgia,serif;
+    font-size:168px;
+    font-weight:700;
+    letter-spacing:-6px;
+    color:rgba(255,255,255,.06);
+    line-height:1;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.3em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,.7);
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:30px;
+    font-weight:700;
+    letter-spacing:.5px;
+    margin-bottom:10px;
+    position:relative;
+  }
+  .hero p{
+    font-size:14.5px;
+    color:rgba(255,255,255,.82);
+    max-width:620px;
+    position:relative;
+  }
+  .hero .meta{
+    margin-top:18px;
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    position:relative;
+  }
+  .tag{
+    font-size:12px;
+    padding:4px 11px;
+    border-radius:999px;
+    background:rgba(255,255,255,.13);
+    border:1px solid rgba(255,255,255,.22);
+    color:rgba(255,255,255,.9);
+  }
+  /* ---------- 主体 ---------- */
+  .body{padding:34px 44px 44px;}
+  .group{margin-bottom:34px;}
+  .group:last-child{margin-bottom:0;}
+  .group-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding-bottom:9px;
+    border-bottom:2px solid var(--line);
+    margin-bottom:16px;
+  }
+  .group-head h2{
+    font-size:17px;
+    font-weight:700;
+    color:var(--brand-deep);
+    letter-spacing:.5px;
+  }
+  .group-head .no{
+    font-size:12px;
+    color:var(--accent);
+    font-weight:700;
+    letter-spacing:.12em;
+  }
+  .group-head .cnt{
+    margin-left:auto;
+    font-size:12px;
+    color:var(--ink-soft);
+  }
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:14px;
+  }
+  a.card{
+    display:block;
+    text-decoration:none;
+    color:inherit;
+    background:var(--tint);
+    border:1px solid var(--line);
+    border-left:3px solid var(--brand);
+    border-radius:8px;
+    padding:15px 17px;
+    transition:.18s;
+  }
+  a.card:hover{
+    background:#fff;
+    border-left-color:var(--accent);
+    box-shadow:0 6px 18px rgba(18,49,79,.1);
+    transform:translateY(-2px);
+  }
+  a.card h3{
+    font-size:14.5px;
+    font-weight:700;
+    color:var(--brand-deep);
+    margin-bottom:5px;
+  }
+  a.card p{
+    font-size:12.8px;
+    color:var(--ink-soft);
+    line-height:1.55;
+  }
+  .card .go{
+    display:inline-block;
+    margin-top:8px;
+    font-size:12px;
+    color:var(--accent);
+    font-weight:700;
+  }
+  /* ---------- 页脚 ---------- */
+  footer{
+    padding:20px 44px 26px;
+    border-top:1px solid var(--line);
+    background:var(--tint-warm);
+    font-size:12.5px;
+    color:var(--ink-soft);
+    display:flex;
+    justify-content:space-between;
+    gap:14px;
+    flex-wrap:wrap;
+  }
+  footer b{color:var(--brand-deep);}
+  @media (max-width:720px){
+    body{padding:14px 10px 32px;}
+    .hero{padding:28px 22px 24px;}
+    .hero h1{font-size:23px;}
+    .hero::after{font-size:110px;}
+    .body{padding:24px 22px 32px;}
+    .cards{grid-template-columns:1fr;}
+    footer{padding:16px 22px 20px;}
+  }
+  /* ---------- 打印 ---------- */
+  @media print{
+    body{background:#fff;padding:0;}
+    .sheet{box-shadow:none;border-radius:0;max-width:none;}
+    .hero{padding:20px 0 16px;background:#fff;color:#000;border-bottom:2px solid #000;}
+    .hero::after{display:none;}
+    .kicker{color:#555;}
+    .hero h1{color:#000;font-size:20px;}
+    .hero p{color:#333;}
+    .hero .meta{display:none;}
+    .body{padding:18px 0;}
+    a.card{break-inside:avoid;border-left-color:#333;background:#fff;}
+    a.card .go{display:none;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header class="hero">
+    <div class="kicker">College English Test · Band 4</div>
+    <h1>大学英语四级 · 学习资料站</h1>
+    <p>把四级真题精析、句型结构与语法专题整理成可离线打开、可打印的网页资料，按主题分类索引，方便随查随看。</p>
+    <div class="meta">
+      <span class="tag">8 份资料</span>
+      <span class="tag">4 个专题分类</span>
+      <span class="tag">纯静态 · 无需联网</span>
+      <span class="tag">支持 A4 打印</span>
+    </div>
+  </header>
+
+  <main class="body">
+
+    <section class="group">
+      <div class="group-head">
+        <span class="no">01</span>
+        <h2>真题精析</h2>
+        <span class="cnt">1 份</span>
+      </div>
+      <div class="cards">
+        <a class="card" href="2026年6月四级阅读逐句精析.html">
+          <h3>2026 年 6 月四级阅读逐句精析</h3>
+          <p>三套真题共 12 篇文章、292 个句子，逐句标注时态与句子成分，配中文翻译与考点提示。</p>
+          <span class="go">打开 →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="group">
+      <div class="group-head">
+        <span class="no">02</span>
+        <h2>句型系列</h2>
+        <span class="cnt">4 份</span>
+      </div>
+      <div class="cards">
+        <a class="card" href="四级句型-01-按结构-七种基本句型.html">
+          <h3>句型 01 · 按结构：七种基本句型</h3>
+          <p>从 SV、SVO 到 SVOC、SVOO，用公式化方式拆解句子骨架，配四级实例。</p>
+          <span class="go">打开 →</span>
+        </a>
+        <a class="card" href="四级句型-02-按用途-四大句类.html">
+          <h3>句型 02 · 按用途：四大句类</h3>
+          <p>陈述句、疑问句、祈使句、感叹句的判定与语序变化，含疑问句转换规则。</p>
+          <span class="go">打开 →</span>
+        </a>
+        <a class="card" href="四级句型-03-按复杂度-简单并列复合.html">
+          <h3>句型 03 · 按复杂度：简单 / 并列 / 复合</h3>
+          <p>辨析简单句、并列句与复合句，掌握连词、关系词与从句的连接方式。</p>
+          <span class="go">打开 →</span>
+        </a>
+        <a class="card" href="四级句型-04-特殊句型-九大结构.html">
+          <h3>句型 04 · 特殊句型：九大结构</h3>
+          <p>强调句、倒装句、省略句、there be 等九类特殊结构，集中攻克高频考点。</p>
+          <span class="go">打开 →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="group">
+      <div class="group-head">
+        <span class="no">03</span>
+        <h2>语法专题</h2>
+        <span class="cnt">2 份</span>
+      </div>
+      <div class="cards">
+        <a class="card" href="四级语法-一般疑问句考点全解.html">
+          <h3>一般疑问句考点全解</h3>
+          <p>be 动词与助动词提前、语序还原、回答方式，以及四级阅读中的疑问句理解。</p>
+          <span class="go">打开 →</span>
+        </a>
+        <a class="card" href="四级语法-祈使句考点全解.html">
+          <h3>祈使句考点全解</h3>
+          <p>定义特征、基本句型、Let 句型、and/or 结构、反意疑问与常见易错点。</p>
+          <span class="go">打开 →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="group">
+      <div class="group-head">
+        <span class="no">04</span>
+        <h2>词汇工具</h2>
+        <span class="cnt">1 份</span>
+      </div>
+      <div class="cards">
+        <a class="card" href="四级高频前缀速查表.html">
+          <h3>四级高频前缀速查表</h3>
+          <p>按语义归类常见前缀及例词，用于快速推测生词含义、扩充词汇量。</p>
+          <span class="go">打开 →</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span><b>大学英语四级学习资料站</b> · 纯静态 HTML，可直接离线打开或在线访问</span>
+    <span>个人学习资料，仅供学习交流</span>
+  </footer>
+</div>
+</body>
+</html>

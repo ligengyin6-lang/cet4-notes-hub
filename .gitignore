@@ -1,0 +1,14 @@
+# 排除真题 PDF（体积大，且不在本仓库发布范围）
+*.pdf
+
+# 排除临时压缩包与分享包
+*.zip
+.trae-html-share-packages/
+.screenshots/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

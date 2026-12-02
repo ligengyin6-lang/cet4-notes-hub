@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学英语四级 · 句型专题 03：按复杂度分 · 简单句 / 并列句 / 复合句</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --ink-soft:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+    --tint:#f5f8fc;
+    --tint-warm:#fbf6f2;
+    --ok:#2f7a54;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;
+    color:var(--ink);
+    line-height:1.6;
+    padding:28px 16px 56px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:960px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);
+    overflow:hidden;
+  }
+
+  .hero{
+    padding:34px 44px 28px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"&";
+    position:absolute;
+    right:34px;
+    top:-30px;
+    font-family:Georgia,serif;
+    font-size:190px;
+    font-weight:700;
+    color:rgba(255,255,255,.055);
+    line-height:1;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:#9fc3e0;
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:.02em;
+    line-height:1.3;
+  }
+  .hero h1 span{color:#ffb98a;}
+  .hero p{
+    margin-top:9px;
+    font-size:13.5px;
+    color:#c9dceb;
+    max-width:690px;
+  }
+  .stats{
+    display:flex;
+    gap:26px;
+    margin-top:20px;
+    flex-wrap:wrap;
+  }
+  .stat b{
+    display:block;
+    font-size:22px;
+    font-family:Georgia,serif;
+    color:#ffd0ae;
+    line-height:1.2;
+  }
+  .stat span{font-size:11.5px;color:#a9c4da;letter-spacing:.06em;}
+
+  .nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    padding:12px 44px;
+    background:#eef4f9;
+    border-bottom:1px solid var(--line);
+  }
+  .nav a{
+    font-size:12px;
+    padding:6px 12px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:#fff;
+    color:var(--brand-deep);
+    text-decoration:none;
+    letter-spacing:.02em;
+    transition:border-color .15s,background .15s;
+  }
+  .nav a:hover{border-color:var(--brand);}
+  .nav a.active{
+    background:var(--brand);
+    border-color:var(--brand);
+    color:#fff;
+    font-weight:700;
+  }
+
+  .howto{
+    display:flex;
+    gap:14px;
+    padding:16px 44px;
+    background:var(--tint-warm);
+    border-bottom:1px solid var(--line);
+    font-size:12.5px;
+    color:#6b5142;
+  }
+  .howto .tag{
+    flex:none;
+    font-weight:700;
+    color:var(--accent);
+    letter-spacing:.04em;
+  }
+  .howto b{color:#8f4426;}
+
+  .group{padding:26px 44px 4px;}
+  .group:last-of-type{padding-bottom:22px;}
+  .group-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding-bottom:9px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--brand);
+  }
+  .group-head .no{
+    font-family:Georgia,serif;
+    font-size:12px;
+    font-weight:700;
+    color:#fff;
+    background:var(--brand);
+    width:22px;height:22px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex:none;
+    transform:translateY(-1px);
+  }
+  .group-head h2{
+    font-size:16.5px;
+    font-weight:700;
+    letter-spacing:.04em;
+  }
+  .group-head .en{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#93a7bb;
+  }
+  .group-head .note{
+    margin-left:auto;
+    font-size:11.5px;
+    color:var(--ink-soft);
+    font-weight:400;
+  }
+
+  .lead{
+    font-size:13px;
+    color:#40536a;
+    margin-bottom:14px;
+  }
+  .lead b{color:var(--brand-deep);}
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    margin-bottom:14px;
+  }
+  .card{
+    background:var(--tint);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 13px;
+  }
+  .card .c-no{
+    font-family:Georgia,serif;
+    font-size:11px;
+    color:#fff;
+    background:#5b7f9e;
+    width:18px;height:18px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:7px;
+  }
+  .card h3{font-size:13px;margin-bottom:4px;letter-spacing:.02em;}
+  .card p{font-size:11.5px;color:var(--ink-soft);line-height:1.65;}
+  .card .e{
+    display:block;
+    margin-top:6px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:12.5px;
+    font-style:italic;
+    color:var(--brand-deep);
+  }
+
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    margin-bottom:6px;
+  }
+  thead th{
+    text-align:left;
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    font-weight:600;
+    padding:0 10px 6px;
+    border-bottom:1px solid var(--line);
+  }
+  tbody tr{border-bottom:1px solid #eef3f8;}
+  tbody tr:nth-child(even){background:#fafcfe;}
+  tbody td{
+    padding:9px 10px;
+    vertical-align:top;
+  }
+  .col-no{width:34px;color:#9fb0c0;font-family:Georgia,serif;}
+  .col-pat{width:176px;}
+  .col-use{width:112px;color:var(--brand-deep);font-weight:600;}
+  .col-type{width:96px;color:var(--brand-deep);font-weight:600;}
+  .pat{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:13px;
+    color:var(--brand-deep);
+    font-weight:700;
+  }
+  .pat .opt{font-style:italic;font-weight:400;color:#7d8fa2;}
+  .eg{color:#33475b;line-height:1.85;}
+  .eg b{font-weight:700;color:var(--ink);font-family:Georgia,"Times New Roman",serif;}
+  .eg .zh{color:#7d8fa2;font-size:12px;}
+  .eg i{color:#c0cbd7;font-style:normal;padding:0 3px;}
+  .eg.wrong b{color:#b03a2e;}
+  .eg.right b{color:var(--ok);}
+  .eg .hl{background:#fdf0e8;padding:0 2px;border-radius:2px;}
+  .tagx{
+    display:inline-block;
+    font-size:10px;
+    letter-spacing:.08em;
+    padding:0 5px;
+    border-radius:3px;
+    margin-right:4px;
+    vertical-align:1px;
+  }
+  .tagx.bad{background:#fbe9e7;color:#b03a2e;}
+  .tagx.good{background:#e6f3ec;color:var(--ok);}
+
+  .formula{
+    background:var(--tint);
+    border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0;
+    padding:13px 18px;
+    margin-bottom:12px;
+  }
+  .formula .lab{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    margin-bottom:5px;
+  }
+  .formula .f{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:14px;
+    color:var(--brand-deep);
+    line-height:1.95;
+  }
+  .formula .f em{font-style:italic;color:var(--accent);font-weight:700;}
+  .formula .f .zh{font-family:"Microsoft YaHei",sans-serif;font-size:12px;color:#7d8fa2;font-style:normal;}
+  .formula.alt{border-left-color:var(--accent);background:var(--tint-warm);}
+
+  .mnemonic{
+    display:flex;
+    gap:14px;
+    align-items:flex-start;
+    background:var(--brand-deep);
+    color:#dbe9f5;
+    border-radius:10px;
+    padding:16px 20px;
+    margin-bottom:16px;
+  }
+  .mnemonic .k{
+    flex:none;
+    font-size:10.5px;
+    letter-spacing:.18em;
+    color:#8fb4d1;
+    text-transform:uppercase;
+    padding-top:3px;
+  }
+  .mnemonic .v{font-size:13.5px;line-height:1.9;}
+  .mnemonic em{color:#ffb98a;font-style:normal;font-weight:700;}
+
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-bottom:16px;
+  }
+  .step{
+    position:relative;
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:13px 15px 13px 42px;
+    background:var(--tint);
+  }
+  .step .n{
+    position:absolute;
+    left:12px;top:14px;
+    width:20px;height:20px;
+    border-radius:50%;
+    background:var(--brand);
+    color:#fff;
+    font-family:Georgia,serif;
+    font-size:11px;
+    font-weight:700;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .step h4{font-size:12.5px;margin-bottom:3px;}
+  .step p{font-size:11.5px;color:var(--ink-soft);line-height:1.6;}
+
+  .vs{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-bottom:12px;
+  }
+  .vs .box{
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 14px;
+    background:#fff;
+  }
+  .vs .box .t{
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    margin-bottom:6px;
+    font-weight:700;
+  }
+  .vs .box.bad{border-color:#f0cfc9;background:#fdf7f6;}
+  .vs .box.bad .t{color:#b03a2e;}
+  .vs .box.good{border-color:#cbe5d8;background:#f5fbf8;}
+  .vs .box.good .t{color:var(--ok);}
+  .vs .box p{font-size:12.5px;color:#40536a;line-height:1.75;}
+  .vs .box .en{font-family:Georgia,"Times New Roman",serif;font-size:13px;color:var(--ink);}
+
+  .warn{
+    display:flex;
+    gap:10px;
+    background:#fdf7f6;
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    padding:11px 16px;
+    margin-bottom:12px;
+    font-size:12.5px;
+    color:#6b4a3d;
+  }
+  .warn b{color:#8f4426;}
+
+  .signs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:4px 0 16px;
+  }
+  .sign{
+    display:inline-flex;
+    align-items:baseline;
+    gap:6px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+    font-size:12px;
+    color:#40536a;
+  }
+  .sign b{
+    font-family:Georgia,"Times New Roman",serif;
+    color:var(--brand-deep);
+    font-size:12.5px;
+  }
+
+  /* 长句拆解 */
+  .parse{
+    background:var(--tint);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:16px 18px;
+    margin-bottom:14px;
+  }
+  .parse .sent{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:14px;
+    line-height:2.15;
+    color:var(--brand-deep);
+  }
+  .parse .sent .m{background:#e3f0da;padding:1px 3px;border-radius:3px;}
+  .parse .sent .s1{background:#fdf0e8;padding:1px 3px;border-radius:3px;}
+  .parse .sent .s2{background:#e8eefb;padding:1px 3px;border-radius:3px;}
+  .parse .sent .s3{background:#f3e8f7;padding:1px 3px;border-radius:3px;}
+  .parse .legend{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+    margin-top:12px;
+    padding-top:10px;
+    border-top:1px solid var(--line);
+    font-size:11.5px;
+    color:var(--ink-soft);
+  }
+  .parse .legend span{display:inline-flex;align-items:center;gap:5px;}
+  .parse .legend i{width:10px;height:10px;border-radius:3px;display:inline-block;}
+
+  .tips{
+    margin:6px 44px 0;
+    padding:18px 22px;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    font-size:12.5px;
+  }
+  .tips h3{
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+    margin-bottom:9px;
+    text-transform:uppercase;
+  }
+  .tips ul{list-style:none;}
+  .tips li{
+    position:relative;
+    padding-left:15px;
+    margin-bottom:6px;
+    color:#40536a;
+  }
+  .tips li::before{
+    content:"";
+    position:absolute;
+    left:0;top:9px;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:#9db3c8;
+  }
+  .tips b{color:var(--brand-deep);}
+  .tips .en{font-family:Georgia,"Times New Roman",serif;}
+  .foot{
+    padding:20px 44px 26px;
+    font-size:11px;
+    color:#9fb0c0;
+    display:flex;
+    justify-content:space-between;
+    letter-spacing:.05em;
+  }
+
+  @media (max-width:720px){
+    .cards{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr 1fr;}
+    .vs{grid-template-columns:1fr;}
+    .hero,.howto,.group,.tips,.foot,.nav{padding-left:20px;padding-right:20px;}
+    .group-head{flex-wrap:wrap;}
+    .group-head .note{margin-left:0;width:100%;}
+    table{font-size:12px;}
+    .col-pat,.col-use,.col-type{width:auto;}
+    .foot{flex-direction:column;gap:5px;}
+  }
+
+  @page{size:A4;margin:12mm 10mm;}
+  @media print{
+    body{background:#fff;padding:0;font-size:11.5px;}
+    .sheet{box-shadow:none;border-radius:0;max-width:none;}
+    .nav{display:none;}
+    .hero{padding:20px 22px 16px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .hero::after{display:none;}
+    .hero h1{font-size:21px;}
+    .hero p{font-size:11px;}
+    .howto,.group,.tips,.foot{padding-left:22px;padding-right:22px;}
+    .group{padding-top:14px;break-inside:avoid;}
+    .group-head{break-after:avoid;}
+    table{font-size:10.5px;}
+    thead{display:table-header-group;}
+    tr{break-inside:avoid;}
+    tbody td{padding:5px 8px;}
+    .eg{line-height:1.6;}
+    .cards{grid-template-columns:repeat(3,1fr);}
+    .card,.formula,.tips,.signs,.mnemonic,.step,.vs .box,.warn,.parse{break-inside:avoid;}
+    .group-head .no,.pat,.tagx,.sign,.card,.mnemonic,.step .n,.parse .sent .m,.parse .sent .s1,.parse .sent .s2,.parse .sent .s3{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="hero">
+    <div class="kicker">CET-4 · Sentence Patterns 03</div>
+    <h1>按复杂度分 · <span>简单句 / 并列句 / 复合句</span></h1>
+    <p>一个句子能有多复杂，取决于它"装"了几个主谓结构、这些结构之间是什么关系。看懂这层关系，四级阅读里最长的句子也能一刀切开。</p>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>大类</span></div>
+      <div class="stat"><b>3</b><span>种从句</span></div>
+      <div class="stat"><b>9</b><span>类状语从句</span></div>
+      <div class="stat"><b>80+</b><span>典型例句</span></div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <a href="四级句型-01-按结构-七种基本句型.html">01 按结构 · 七种句型</a>
+    <a href="四级句型-02-按用途-四大句类.html">02 按用途 · 四大句类</a>
+    <a class="active" href="四级句型-03-按复杂度-简单并列复合.html">03 按复杂度 · 三类组合</a>
+    <a href="四级句型-04-特殊句型-九大结构.html">04 特殊句型 · 九大结构</a>
+  </nav>
+
+  <div class="howto">
+    <span class="tag">读法</span>
+    <span>先练"数主谓"这一步，它能解决 80% 的判断题；再分头看并列连词表、三大从句的引导词表；最后用<b>长句拆解示例</b>把方法串起来。</span>
+  </div>
+
+  <!-- 一 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">1</span>
+      <h2>先学一招：数主谓结构</h2>
+      <span class="en">Count the Clauses</span>
+      <span class="note">句子复杂度的唯一判断标准</span>
+    </div>
+    <p class="lead"><b>句子长 ≠ 句子复杂。</b>长度取决于修饰语多少，复杂度只看<b>主谓结构的数量与关系</b>。</p>
+    <div class="mnemonic">
+      <span class="k">判断口诀</span>
+      <span class="v">数一数有几个"<em>主语 + 谓语</em>"：<em>1 个</em> → 简单句；<em>多个且并列</em> → 并列句；<em>有主有从</em> → 复合句。</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-type">类型</th><th class="col-pat">特征</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-type">简单句</td>
+          <td class="pat">1 个主谓结构</td>
+          <td class="eg"><b>He got up early.</b><span class="zh"> 他起得早。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">并列句</td>
+          <td class="pat">2 个以上主谓结构，用并列连词连接，地位平等</td>
+          <td class="eg"><b>He got up early, and he caught the bus.</b><span class="zh"> 他起得早，赶上了公交。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">复合句</td>
+          <td class="pat">1 个主句 + 1 个以上从句，主从分明</td>
+          <td class="eg"><b>He got up early because he wanted to catch the bus.</b><span class="zh"> 他早起是因为想赶上公交。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">混合句</td>
+          <td class="pat">并列 + 复合套在一起</td>
+          <td class="eg"><b>He got up early, and he caught the bus that goes downtown.</b><span class="zh"> 他早起，坐上了开往市区的那班车。</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>注意标点：</b>两个主谓结构并列时，中间<b>必须有连词</b>。只有逗号没有连词的写法（逗号粘连）在英语里是语法错误，四级写作会被扣分。</span>
+    </div>
+  </section>
+
+  <!-- 二 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">2</span>
+      <h2>简单句：一个主谓，但可以"不简单"</h2>
+      <span class="en">Simple Sentences</span>
+      <span class="note">并列主语 / 并列谓语都算简单句</span>
+    </div>
+    <p class="lead">简单句<b>只有一个主谓结构</b>，但主语或谓语可以是"并列"的，所以它照样能写得很长。</p>
+    <table>
+      <thead><tr><th class="col-pat">类型</th><th class="col-use">结构</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">基本简单句</td>
+          <td class="col-use">主 + 谓</td>
+          <td class="eg"><b>Birds sing.</b></td>
+        </tr>
+        <tr>
+          <td class="pat">并列主语</td>
+          <td class="col-use">A and B + 谓</td>
+          <td class="eg"><b>Tom and Mary are singing.</b><span class="zh"> 汤姆和玛丽在唱歌。（仍然只有一个谓语）</span></td>
+        </tr>
+        <tr>
+          <td class="pat">并列谓语</td>
+          <td class="col-use">主 + 谓1 and 谓2</td>
+          <td class="eg"><b>He got up and went out.</b><span class="zh"> 他起床后出去了。（共用一个主语）</span></td>
+        </tr>
+        <tr>
+          <td class="pat">带长修饰语</td>
+          <td class="col-use">主 + 谓 + 多个短语</td>
+          <td class="eg"><b>The man in the blue coat with a newspaper under his arm walked slowly into the hall.</b><span class="zh"> 穿蓝外套、腋下夹报纸的男人慢慢走进大厅。（只有一个谓语 walked）</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="formula alt">
+      <div class="lab">重点区分</div>
+      <div class="f">
+        <b>He got up and had breakfast.</b>　<span class="zh">简单句：共用一个主语 he，两个动作并列。</span><br>
+        <b>He got up, and he had breakfast.</b>　<span class="zh">并列句：两套主谓，逗号 + and 连接。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">3</span>
+      <h2>并列句：四类关系，四组连词</h2>
+      <span class="en">Compound Sentences</span>
+      <span class="note">结构对等，靠连词或分号连接</span>
+    </div>
+    <p class="lead">并列句 = <b>简单句 + 并列连词 + 简单句</b>。两句话地位平等，谁也不是谁的从句。按逻辑关系分四类。</p>
+    <table>
+      <thead><tr><th class="col-type">关系</th><th class="col-pat">常用连词</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-type">并列 / 递进</td>
+          <td class="pat">and, both...and, not only...but also, neither...nor</td>
+          <td class="eg"><b>She sings well, and she dances beautifully.</b><span class="zh"> 她歌唱得好，舞也跳得美。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">转折</td>
+          <td class="pat">but, yet, while, whereas</td>
+          <td class="eg"><b>He is poor, but he is honest.</b><span class="zh"> 他穷，但诚实。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">选择</td>
+          <td class="pat">or, either...or</td>
+          <td class="eg"><b>Hurry up, or you'll miss the train.</b><span class="zh"> 快点，否则赶不上车。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">因果</td>
+          <td class="pat">for, so, therefore</td>
+          <td class="eg"><b>It was raining, so we stayed at home.</b><span class="zh"> 下雨了，所以我们待在家。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;"><b>关联连词的特殊语序：</b>not only 放在句首时，前半句要<b>部分倒装</b>。</p>
+    <div class="formula">
+      <div class="lab">倒装型并列</div>
+      <div class="f">
+        <b>Not only did he pass the exam, but he also got an A.</b><span class="zh"> 他不仅通过了考试，还拿了 A。</span><br>
+        <span class="zh">规则：Not only + 助动词 + 主语 + 谓语，but 后面用正常语序。</span>
+      </div>
+    </div>
+
+    <p class="lead" style="margin-top:4px;"><b>标点规则（写作必守）：</b></p>
+    <div class="signs">
+      <span class="sign"><b>逗号 + 连词</b> He is tired, but he keeps working.</span>
+      <span class="sign"><b>分号</b> He is tired; he keeps working.</span>
+      <span class="sign"><b>✗ 只有逗号</b> He is tired, he keeps working.（错）</span>
+    </div>
+    <p class="lead">并列句如果前后有重复成分，常做<b>省略</b>：<span style="font-family:Georgia,serif;">He likes tea, and she (likes) coffee.</span></p>
+  </section>
+
+  <!-- 四 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">4</span>
+      <h2>复合句总览：三大从句</h2>
+      <span class="en">Complex Sentences</span>
+      <span class="note">从句在句子里"扮演什么成分"，就决定它叫什么名字</span>
+    </div>
+    <p class="lead">复合句 = <b>主句 + 从句</b>。从句是"句子当成分用"。它扮演主句的什么成分，就叫什么从句——和理解七种句型用的是同一套逻辑。</p>
+    <table>
+      <thead><tr><th class="col-type">从句类型</th><th class="col-pat">在句中当什么</th><th class="col-use">细分类</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-type">名词性从句</td>
+          <td class="pat">当名词用：主语 / 宾语 / 表语 / 同位语</td>
+          <td class="col-use">主语从句、宾语从句、表语从句、同位语从句</td>
+          <td class="eg"><b>What he said is true.</b><span class="zh"> 他说的是真的。（主语从句）</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">定语从句</td>
+          <td class="pat">当形容词用：修饰名词（先行词）</td>
+          <td class="col-use">限制性、非限制性</td>
+          <td class="eg"><b>The book that I bought is interesting.</b><span class="zh"> 我买的那本书很有意思。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">状语从句</td>
+          <td class="pat">当副词用：交代时间、原因、条件等</td>
+          <td class="col-use">时间、地点、原因、目的、结果、条件、让步、方式、比较</td>
+          <td class="eg"><b>He left because he was tired.</b><span class="zh"> 他走了，因为他累了。</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="mnemonic">
+      <span class="k">一句话理解</span>
+      <span class="v">名词性从句 = <em>整个句子当名词</em>；定语从句 = <em>整个句子当形容词</em>；状语从句 = <em>整个句子当副词</em>。</span>
+    </div>
+  </section>
+
+  <!-- 五 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">5</span>
+      <h2>名词性从句：四种"当名词"的从句</h2>
+      <span class="en">Noun Clauses</span>
+      <span class="note">核心规则：从句用陈述语序</span>
+    </div>
+    <p class="lead">名词性从句是四级语法的高频区。它分四种，区别只在于<b>在主句里坐哪个位置</b>。</p>
+
+    <table>
+      <thead><tr><th class="col-type">名称</th><th class="col-pat">位置</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-type">主语从句</td>
+          <td class="pat">从句作主语，位于句首或用 it 占位</td>
+          <td class="eg"><b>What he said is true.</b><span class="zh"> 他说的是真的。</span><br><b>It is important that we protect nature.</b><span class="zh"> 保护自然很重要。（it 是形式主语）</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">宾语从句</td>
+          <td class="pat">从句作动词或介词的宾语</td>
+          <td class="eg"><b>I think (that) he is right.</b><span class="zh"> 我认为他是对的。</span><br><b>I am sure of what he said.</b><span class="zh"> 我相信他说的话。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">表语从句</td>
+          <td class="pat">从句位于系动词后</td>
+          <td class="eg"><b>The problem is that we have no time.</b><span class="zh"> 问题是我们没时间。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">同位语从句</td>
+          <td class="pat">跟在 fact / news / idea / belief / hope / thought 等抽象名词后，解释其内容</td>
+          <td class="eg"><b>The fact that he lied surprised us.</b><span class="zh"> 他撒谎这个事实让我们吃惊。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;"><b>引导词分三类，选哪个看从句"缺不缺成分"：</b></p>
+    <table>
+      <thead><tr><th class="col-pat">引导词</th><th class="col-use">含义</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">that</td>
+          <td class="col-use">无实义</td>
+          <td class="eg">从句成分完整时用；<b>宾语从句可省略，主语/表语/同位语从句一般不省</b>。</td>
+        </tr>
+        <tr>
+          <td class="pat">whether / if</td>
+          <td class="col-use">是否</td>
+          <td class="eg">表示"不确定"。<b>介词后、句首、后接 or not、后接不定式，只能用 whether</b>。</td>
+        </tr>
+        <tr>
+          <td class="pat">what / who / which / when / where / why / how</td>
+          <td class="col-use">疑问词义</td>
+          <td class="eg">从句<b>缺成分</b>时用，且这些词在从句里充当主语、宾语、状语等。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>第一铁律：名词性从句一律用陈述语序。</b>疑问词在从句里只是"接头人"，<b>不能倒装</b>。<span style="font-family:Georgia,serif;">I don't know where he lives.</span> ✓ ／ <span style="font-family:Georgia,serif;">I don't know where does he live.</span> ✗</span>
+    </div>
+
+    <p class="lead"><b>同位语从句 vs 定语从句（同形不同命）：</b></p>
+    <div class="vs">
+      <div class="box good">
+        <div class="t">同位语从句 · that 不作成分</div>
+        <p class="en">The news <b>that he won</b> is exciting.</p>
+        <p>that 后面 he won 已完整，that 只起"引出内容"作用，说出 news 是什么。</p>
+      </div>
+      <div class="box good">
+        <div class="t">定语从句 · that 作成分</div>
+        <p class="en">The news <b>that he told me</b> is exciting.</p>
+        <p>that 是 told 的宾语（told me <b>that</b>），修饰 news 是"他告诉我的"。</p>
+      </div>
+    </div>
+    <p class="lead">判断方法：<b>去掉 that，看后面句子是否完整</b>——完整多半是同位语从句，缺成分则是定语从句。</p>
+  </section>
+
+  <!-- 六 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">6</span>
+      <h2>定语从句：给名词"贴标签"</h2>
+      <span class="en">Relative Clauses</span>
+      <span class="note">先行词 + 关系词 + 从句，三步选关系词</span>
+    </div>
+    <p class="lead">定语从句修饰前面的名词（叫<b>先行词</b>）。选关系词只看两件事：<b>先行词指人还是指物</b>，以及<b>从句里缺什么成分</b>。</p>
+
+    <table>
+      <thead><tr><th class="col-pat">关系词</th><th class="col-use">指代</th><th>在从句中作</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr><td class="pat">who</td><td class="col-use">人</td><td class="eg">主语</td><td class="eg"><b>The man who called you is my uncle.</b></td></tr>
+        <tr><td class="pat">whom</td><td class="col-use">人</td><td class="eg">宾语（可省）</td><td class="eg"><b>The man (whom) I met is kind.</b></td></tr>
+        <tr><td class="pat">whose</td><td class="col-use">人 / 物</td><td class="eg">定语（"……的"）</td><td class="eg"><b>The boy whose father is a doctor studies hard.</b></td></tr>
+        <tr><td class="pat">which</td><td class="col-use">物</td><td class="eg">主语 / 宾语</td><td class="eg"><b>The book which I bought is new.</b></td></tr>
+        <tr><td class="pat">that</td><td class="col-use">人 / 物</td><td class="eg">主语 / 宾语</td><td class="eg"><b>The book that I bought is new.</b></td></tr>
+        <tr><td class="pat">when</td><td class="col-use">时间</td><td class="eg">时间状语</td><td class="eg"><b>I still remember the day when we met.</b></td></tr>
+        <tr><td class="pat">where</td><td class="col-use">地点</td><td class="eg">地点状语</td><td class="eg"><b>This is the house where he lived.</b></td></tr>
+        <tr><td class="pat">why</td><td class="col-use">原因</td><td class="eg">原因状语</td><td class="eg"><b>Tell me the reason why you left.</b></td></tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;"><b>限制性 vs 非限制性：一个逗号改变意思。</b></p>
+    <div class="vs">
+      <div class="box good">
+        <div class="t">限制性 · 不能删</div>
+        <p class="en">The students <b>who passed the exam</b> got prizes.</p>
+        <p>只有"通过考试的那部分学生"得奖，从句限定范围，删掉意思就变。</p>
+      </div>
+      <div class="box good">
+        <div class="t">非限制性 · 可删（有逗号）</div>
+        <p class="en">The students, <b>who passed the exam</b>, got prizes.</p>
+        <p>所有学生都通过了，顺手补充说明；删掉不影响主句意思。<b>非限制性不能用 that</b>。</p>
+      </div>
+    </div>
+
+    <p class="lead"><b>that 和 which 怎么选？（高频考点）</b></p>
+    <table>
+      <thead><tr><th class="col-use">只能用 that</th><th class="col-use">只能用 which</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="eg">先行词是 <b>all / everything / anything / nothing / much / little</b> 等不定代词</td>
+          <td class="eg"><b>介词后面</b>：the house <b>in which</b> he lives</td>
+        </tr>
+        <tr>
+          <td class="eg">先行词被<b>序数词或最高级</b>修饰：the first / the best</td>
+          <td class="eg"><b>非限制性</b>定语从句（有逗号）</td>
+        </tr>
+        <tr>
+          <td class="eg">先行词被 <b>the only / the very</b> 修饰</td>
+          <td class="eg">—</td>
+        </tr>
+        <tr>
+          <td class="eg">先行词<b>既有人又有物</b>：the people and things <b>that</b> ...</td>
+          <td class="eg">—</td>
+        </tr>
+        <tr>
+          <td class="eg">主句以 <b>who / which</b> 开头，避免重复</td>
+          <td class="eg">—</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>介词 + 关系代词：</b>介词后<b>只能用 which / whom</b>，不能用 that / who。<span style="font-family:Georgia,serif;">the pen <b>with which</b> he writes</span> ✓；<span style="font-family:Georgia,serif;">the pen with that he writes</span> ✗。另外 <span style="font-family:Georgia,serif;">as</span> 也能引导定语从句，常见于 <b>such ... as</b>、<b>the same ... as</b>、<b>as is known to all</b>。</span>
+    </div>
+  </section>
+
+  <!-- 七 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">7</span>
+      <h2>状语从句：九类一口气看全</h2>
+      <span class="en">Adverbial Clauses</span>
+      <span class="note">九类九组连词，重点盯"主将从现"</span>
+    </div>
+    <p class="lead">状语从句数量最多、连词最杂，但规律很强：<b>记住每类关系的连词</b>，再记住几条时态规则，基本就够用了。</p>
+
+    <table>
+      <thead><tr><th class="col-type">类型</th><th class="col-pat">常用连词</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-type">时间</td>
+          <td class="pat">when, while, as, before, after, until, since, as soon as, the moment</td>
+          <td class="eg"><b>When I arrived, he was reading.</b><span class="zh"> 我到的时候，他在看书。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">地点</td>
+          <td class="pat">where, wherever</td>
+          <td class="eg"><b>Where there is a will, there is a way.</b><span class="zh"> 有志者事竟成。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">原因</td>
+          <td class="pat">because, since, as, for, now that, in that</td>
+          <td class="eg"><b>He failed because he was careless.</b><span class="zh"> 他失败是因为粗心。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">目的</td>
+          <td class="pat">so that, in order that, lest, for fear that</td>
+          <td class="eg"><b>Speak louder so that everyone can hear you.</b><span class="zh"> 大声点，让大家都能听见。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">结果</td>
+          <td class="pat">so...that, such...that, so that</td>
+          <td class="eg"><b>He was so tired that he fell asleep at once.</b><span class="zh"> 他太累了，立刻就睡着了。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">条件</td>
+          <td class="pat">if, unless, as long as, on condition that, provided that, in case</td>
+          <td class="eg"><b>You will fail unless you work hard.</b><span class="zh"> 除非你努力，否则会失败。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">让步</td>
+          <td class="pat">although, though, even though, while, no matter wh-, wh-ever, as / though（倒装）</td>
+          <td class="eg"><b>Although it was raining, they went out.</b><span class="zh"> 尽管下雨，他们还是出去了。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">方式</td>
+          <td class="pat">as, as if, as though, the way</td>
+          <td class="eg"><b>He acted as if nothing had happened.</b><span class="zh"> 他表现得像什么都没发生。</span></td>
+        </tr>
+        <tr>
+          <td class="col-type">比较</td>
+          <td class="pat">than, as...as, not so...as, the more...the more</td>
+          <td class="eg"><b>She runs faster than I do.</b><span class="zh"> 她跑得比我快。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="mnemonic">
+      <span class="k">最高频规则</span>
+      <span class="v"><em>主将从现</em>：时间、条件状语从句里，主句用一般将来时，从句用<em>一般现在时</em>表将来。</span>
+    </div>
+    <div class="formula">
+      <div class="lab">主将从现</div>
+      <div class="f">
+        <b>I will call you when I <em>arrive</em>.</b>　<span class="zh">我到了就给你打电话。（不是 when I will arrive）</span><br>
+        <b>If it <em>rains</em> tomorrow, we will stay at home.</b>　<span class="zh">如果明天下雨，我们就待在家。</span>
+      </div>
+    </div>
+
+    <p class="lead"><b>三组容易混的近义连词：</b></p>
+    <table>
+      <thead><tr><th class="col-pat">对比</th><th class="col-use">区别</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">when / while / as</td>
+          <td class="col-use">when 表时间点或段；while 强调"与此同时、持续"；as 强调"随着、一边……一边"</td>
+          <td class="eg"><b>While I was cooking, he was watching TV.</b><span class="zh"> 我做饭时他在看电视。</span><br><b>As time goes by, things change.</b><span class="zh"> 随着时间推移，事情在变。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">because / since / as / for</td>
+          <td class="col-use">because 语气最强、回答 why；since / as 表"已知原因"；for 只是补充说明，不表直接因果</td>
+          <td class="eg"><b>Since you are here, let's start.</b><span class="zh"> 既然你来了，就开始吧。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">so...that / such...that</td>
+          <td class="col-use">so 修饰形容词/副词；such 修饰名词</td>
+          <td class="eg"><b>He is so kind that everyone likes him.</b><br><b>He is such a kind man that everyone likes him.</b></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>两个必备细节：</b>① <span style="font-family:Georgia,serif;">although / though</span> 不能和 <span style="font-family:Georgia,serif;">but</span> 连用；<span style="font-family:Georgia,serif;">because</span> 不能和 <span style="font-family:Georgia,serif;">so</span> 连用（中文"虽然……但是""因为……所以"不能直译）。② 让步从句若用 <span style="font-family:Georgia,serif;">as</span> 引导，必须<b>倒装</b>：<span style="font-family:Georgia,serif;">Tired as he was, he kept working.</span></span>
+    </div>
+  </section>
+
+  <!-- 八 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">8</span>
+      <h2>混合句与长难句拆解四步法</h2>
+      <span class="en">Parsing Long Sentences</span>
+      <span class="note">四级阅读的"终极技能"</span>
+    </div>
+    <p class="lead">真实文章里的句子常常是"并列 + 复合"套在一起。别慌，按四步拆就一定能拆开。</p>
+    <div class="steps">
+      <div class="step">
+        <span class="n">1</span>
+        <h4>找所有谓语动词</h4>
+        <p>先把有时态变化的动词全圈出来，一个谓语 = 一个分句。</p>
+      </div>
+      <div class="step">
+        <span class="n">2</span>
+        <h4>切分成若干块</h4>
+        <p>在每个连词、关系词、逗号处下刀，把长句切成短块。</p>
+      </div>
+      <div class="step">
+        <span class="n">3</span>
+        <h4>判断块与块的关系</h4>
+        <p>是并列还是主从？从句修饰谁？找到"主干"和"挂件"。</p>
+      </div>
+      <div class="step">
+        <span class="n">4</span>
+        <h4>还原成中文</h4>
+        <p>先译主干，再把修饰成分按中文习惯前置或补充。</p>
+      </div>
+    </div>
+
+    <p class="lead"><b>实战拆解：</b></p>
+    <div class="parse">
+      <div class="sent">
+        <span class="m">Many students</span>
+        <span class="s1">who are interested in the topic</span>
+        <span class="m">still read the book</span>
+        <span class="s2">which was written by a famous professor</span>
+        <span class="m">carefully</span>,
+        <span class="s3">although it is quite difficult</span>.
+      </div>
+      <div class="legend">
+        <span><i style="background:#e3f0da;"></i>主干：Many students still read the book carefully</span>
+        <span><i style="background:#fdf0e8;"></i>定语从句①：修饰 students</span>
+        <span><i style="background:#e8eefb;"></i>定语从句②：修饰 the book</span>
+        <span><i style="background:#f3e8f7;"></i>让步状语从句</span>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">步骤</th><th>拆解结果</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">① 找谓语</td>
+          <td class="eg">are interested、read、was written、is —— 一共 4 个谓语，说明有 4 个分句。</td>
+        </tr>
+        <tr>
+          <td class="col-use">② 切块</td>
+          <td class="eg">切出 4 块：Many students / who are interested in the topic / still read the book which was written by a famous professor carefully / although it is quite difficult。</td>
+        </tr>
+        <tr>
+          <td class="col-use">③ 定关系</td>
+          <td class="eg">主句是 <b>Many students still read the book carefully</b>；who 从句修饰 students；which 从句修饰 the book；although 从句是让步状语。</td>
+        </tr>
+        <tr>
+          <td class="col-use">④ 还原</td>
+          <td class="eg"><b>尽管这本书相当难，但很多对这个话题感兴趣的学生仍然认真阅读这本由著名教授写的书。</b></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>阅读提速技巧：</b>第一次读时，把定语从句、状语从句、插入语<b>先用括号括起来跳过</b>，只读主干。判断选项对错时，再回头核对括号里的细节。这能省掉一半时间。</span>
+    </div>
+  </section>
+
+  <!-- 九 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">9</span>
+      <h2>四级考点：复杂度这一维怎么考</h2>
+      <span class="en">Exam Focus</span>
+      <span class="note">阅读拆句、翻译合句、写作提分</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">题型</th><th class="col-pat">考法</th><th>应对</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">阅读理解</td>
+          <td class="pat">长难句理解</td>
+          <td class="eg">用四步法找主干；特别注意 <b>which / that</b> 指代谁，这是细节题的设坑点。</td>
+        </tr>
+        <tr>
+          <td class="col-use">选词 / 语法填空</td>
+          <td class="pat">关系词与连词</td>
+          <td class="eg">先判断是定语从句还是同位语从句，再看从句缺不缺成分，最后定 that / which / whether。</td>
+        </tr>
+        <tr>
+          <td class="col-use">翻译</td>
+          <td class="pat">中文流水句 → 英语从句</td>
+          <td class="eg">中文习惯短句连排，英语要用 <b>定语从句、状语从句</b> 合并，避免满篇 "and"。</td>
+        </tr>
+        <tr>
+          <td class="col-use">写作</td>
+          <td class="pat">句式丰富度</td>
+          <td class="eg">一篇作文至少有 1–2 个定语从句、1 个状语从句，能显著提升"语言多样性"评分。</td>
+        </tr>
+        <tr>
+          <td class="col-use">改错</td>
+          <td class="pat">从句语序、连词重复</td>
+          <td class="eg">名词性从句倒装（✗）、although 与 but 连用（✗）、because 与 so 连用（✗）。</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="tips">
+    <h3>十二个易错点 · 考前必看</h3>
+    <ul>
+      <li><b>长句不等于复合句：</b>先数主谓结构，再判断，别凭感觉。</li>
+      <li><b>并列谓语不是并列句：</b><span class="en">He got up and went out.</span> 只有一个主语，是简单句。</li>
+      <li><b>逗号不能连接两个句子：</b><span class="en">He is tired, he keeps working.</span> ✗ → 加 but 或用分号。</li>
+      <li><b>名词性从句用陈述语序：</b><span class="en">I don't know where he lives.</span> ✓</li>
+      <li><b>whether 不能换成 if 的四种情况：</b>介词后、句首、后接 or not、后接不定式。</li>
+      <li><b>同位语从句的 that 不作成分：</b>去掉 that 后句子仍完整。</li>
+      <li><b>非限制性定语从句不能用 that：</b><span class="en">..., which is important.</span> ✓</li>
+      <li><b>介词后只能用 which / whom：</b><span class="en">with which</span> ✓，<span class="en">with that</span> ✗。</li>
+      <li><b>主将从现：</b>时间、条件从句里用一般现在时表将来。</li>
+      <li><b>although 不与 but 连用，because 不与 so 连用：</b>这是中式英语的最大来源。</li>
+      <li><b>so 修饰形容词，such 修饰名词：</b><span class="en">so kind</span> / <span class="en">such a kind man</span>。</li>
+      <li><b>as 引导让步要倒装：</b><span class="en">Tired as he was, he kept working.</span></li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    <span>CET-4 句型专题 03 · 按复杂度分 · 简单句 / 并列句 / 复合句</span>
+    <span>上一篇：按用途分 · 四大句类 ／ 下一篇：特殊句型 · 九大结构</span>
+  </div>
+
+</div>
+</body>
+</html>

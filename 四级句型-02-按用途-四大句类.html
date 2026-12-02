@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学英语四级 · 句型专题 02：按用途分 · 四大句类</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --ink-soft:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+    --tint:#f5f8fc;
+    --tint-warm:#fbf6f2;
+    --ok:#2f7a54;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;
+    color:var(--ink);
+    line-height:1.6;
+    padding:28px 16px 56px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:960px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);
+    overflow:hidden;
+  }
+
+  .hero{
+    padding:34px 44px 28px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"? ! .";
+    position:absolute;
+    right:26px;
+    top:-8px;
+    font-family:Georgia,serif;
+    font-size:110px;
+    font-weight:700;
+    letter-spacing:-4px;
+    color:rgba(255,255,255,.055);
+    line-height:1;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:#9fc3e0;
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:.02em;
+    line-height:1.3;
+  }
+  .hero h1 span{color:#ffb98a;}
+  .hero p{
+    margin-top:9px;
+    font-size:13.5px;
+    color:#c9dceb;
+    max-width:680px;
+  }
+  .stats{
+    display:flex;
+    gap:26px;
+    margin-top:20px;
+    flex-wrap:wrap;
+  }
+  .stat b{
+    display:block;
+    font-size:22px;
+    font-family:Georgia,serif;
+    color:#ffd0ae;
+    line-height:1.2;
+  }
+  .stat span{font-size:11.5px;color:#a9c4da;letter-spacing:.06em;}
+
+  .nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    padding:12px 44px;
+    background:#eef4f9;
+    border-bottom:1px solid var(--line);
+  }
+  .nav a{
+    font-size:12px;
+    padding:6px 12px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:#fff;
+    color:var(--brand-deep);
+    text-decoration:none;
+    letter-spacing:.02em;
+    transition:border-color .15s,background .15s;
+  }
+  .nav a:hover{border-color:var(--brand);}
+  .nav a.active{
+    background:var(--brand);
+    border-color:var(--brand);
+    color:#fff;
+    font-weight:700;
+  }
+
+  .howto{
+    display:flex;
+    gap:14px;
+    padding:16px 44px;
+    background:var(--tint-warm);
+    border-bottom:1px solid var(--line);
+    font-size:12.5px;
+    color:#6b5142;
+  }
+  .howto .tag{
+    flex:none;
+    font-weight:700;
+    color:var(--accent);
+    letter-spacing:.04em;
+  }
+  .howto b{color:#8f4426;}
+
+  .group{padding:26px 44px 4px;}
+  .group:last-of-type{padding-bottom:22px;}
+  .group-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding-bottom:9px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--brand);
+  }
+  .group-head .no{
+    font-family:Georgia,serif;
+    font-size:12px;
+    font-weight:700;
+    color:#fff;
+    background:var(--brand);
+    width:22px;height:22px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex:none;
+    transform:translateY(-1px);
+  }
+  .group-head h2{
+    font-size:16.5px;
+    font-weight:700;
+    letter-spacing:.04em;
+  }
+  .group-head .en{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#93a7bb;
+  }
+  .group-head .note{
+    margin-left:auto;
+    font-size:11.5px;
+    color:var(--ink-soft);
+    font-weight:400;
+  }
+
+  .lead{
+    font-size:13px;
+    color:#40536a;
+    margin-bottom:14px;
+  }
+  .lead b{color:var(--brand-deep);}
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-bottom:14px;
+  }
+  .cards.two{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--tint);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 13px;
+  }
+  .card .c-no{
+    font-family:Georgia,serif;
+    font-size:11px;
+    color:#fff;
+    background:#5b7f9e;
+    width:18px;height:18px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:7px;
+  }
+  .card h3{font-size:13px;margin-bottom:4px;letter-spacing:.02em;}
+  .card p{font-size:11.5px;color:var(--ink-soft);line-height:1.65;}
+  .card .e{
+    display:block;
+    margin-top:6px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:12.5px;
+    font-style:italic;
+    color:var(--brand-deep);
+  }
+
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    margin-bottom:6px;
+  }
+  thead th{
+    text-align:left;
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    font-weight:600;
+    padding:0 10px 6px;
+    border-bottom:1px solid var(--line);
+  }
+  tbody tr{border-bottom:1px solid #eef3f8;}
+  tbody tr:nth-child(even){background:#fafcfe;}
+  tbody td{
+    padding:9px 10px;
+    vertical-align:top;
+  }
+  .col-no{width:34px;color:#9fb0c0;font-family:Georgia,serif;}
+  .col-pat{width:184px;}
+  .col-use{width:118px;color:var(--brand-deep);font-weight:600;}
+  .pat{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:13px;
+    color:var(--brand-deep);
+    font-weight:700;
+  }
+  .pat .opt{font-style:italic;font-weight:400;color:#7d8fa2;}
+  .eg{color:#33475b;line-height:1.85;}
+  .eg b{font-weight:700;color:var(--ink);font-family:Georgia,"Times New Roman",serif;}
+  .eg .zh{color:#7d8fa2;font-size:12px;}
+  .eg i{color:#c0cbd7;font-style:normal;padding:0 3px;}
+  .eg.wrong b{color:#b03a2e;}
+  .eg.right b{color:var(--ok);}
+  .tagx{
+    display:inline-block;
+    font-size:10px;
+    letter-spacing:.08em;
+    padding:0 5px;
+    border-radius:3px;
+    margin-right:4px;
+    vertical-align:1px;
+  }
+  .tagx.bad{background:#fbe9e7;color:#b03a2e;}
+  .tagx.good{background:#e6f3ec;color:var(--ok);}
+
+  .formula{
+    background:var(--tint);
+    border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0;
+    padding:13px 18px;
+    margin-bottom:12px;
+  }
+  .formula .lab{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    margin-bottom:5px;
+  }
+  .formula .f{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:14px;
+    color:var(--brand-deep);
+    line-height:1.95;
+  }
+  .formula .f em{font-style:italic;color:var(--accent);font-weight:700;}
+  .formula .f .zh{font-family:"Microsoft YaHei",sans-serif;font-size:12px;color:#7d8fa2;font-style:normal;}
+  .formula.alt{border-left-color:var(--accent);background:var(--tint-warm);}
+
+  .mnemonic{
+    display:flex;
+    gap:14px;
+    align-items:flex-start;
+    background:var(--brand-deep);
+    color:#dbe9f5;
+    border-radius:10px;
+    padding:16px 20px;
+    margin-bottom:16px;
+  }
+  .mnemonic .k{
+    flex:none;
+    font-size:10.5px;
+    letter-spacing:.18em;
+    color:#8fb4d1;
+    text-transform:uppercase;
+    padding-top:3px;
+  }
+  .mnemonic .v{font-size:13.5px;line-height:1.9;}
+  .mnemonic em{color:#ffb98a;font-style:normal;font-weight:700;}
+
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    margin-bottom:16px;
+  }
+  .step{
+    position:relative;
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:13px 15px 13px 44px;
+    background:var(--tint);
+  }
+  .step .n{
+    position:absolute;
+    left:13px;top:14px;
+    width:20px;height:20px;
+    border-radius:50%;
+    background:var(--brand);
+    color:#fff;
+    font-family:Georgia,serif;
+    font-size:11px;
+    font-weight:700;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .step h4{font-size:12.5px;margin-bottom:3px;}
+  .step p{font-size:11.5px;color:var(--ink-soft);line-height:1.6;}
+
+  .vs{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-bottom:12px;
+  }
+  .vs .box{
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 14px;
+    background:#fff;
+  }
+  .vs .box .t{
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    margin-bottom:6px;
+    font-weight:700;
+  }
+  .vs .box.bad{border-color:#f0cfc9;background:#fdf7f6;}
+  .vs .box.bad .t{color:#b03a2e;}
+  .vs .box.good{border-color:#cbe5d8;background:#f5fbf8;}
+  .vs .box.good .t{color:var(--ok);}
+  .vs .box p{font-size:12.5px;color:#40536a;line-height:1.75;}
+  .vs .box .en{font-family:Georgia,"Times New Roman",serif;font-size:13px;color:var(--ink);}
+
+  .warn{
+    display:flex;
+    gap:10px;
+    background:#fdf7f6;
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    padding:11px 16px;
+    margin-bottom:12px;
+    font-size:12.5px;
+    color:#6b4a3d;
+  }
+  .warn b{color:#8f4426;}
+
+  .signs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:4px 0 16px;
+  }
+  .sign{
+    display:inline-flex;
+    align-items:baseline;
+    gap:6px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+    font-size:12px;
+    color:#40536a;
+  }
+  .sign b{
+    font-family:Georgia,"Times New Roman",serif;
+    color:var(--brand-deep);
+    font-size:12.5px;
+  }
+
+  .link{
+    display:inline-block;
+    margin:0 0 8px;
+    font-size:12px;
+    color:var(--brand-deep);
+    text-decoration:none;
+    border-bottom:1px dashed var(--brand);
+  }
+  .link:hover{color:var(--accent);border-bottom-color:var(--accent);}
+
+  .tips{
+    margin:6px 44px 0;
+    padding:18px 22px;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    font-size:12.5px;
+  }
+  .tips h3{
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+    margin-bottom:9px;
+    text-transform:uppercase;
+  }
+  .tips ul{list-style:none;}
+  .tips li{
+    position:relative;
+    padding-left:15px;
+    margin-bottom:6px;
+    color:#40536a;
+  }
+  .tips li::before{
+    content:"";
+    position:absolute;
+    left:0;top:9px;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:#9db3c8;
+  }
+  .tips b{color:var(--brand-deep);}
+  .tips .en{font-family:Georgia,"Times New Roman",serif;}
+  .foot{
+    padding:20px 44px 26px;
+    font-size:11px;
+    color:#9fb0c0;
+    display:flex;
+    justify-content:space-between;
+    letter-spacing:.05em;
+  }
+
+  @media (max-width:720px){
+    .cards,.cards.two{grid-template-columns:1fr 1fr;}
+    .steps{grid-template-columns:1fr;}
+    .vs{grid-template-columns:1fr;}
+    .hero,.howto,.group,.tips,.foot,.nav{padding-left:20px;padding-right:20px;}
+    .group-head{flex-wrap:wrap;}
+    .group-head .note{margin-left:0;width:100%;}
+    table{font-size:12px;}
+    .col-pat,.col-use{width:auto;}
+    .foot{flex-direction:column;gap:5px;}
+  }
+
+  @page{size:A4;margin:12mm 10mm;}
+  @media print{
+    body{background:#fff;padding:0;font-size:11.5px;}
+    .sheet{box-shadow:none;border-radius:0;max-width:none;}
+    .nav{display:none;}
+    .hero{padding:20px 22px 16px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .hero::after{display:none;}
+    .hero h1{font-size:21px;}
+    .hero p{font-size:11px;}
+    .howto,.group,.tips,.foot{padding-left:22px;padding-right:22px;}
+    .group{padding-top:14px;break-inside:avoid;}
+    .group-head{break-after:avoid;}
+    table{font-size:10.5px;}
+    thead{display:table-header-group;}
+    tr{break-inside:avoid;}
+    tbody td{padding:5px 8px;}
+    .eg{line-height:1.6;}
+    .cards{grid-template-columns:repeat(4,1fr);}
+    .card,.formula,.tips,.signs,.mnemonic,.step,.vs .box,.warn{break-inside:avoid;}
+    .group-head .no,.pat,.tagx,.sign,.card,.mnemonic,.step .n{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="hero">
+    <div class="kicker">CET-4 · Sentence Patterns 02</div>
+    <h1>按用途分 · <span>四大句类</span></h1>
+    <p>同样一句话，换个句类就换了态度。陈述句告诉别人一件事，疑问句向别人要信息，祈使句要求别人做事，感叹句表达强烈情绪。掌握这四类，才算真正会"用"英语。</p>
+    <div class="stats">
+      <div class="stat"><b>4</b><span>大句类</span></div>
+      <div class="stat"><b>4</b><span>类疑问句</span></div>
+      <div class="stat"><b>60+</b><span>典型例句</span></div>
+      <div class="stat"><b>12</b><span>易错点</span></div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <a href="四级句型-01-按结构-七种基本句型.html">01 按结构 · 七种句型</a>
+    <a class="active" href="四级句型-02-按用途-四大句类.html">02 按用途 · 四大句类</a>
+    <a href="四级句型-03-按复杂度-简单并列复合.html">03 按复杂度 · 三类组合</a>
+    <a href="四级句型-04-特殊句型-九大结构.html">04 特殊句型 · 九大结构</a>
+  </nav>
+
+  <div class="howto">
+    <span class="tag">读法</span>
+    <span>先明白"用途"和"结构"是两把不同的尺子；再逐类看公式；<b>反意疑问句</b>和<b>感叹句</b>是四级必考，要重点看正误对比。文末有四种句类的互相转换表格。</span>
+  </div>
+
+  <!-- 一 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">1</span>
+      <h2>两把尺子：用途 ≠ 结构</h2>
+      <span class="en">Two Different Rulers</span>
+      <span class="note">同一句话，既属于某个结构，也属于某个句类</span>
+    </div>
+    <p class="lead">上一篇讲的"七种基本句型"是<b>结构</b>（按内部成分分）。这一篇讲的是<b>用途</b>（按说话目的分）。两者<span class="en" style="font-family:Georgia,serif;">互不冲突</span>，一句话可以同时有"结构标签"和"用途标签"。</p>
+    <div class="formula">
+      <div class="lab">举例</div>
+      <div class="f">
+        <b>She is a doctor.</b>　<span class="zh">结构：SVP；用途：陈述句</span><br>
+        <b>Is she a doctor?</b>　<span class="zh">结构：仍是 SVP，只是语序倒装；用途：疑问句</span><br>
+        <b>Be a good doctor!</b>　<span class="zh">结构：SVP 的祈使形式；用途：祈使句</span>
+      </div>
+    </div>
+    <p class="lead">也就是说：<b>换用途主要靠"语序、语调、标点"</b>，句子骨架通常不变。这解释了为什么"陈述句变疑问句"只需把助动词提前。</p>
+
+    <div class="cards">
+      <div class="card">
+        <span class="c-no">1</span>
+        <h3>陈述句</h3>
+        <p>告诉别人一个事实，句末用句号。</p>
+        <span class="e">I like music.</span>
+      </div>
+      <div class="card">
+        <span class="c-no">2</span>
+        <h3>疑问句</h3>
+        <p>向别人询问信息，句末用问号。</p>
+        <span class="e">Do you like music?</span>
+      </div>
+      <div class="card">
+        <span class="c-no">3</span>
+        <h3>祈使句</h3>
+        <p>要求、命令、建议别人做事。</p>
+        <span class="e">Listen to me.</span>
+      </div>
+      <div class="card">
+        <span class="c-no">4</span>
+        <h3>感叹句</h3>
+        <p>表达强烈情绪，句末用感叹号。</p>
+        <span class="e">What nice music!</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 二 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">2</span>
+      <h2>陈述句：肯定与否定</h2>
+      <span class="en">Declarative Sentences</span>
+      <span class="note">否定的写法有讲究，部分否定是高频坑</span>
+    </div>
+    <p class="lead">陈述句是最基础的句类，用来<b>陈述事实或观点</b>。关键在于掌握"否定"的三种形态。</p>
+
+    <p class="lead"><b>① 基本否定：在助动词 / be 动词 / 情态动词后加 not。</b></p>
+    <table>
+      <thead><tr><th class="col-use">谓语类型</th><th class="col-pat">否定方式</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">be 动词</td>
+          <td class="pat">be + not</td>
+          <td class="eg"><b>She is not a teacher.</b><span class="zh"> 她不是老师。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">情态动词</td>
+          <td class="pat">情态动词 + not + 原形</td>
+          <td class="eg"><b>He cannot swim.</b><span class="zh"> 他不会游泳。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">实义动词</td>
+          <td class="pat">do / does / did + not + 原形</td>
+          <td class="eg"><b>I don't like coffee.</b><span class="zh"> 我不喜欢咖啡。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">完成时</td>
+          <td class="pat">have / has + not + 过去分词</td>
+          <td class="eg"><b>He hasn't finished yet.</b><span class="zh"> 他还没完成。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:14px;"><b>② 部分否定 vs 全部否定（四级常考）：</b>这是中国学生最容易误解的地方。</p>
+    <div class="mnemonic">
+      <span class="k">核心区别</span>
+      <span class="v"><em>not</em> 放在 <em>all / both / every / always</em> 前面，意思是"<em>并非全部</em>"，而不是"全部都不"。</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-pat">表达</th><th class="col-use">真实含义</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">not all（部分否定）</td>
+          <td class="col-use">并非所有</td>
+          <td class="eg"><b>Not all students passed.</b><span class="zh"> 不是所有学生都及格了。</span>（有的及格，有的没）</td>
+        </tr>
+        <tr>
+          <td class="pat">not both（部分否定）</td>
+          <td class="col-use">并非两个都</td>
+          <td class="eg"><b>Not both of them are right.</b><span class="zh"> 他俩并非都对。</span>（对了一个）</td>
+        </tr>
+        <tr>
+          <td class="pat">none / neither / nobody（全部否定）</td>
+          <td class="col-use">全都不</td>
+          <td class="eg"><b>None of them passed.</b><span class="zh"> 他们全都没及格。</span>／<b>Neither of them is right.</b><span class="zh"> 他俩都不对。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">never / nothing / no one（全部否定）</td>
+          <td class="col-use">从不 / 什么都没有</td>
+          <td class="eg"><b>He never tells lies.</b><span class="zh"> 他从不说谎。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;"><b>③ 否定转移：</b>英语习惯把"我认为……不"说成"我不认为……"。</p>
+    <div class="formula alt">
+      <div class="lab">公式 · 否定前移</div>
+      <div class="f">
+        I <em>don't think</em> / believe / suppose / expect + that 从句<br>
+        <b>I don't think he is right.</b>　<span class="zh">我认为他不对（不是"我不认为"的直译，而是否定后移）。</span><br>
+        <span class="zh">同类动词：think, believe, suppose, expect, imagine, seem, appear</span>
+      </div>
+    </div>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>双重否定表肯定：</b><span style="font-family:Georgia,serif;">There is no smoke without fire.</span>（无风不起浪）／<span style="font-family:Georgia,serif;">I can't agree more.</span>（我完全同意）。</span>
+    </div>
+  </section>
+
+  <!-- 三 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">3</span>
+      <h2>疑问句一：一般疑问句</h2>
+      <span class="en">Yes / No Questions</span>
+      <span class="note">助动词提前，回答用 Yes / No</span>
+    </div>
+    <p class="lead">一般疑问句的构成非常简单：<b>把 be 动词、助动词或情态动词提到主语前面</b>，句末用问号，读时用<span class="en" style="font-family:Georgia,serif;">升调</span>。</p>
+    <div class="formula">
+      <div class="lab">公式 · 一般疑问句</div>
+      <div class="f">
+        <em>Be / 助动词 / 情态动词</em> + 主语 + 其他?<br>
+        <b>Are you a student?</b>　<span class="zh">你是学生吗？</span><br>
+        <b>Do you like music?</b>　<span class="zh">你喜欢音乐吗？</span><br>
+        <b>Can he swim?</b>　<span class="zh">他会游泳吗？</span>
+      </div>
+    </div>
+    <p class="lead"><b>回答要"前后一致"：</b>用什么助动词提问，就用什么助动词回答。</p>
+    <table>
+      <thead><tr><th class="col-pat">提问</th><th class="col-use">肯定回答</th><th>否定回答</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">Are you...?</td>
+          <td class="col-use">Yes, I am.</td>
+          <td class="eg">No, I'm not.</td>
+        </tr>
+        <tr>
+          <td class="pat">Do you...?</td>
+          <td class="col-use">Yes, I do.</td>
+          <td class="eg">No, I don't.</td>
+        </tr>
+        <tr>
+          <td class="pat">Can he...?</td>
+          <td class="col-use">Yes, he can.</td>
+          <td class="eg">No, he can't.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>否定疑问句的回答看事实，不看中文习惯：</b><span style="font-family:Georgia,serif;">Don't you like it?</span>（你不喜欢吗？）如果你其实喜欢，要答 <b>Yes, I do.</b>（不，我喜欢）。英语里 Yes 永远跟肯定事实走。</span>
+    </div>
+  </section>
+
+  <!-- 四 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">4</span>
+      <h2>疑问句二：特殊疑问句</h2>
+      <span class="en">Wh- Questions</span>
+      <span class="note">疑问词 + 一般疑问句语序，但有一条例外</span>
+    </div>
+    <p class="lead">特殊疑问句以<b>疑问词开头</b>，针对句子的某个成分提问，不能用 Yes / No 回答。</p>
+    <div class="formula">
+      <div class="lab">公式 · 特殊疑问句</div>
+      <div class="f">
+        <em>疑问词</em> + 一般疑问句语序（助动词 + 主语 + 谓语）?<br>
+        <b>Where do you live?</b>　<span class="zh">你住在哪儿？</span><br>
+        <b>Why did he leave?</b>　<span class="zh">他为什么离开？</span>
+      </div>
+    </div>
+
+    <p class="lead"><b>疑问词家族：</b></p>
+    <div class="signs">
+      <span class="sign"><b>what</b> 什么</span>
+      <span class="sign"><b>who</b> 谁（主格）</span>
+      <span class="sign"><b>whom</b> 谁（宾格）</span>
+      <span class="sign"><b>whose</b> 谁的</span>
+      <span class="sign"><b>which</b> 哪一个</span>
+      <span class="sign"><b>when</b> 何时</span>
+      <span class="sign"><b>where</b> 何地</span>
+      <span class="sign"><b>why</b> 为什么</span>
+      <span class="sign"><b>how</b> 怎样</span>
+    </div>
+
+    <p class="lead"><b>How 的组合是四级高频：</b></p>
+    <table>
+      <thead><tr><th class="col-pat">组合</th><th class="col-use">含义</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr><td class="pat">how many</td><td class="col-use">多少（可数）</td><td class="eg"><b>How many books do you have?</b></td></tr>
+        <tr><td class="pat">how much</td><td class="col-use">多少（不可数）/ 多少钱</td><td class="eg"><b>How much water is left?</b><span class="zh"> 还剩多少水？</span></td></tr>
+        <tr><td class="pat">how long</td><td class="col-use">多长（时间/长度）</td><td class="eg"><b>How long will it take?</b></td></tr>
+        <tr><td class="pat">how often</td><td class="col-use">多久一次（频率）</td><td class="eg"><b>How often do you exercise?</b></td></tr>
+        <tr><td class="pat">how far</td><td class="col-use">多远（距离）</td><td class="eg"><b>How far is the station?</b></td></tr>
+        <tr><td class="pat">how soon</td><td class="col-use">多久以后（in + 时间）</td><td class="eg"><b>How soon will he come?</b></td></tr>
+        <tr><td class="pat">how old</td><td class="col-use">多大年龄</td><td class="eg"><b>How old is she?</b></td></tr>
+      </tbody>
+    </table>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>唯一例外：疑问词本身作主语时，不倒装。</b><span style="font-family:Georgia,serif;">Who broke the window?</span> ✓（who 是主语）／<span style="font-family:Georgia,serif;">Who did you see?</span> ✓（who 是宾语，要倒装）。</span>
+    </div>
+  </section>
+
+  <!-- 五 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">5</span>
+      <h2>疑问句三：选择疑问句</h2>
+      <span class="en">Alternative Questions</span>
+      <span class="note">用 or 连接两个选项，不能用 Yes / No 答</span>
+    </div>
+    <p class="lead">选择疑问句提供<b>两个或多个选项</b>让对方挑，通常用 <span style="font-family:Georgia,serif;">or</span> 连接。</p>
+    <div class="formula">
+      <div class="lab">两种形式</div>
+      <div class="f">
+        一般选择：<em>一般疑问句</em> + or + 选项?<br>
+        <b>Do you want tea or coffee?</b>　<span class="zh">你要茶还是咖啡？</span><br><br>
+        特殊选择：<em>疑问词</em> + 一般疑问句 + A or B?<br>
+        <b>Which do you prefer, tea or coffee?</b>　<span class="zh">你更喜欢哪个，茶还是咖啡？</span>
+      </div>
+    </div>
+    <div class="vs">
+      <div class="box bad">
+        <div class="t">✗ 错误回答</div>
+        <p class="en">Yes, tea.</p>
+        <p>选择疑问句不能用 Yes / No 回答。</p>
+      </div>
+      <div class="box good">
+        <div class="t">✓ 正确回答</div>
+        <p class="en">Tea, please.</p>
+        <p>直接给出所选的那一项。</p>
+      </div>
+    </div>
+    <p class="lead"><b>语调规律（听力常考）：</b>前面的选项用<b>升调</b>，最后一个选项用<b>降调</b>，表示列举结束。</p>
+  </section>
+
+  <!-- 六 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">6</span>
+      <h2>疑问句四：反意疑问句（重点）</h2>
+      <span class="en">Tag Questions</span>
+      <span class="note">四级选择题的"送分题"，也是"送命题"</span>
+    </div>
+    <p class="lead">反意疑问句 = <b>陈述部分 + 简短附加问句</b>。基本规则只有一条，但特殊情况特别多。</p>
+    <div class="mnemonic">
+      <span class="k">总原则</span>
+      <span class="v"><em>前肯后否，前否后肯</em>；主语用代词；时态与主句一致。</span>
+    </div>
+
+    <div class="formula">
+      <div class="lab">基础示例</div>
+      <div class="f">
+        <b>You are a student, aren't you?</b>　<span class="zh">前肯 → 后否</span><br>
+        <b>She doesn't like coffee, does she?</b>　<span class="zh">前否 → 后肯</span>
+      </div>
+    </div>
+
+    <p class="lead"><b>下面是必须单独记的十余种特殊情况，按考试频率排序：</b></p>
+    <table>
+      <thead><tr><th class="col-pat">陈述部分</th><th class="col-use">附加疑问</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">I am ...</td>
+          <td class="col-use">aren't I?</td>
+          <td class="eg"><b>I am late, aren't I?</b><span class="zh"> 我迟到了，是吧？</span></td>
+        </tr>
+        <tr>
+          <td class="pat">Let's ...</td>
+          <td class="col-use">shall we?</td>
+          <td class="eg"><b>Let's go, shall we?</b><span class="zh"> 咱们走吧，好吗？</span></td>
+        </tr>
+        <tr>
+          <td class="pat">Let us ...（请求允许）</td>
+          <td class="col-use">will you?</td>
+          <td class="eg"><b>Let us go, will you?</b><span class="zh"> 让我们走吧，行吗？</span></td>
+        </tr>
+        <tr>
+          <td class="pat">祈使句</td>
+          <td class="col-use">will you?</td>
+          <td class="eg"><b>Open the door, will you?</b><span class="zh"> 开下门好吗？</span></td>
+        </tr>
+        <tr>
+          <td class="pat">There be ...</td>
+          <td class="col-use">isn't / aren't there?</td>
+          <td class="eg"><b>There is a book, isn't there?</b><span class="zh"> 有本书，对吧？</span></td>
+        </tr>
+        <tr>
+          <td class="pat">含有 never / hardly / little / few / no</td>
+          <td class="col-use">用肯定形式</td>
+          <td class="eg"><b>He never lies, does he?</b><span class="zh"> 他从不撒谎，对吧？</span></td>
+        </tr>
+        <tr>
+          <td class="pat">must（表"必须"）</td>
+          <td class="col-use">needn't</td>
+          <td class="eg"><b>You must go, needn't you?</b></td>
+        </tr>
+        <tr>
+          <td class="pat">must（表"推测"）</td>
+          <td class="col-use">看后面的时间</td>
+          <td class="eg"><b>He must be tired, isn't he?</b><span class="zh"> 他一定累了，对吧？</span></td>
+        </tr>
+        <tr>
+          <td class="pat">used to</td>
+          <td class="col-use">didn't ... use to / usedn't</td>
+          <td class="eg"><b>He used to smoke, didn't he?</b></td>
+        </tr>
+        <tr>
+          <td class="pat">had better</td>
+          <td class="col-use">hadn't</td>
+          <td class="eg"><b>You'd better go, hadn't you?</b></td>
+        </tr>
+        <tr>
+          <td class="pat">would rather</td>
+          <td class="col-use">wouldn't</td>
+          <td class="eg"><b>You'd rather stay, wouldn't you?</b></td>
+        </tr>
+        <tr>
+          <td class="pat">everyone / everybody / nobody</td>
+          <td class="col-use">they</td>
+          <td class="eg"><b>Everyone knows it, don't they?</b></td>
+        </tr>
+        <tr>
+          <td class="pat">this / that</td>
+          <td class="col-use">it</td>
+          <td class="eg"><b>That is your bag, isn't it?</b></td>
+        </tr>
+        <tr>
+          <td class="pat">I wish ...</td>
+          <td class="col-use">may I?</td>
+          <td class="eg"><b>I wish to go, may I?</b></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>回答规则与否定疑问句完全相同：</b>只看事实，不看对方怎么问。<span style="font-family:Georgia,serif;">He isn't a doctor, is he?</span> 如果他确实是医生，回答 <b>Yes, he is.</b>（不，他是）。</span>
+    </div>
+  </section>
+
+  <!-- 七 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">7</span>
+      <h2>祈使句：要求别人做事</h2>
+      <span class="en">Imperative Sentences</span>
+      <span class="note">核心：动词原形开头，主语 you 省略</span>
+    </div>
+    <p class="lead">祈使句表达<b>命令、请求、建议、警告或禁止</b>，主语默认是 you，通常不写出来。</p>
+    <div class="formula">
+      <div class="lab">核心公式</div>
+      <div class="f">
+        <em>动词原形</em> + 其他（+ please）<br>
+        <b>Come in, please.</b>　<span class="zh">请进。</span>　<b>Don't be late.</b>　<span class="zh">别迟到。</span>
+      </div>
+    </div>
+
+    <p class="lead"><b>六种常见形式速查：</b></p>
+    <table>
+      <thead><tr><th class="col-no">#</th><th class="col-pat">句型</th><th class="col-use">作用</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr><td class="col-no">1</td><td class="pat">动词原形 + 其他</td><td class="col-use">最基本</td><td class="eg"><b>Sit down, please.</b></td></tr>
+        <tr><td class="col-no">2</td><td class="pat">Be + 表语</td><td class="col-use">be 动词型</td><td class="eg"><b>Be careful!</b><span class="zh"> 小心！</span></td></tr>
+        <tr><td class="col-no">3</td><td class="pat">Do + 原形</td><td class="col-use">强调"务必"</td><td class="eg"><b>Do come in.</b><span class="zh"> 务必进来。</span></td></tr>
+        <tr><td class="col-no">4</td><td class="pat">Don't / Never + 原形</td><td class="col-use">否定</td><td class="eg"><b>Never give up.</b><span class="zh"> 永不放弃。</span></td></tr>
+        <tr><td class="col-no">5</td><td class="pat">Let's / Let us + 原形</td><td class="col-use">建议一起做</td><td class="eg"><b>Let's go.</b><span class="zh"> 咱们走吧。</span></td></tr>
+        <tr><td class="col-no">6</td><td class="pat">祈使句 + and / or</td><td class="col-use">等价 if 条件句</td><td class="eg"><b>Hurry up, or you'll be late.</b></td></tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;">祈使句的<b>反意疑问</b>几乎只用 <span style="font-family:Georgia,serif;">will you</span>；<span style="font-family:Georgia,serif;">Let's</span> 用 <span style="font-family:Georgia,serif;">shall we</span>。这一点在反意疑问句那一节已经讲过，务必成对记忆。</p>
+    <a class="link" href="四级语法-祈使句考点全解.html">→ 延伸阅读：祈使句考点全解（单独专题页）</a>
+  </section>
+
+  <!-- 八 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">8</span>
+      <h2>感叹句：What 与 How 怎么选</h2>
+      <span class="en">Exclamatory Sentences</span>
+      <span class="note">看中心词是名词还是形容词，一步定 What / How</span>
+    </div>
+    <p class="lead">感叹句只有两个引导词：<span style="font-family:Georgia,serif;">What</span> 和 <span style="font-family:Georgia,serif;">How</span>。选错的根本原因是不清楚<b>中心词是什么词性</b>。</p>
+
+    <div class="mnemonic">
+      <span class="k">一句话口诀</span>
+      <span class="v"><em>What</em> 管名词，<em>How</em> 管形容词 / 副词。<span style="font-size:12px;color:#a9c4da;">（What 后面紧跟名词或 a/an + 形容词 + 名词；How 后面紧跟形容词或副词。）</span></span>
+    </div>
+
+    <table>
+      <thead><tr><th class="col-pat">句型</th><th class="col-use">公式</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">What + a/an + adj + 单数名词</td>
+          <td class="col-use">What 型（单数）</td>
+          <td class="eg"><b>What a good boy (he is)!</b><span class="zh"> 多好的男孩！</span></td>
+        </tr>
+        <tr>
+          <td class="pat">What + adj + 复数名词</td>
+          <td class="col-use">What 型（复数）</td>
+          <td class="eg"><b>What beautiful flowers!</b><span class="zh"> 多美的花！</span></td>
+        </tr>
+        <tr>
+          <td class="pat">What + adj + 不可数名词</td>
+          <td class="col-use">What 型（不可数）</td>
+          <td class="eg"><b>What fine weather!</b><span class="zh"> 多好的天气！</span></td>
+        </tr>
+        <tr>
+          <td class="pat">How + adj / adv</td>
+          <td class="col-use">How 型</td>
+          <td class="eg"><b>How beautiful (the flowers are)!</b><span class="zh"> 多美啊！</span></td>
+        </tr>
+        <tr>
+          <td class="pat">How + adj + a/an + 单数名词</td>
+          <td class="col-use">How 型（易错）</td>
+          <td class="eg"><b>How good a boy he is!</b><span class="zh"> 他是个多好的男孩！</span></td>
+        </tr>
+        <tr>
+          <td class="pat">How + 主语 + 谓语</td>
+          <td class="col-use">How 单独感叹</td>
+          <td class="eg"><b>How time flies!</b><span class="zh"> 时光飞逝！</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;"><b>三步判断法：</b></p>
+    <div class="steps">
+      <div class="step">
+        <span class="n">1</span>
+        <h4>找中心词</h4>
+        <p>看感叹的对象是谁：是"东西"还是"程度"。</p>
+      </div>
+      <div class="step">
+        <span class="n">2</span>
+        <h4>判断词性</h4>
+        <p>中心词是名词 → 用 What；是形容词/副词 → 用 How。</p>
+      </div>
+      <div class="step">
+        <span class="n">3</span>
+        <h4>检查冠词</h4>
+        <p>单数可数名词前别丢 a/an；复数、不可数不加 a。</p>
+      </div>
+    </div>
+
+    <div class="vs">
+      <div class="box bad">
+        <div class="t">✗ 高频错句</div>
+        <p class="en">How a beautiful girl!</p>
+        <p>中心词是名词 girl，应该用 What。</p>
+        <p class="en">What beautiful weather it is!<span style="font-size:11px;color:#7d8fa2;"> （这句是对的）</span></p>
+      </div>
+      <div class="box good">
+        <div class="t">✓ 正确表达</div>
+        <p class="en">What a beautiful girl!</p>
+        <p>What + a + adj + 单数可数名词。</p>
+        <p class="en">How beautiful the girl is!</p>
+      </div>
+    </div>
+
+    <p class="lead">口语和书面语中常省略主语和谓语，只留感叹核心：<span style="font-family:Georgia,serif;">What a pity!</span>（真可惜！）／<span style="font-family:Georgia,serif;">How nice!</span>（太好了！）</p>
+  </section>
+
+  <!-- 九 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">9</span>
+      <h2>四种句类的相互转换</h2>
+      <span class="en">Sentence Type Conversion</span>
+      <span class="note">同一件事，四种说法</span>
+    </div>
+    <p class="lead">同一个内容，换一种句类就是换一种"语气和目的"。这在写作和口语中非常实用。</p>
+    <table>
+      <thead><tr><th class="col-use">句类</th><th class="col-pat">表达</th><th>语气效果</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">陈述句</td>
+          <td class="pat">You are very kind.</td>
+          <td class="eg">客观陈述，平实。</td>
+        </tr>
+        <tr>
+          <td class="col-use">疑问句</td>
+          <td class="pat">Are you kind?</td>
+          <td class="eg">求证信息，带疑问。</td>
+        </tr>
+        <tr>
+          <td class="col-use">祈使句</td>
+          <td class="pat">Be kind to others.</td>
+          <td class="eg">提出要求，带指令性。</td>
+        </tr>
+        <tr>
+          <td class="col-use">感叹句</td>
+          <td class="pat">How kind you are!</td>
+          <td class="eg">强烈赞许，带情绪。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;"><b>写作提分技巧：</b>把平淡的陈述句改成反问句或感叹句，能立刻增强语气。</p>
+    <div class="formula">
+      <div class="lab">改前 → 改后</div>
+      <div class="f">
+        <b>We should protect the environment.</b><span class="zh">（陈述，平淡）</span><br>
+        → <b>Shouldn't we protect the environment?</b><span class="zh">（反问，更有力）</span><br>
+        → <b>What a beautiful world we live in!</b><span class="zh">（感叹，更有感染力）</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 十 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">10</span>
+      <h2>四级考点：四类句子怎么考</h2>
+      <span class="en">Exam Focus</span>
+      <span class="note">听力语调 + 语法选择 + 写作提分</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">题型</th><th class="col-pat">考法</th><th>应对</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">听力</td>
+          <td class="pat">语调辨义</td>
+          <td class="eg">一般疑问句<b>升调</b>；特殊疑问句<b>降调</b>；选择疑问句<b>前升后降</b>；反意疑问句降调表示"确认"，升调表示"不确定"。</td>
+        </tr>
+        <tr>
+          <td class="col-use">语法选择</td>
+          <td class="pat">反意疑问附加部分</td>
+          <td class="eg">抓四个变量：<b>主语、时态、肯定/否定、特殊结构</b>。只要有一个不匹配，选项立刻排除。</td>
+        </tr>
+        <tr>
+          <td class="col-use">语法选择</td>
+          <td class="pat">部分否定</td>
+          <td class="eg">看到 <b>not all / not both / not every</b>，翻译成"并非全都"，不要译成"全都不"。</td>
+        </tr>
+        <tr>
+          <td class="col-use">阅读</td>
+          <td class="pat">反问句表强调</td>
+          <td class="eg">文中出现反问句，往往不是真的问，而是<b>强调观点</b>，理解时按肯定陈述处理。</td>
+        </tr>
+        <tr>
+          <td class="col-use">写作 / 翻译</td>
+          <td class="pat">感叹句增色</td>
+          <td class="eg">倡议、号召类段落用感叹句收尾，语气更饱满；但一篇作文不宜超过两处。</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="tips">
+    <h3>十二个易错点 · 考前必看</h3>
+    <ul>
+      <li><b>not all ≠ none：</b><span class="en">Not all</span> 是"并非全部"，<span class="en">none</span> 才是"全都不"。</li>
+      <li><b>否定疑问句答语看事实：</b>喜欢就答 <span class="en">Yes, I do.</span>，别被中文"是的/不是"带偏。</li>
+      <li><b>疑问词作主语不倒装：</b><span class="en">Who broke it?</span> ✓，<span class="en">Who did break it?</span> 只在强调时用。</li>
+      <li><b>选择疑问句不用 Yes / No：</b>直接回答所选项。</li>
+      <li><b>I am 的反意疑问用 aren't I：</b>不是 <span class="en">amn't I</span>。</li>
+      <li><b>Let's 用 shall we，Let us 用 will you：</b>这对选项几乎年年出现。</li>
+      <li><b>含 never / hardly 的句子，附加疑问用肯定：</b><span class="en">He hardly speaks, does he?</span></li>
+      <li><b>must 表推测看时间：</b><span class="en">He must be tired, isn't he?</span>；表"必须"用 <span class="en">needn't</span>。</li>
+      <li><b>What 管名词，How 管形容词：</b><span class="en">How a beautiful girl</span> ✗ → <span class="en">What a beautiful girl</span> ✓。</li>
+      <li><b>不可数名词前不加 a：</b><span class="en">What fine weather!</span> ✓，<span class="en">What a fine weather</span> ✗。</li>
+      <li><b>祈使句永远用动词原形：</b><span class="en">Don't tells him</span> ✗ → <span class="en">Don't tell him</span> ✓。</li>
+      <li><b>反问句理解成强调：</b>阅读中 <span class="en">Who doesn't know it?</span> 意思是"谁都知道"。</li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    <span>CET-4 句型专题 02 · 按用途分 · 四大句类</span>
+    <span>上一篇：按结构分 · 七种基本句型 ／ 下一篇：按复杂度分</span>
+  </div>
+
+</div>
+</body>
+</html>

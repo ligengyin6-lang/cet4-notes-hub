@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学英语四级 · 句型专题 01：按结构分 · 七种基本句型</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --ink-soft:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+    --tint:#f5f8fc;
+    --tint-warm:#fbf6f2;
+    --ok:#2f7a54;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;
+    color:var(--ink);
+    line-height:1.6;
+    padding:28px 16px 56px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:960px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);
+    overflow:hidden;
+  }
+
+  /* ---------- 页眉 ---------- */
+  .hero{
+    padding:34px 44px 28px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"SVOC";
+    position:absolute;
+    right:18px;
+    top:-16px;
+    font-family:Georgia,serif;
+    font-size:120px;
+    font-weight:700;
+    letter-spacing:-6px;
+    color:rgba(255,255,255,.055);
+    line-height:1;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:#9fc3e0;
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:.02em;
+    line-height:1.3;
+  }
+  .hero h1 span{color:#ffb98a;}
+  .hero p{
+    margin-top:9px;
+    font-size:13.5px;
+    color:#c9dceb;
+    max-width:680px;
+  }
+  .stats{
+    display:flex;
+    gap:26px;
+    margin-top:20px;
+    flex-wrap:wrap;
+  }
+  .stat b{
+    display:block;
+    font-size:22px;
+    font-family:Georgia,serif;
+    color:#ffd0ae;
+    line-height:1.2;
+  }
+  .stat span{font-size:11.5px;color:#a9c4da;letter-spacing:.06em;}
+
+  /* ---------- 四页导航 ---------- */
+  .nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    padding:12px 44px;
+    background:#eef4f9;
+    border-bottom:1px solid var(--line);
+  }
+  .nav a{
+    font-size:12px;
+    padding:6px 12px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:#fff;
+    color:var(--brand-deep);
+    text-decoration:none;
+    letter-spacing:.02em;
+    transition:border-color .15s,background .15s;
+  }
+  .nav a:hover{border-color:var(--brand);}
+  .nav a.active{
+    background:var(--brand);
+    border-color:var(--brand);
+    color:#fff;
+    font-weight:700;
+  }
+
+  /* ---------- 使用说明 ---------- */
+  .howto{
+    display:flex;
+    gap:14px;
+    padding:16px 44px;
+    background:var(--tint-warm);
+    border-bottom:1px solid var(--line);
+    font-size:12.5px;
+    color:#6b5142;
+  }
+  .howto .tag{
+    flex:none;
+    font-weight:700;
+    color:var(--accent);
+    letter-spacing:.04em;
+  }
+  .howto b{color:#8f4426;}
+
+  /* ---------- 分组 ---------- */
+  .group{padding:26px 44px 4px;}
+  .group:last-of-type{padding-bottom:22px;}
+  .group-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding-bottom:9px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--brand);
+  }
+  .group-head .no{
+    font-family:Georgia,serif;
+    font-size:12px;
+    font-weight:700;
+    color:#fff;
+    background:var(--brand);
+    width:22px;height:22px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex:none;
+    transform:translateY(-1px);
+  }
+  .group-head h2{
+    font-size:16.5px;
+    font-weight:700;
+    letter-spacing:.04em;
+  }
+  .group-head .en{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#93a7bb;
+  }
+  .group-head .note{
+    margin-left:auto;
+    font-size:11.5px;
+    color:var(--ink-soft);
+    font-weight:400;
+  }
+
+  /* ---------- 段落与卡片 ---------- */
+  .lead{
+    font-size:13px;
+    color:#40536a;
+    margin-bottom:14px;
+  }
+  .lead b{color:var(--brand-deep);}
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-bottom:14px;
+  }
+  .cards.three{grid-template-columns:repeat(3,1fr);}
+  .card{
+    background:var(--tint);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 13px;
+  }
+  .card .c-no{
+    font-family:Georgia,serif;
+    font-size:11px;
+    color:#fff;
+    background:#5b7f9e;
+    width:18px;height:18px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:7px;
+  }
+  .card h3{font-size:13px;margin-bottom:4px;letter-spacing:.02em;}
+  .card p{font-size:11.5px;color:var(--ink-soft);line-height:1.65;}
+  .card .e{
+    display:block;
+    margin-top:6px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:12.5px;
+    font-style:italic;
+    color:var(--brand-deep);
+  }
+
+  /* ---------- 表格 ---------- */
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    margin-bottom:6px;
+  }
+  thead th{
+    text-align:left;
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    font-weight:600;
+    padding:0 10px 6px;
+    border-bottom:1px solid var(--line);
+  }
+  tbody tr{border-bottom:1px solid #eef3f8;}
+  tbody tr:nth-child(even){background:#fafcfe;}
+  tbody td{
+    padding:9px 10px;
+    vertical-align:top;
+  }
+  .col-no{width:34px;color:#9fb0c0;font-family:Georgia,serif;}
+  .col-pat{width:196px;}
+  .col-use{width:124px;color:var(--brand-deep);font-weight:600;}
+  .pat{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:13px;
+    color:var(--brand-deep);
+    font-weight:700;
+  }
+  .pat .opt{font-style:italic;font-weight:400;color:#7d8fa2;}
+  .eg{color:#33475b;line-height:1.85;}
+  .eg b{font-weight:700;color:var(--ink);font-family:Georgia,"Times New Roman",serif;}
+  .eg .zh{color:#7d8fa2;font-size:12px;}
+  .eg i{color:#c0cbd7;font-style:normal;padding:0 3px;}
+  .eg.wrong b{color:#b03a2e;}
+  .eg.right b{color:var(--ok);}
+  .tagx{
+    display:inline-block;
+    font-size:10px;
+    letter-spacing:.08em;
+    padding:0 5px;
+    border-radius:3px;
+    margin-right:4px;
+    vertical-align:1px;
+  }
+  .tagx.bad{background:#fbe9e7;color:#b03a2e;}
+  .tagx.good{background:#e6f3ec;color:var(--ok);}
+
+  /* ---------- 公式块 ---------- */
+  .formula{
+    background:var(--tint);
+    border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0;
+    padding:13px 18px;
+    margin-bottom:12px;
+  }
+  .formula .lab{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    margin-bottom:5px;
+  }
+  .formula .f{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:14px;
+    color:var(--brand-deep);
+    line-height:1.95;
+  }
+  .formula .f em{font-style:italic;color:var(--accent);font-weight:700;}
+  .formula .f .zh{font-family:"Microsoft YaHei",sans-serif;font-size:12px;color:#7d8fa2;font-style:normal;}
+  .formula.alt{border-left-color:var(--accent);background:var(--tint-warm);}
+
+  /* ---------- 口诀框 ---------- */
+  .mnemonic{
+    display:flex;
+    gap:14px;
+    align-items:flex-start;
+    background:var(--brand-deep);
+    color:#dbe9f5;
+    border-radius:10px;
+    padding:16px 20px;
+    margin-bottom:16px;
+  }
+  .mnemonic .k{
+    flex:none;
+    font-size:10.5px;
+    letter-spacing:.18em;
+    color:#8fb4d1;
+    text-transform:uppercase;
+    padding-top:3px;
+  }
+  .mnemonic .v{font-size:13.5px;line-height:1.9;}
+  .mnemonic em{color:#ffb98a;font-style:normal;font-weight:700;}
+
+  /* ---------- 步骤 ---------- */
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    margin-bottom:16px;
+  }
+  .step{
+    position:relative;
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:13px 15px 13px 44px;
+    background:var(--tint);
+  }
+  .step .n{
+    position:absolute;
+    left:13px;top:14px;
+    width:20px;height:20px;
+    border-radius:50%;
+    background:var(--brand);
+    color:#fff;
+    font-family:Georgia,serif;
+    font-size:11px;
+    font-weight:700;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .step h4{font-size:12.5px;margin-bottom:3px;}
+  .step p{font-size:11.5px;color:var(--ink-soft);line-height:1.6;}
+
+  /* ---------- 正误对比 ---------- */
+  .vs{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-bottom:12px;
+  }
+  .vs .box{
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 14px;
+    background:#fff;
+  }
+  .vs .box .t{
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    margin-bottom:6px;
+    font-weight:700;
+  }
+  .vs .box.bad{border-color:#f0cfc9;background:#fdf7f6;}
+  .vs .box.bad .t{color:#b03a2e;}
+  .vs .box.good{border-color:#cbe5d8;background:#f5fbf8;}
+  .vs .box.good .t{color:var(--ok);}
+  .vs .box p{font-size:12.5px;color:#40536a;line-height:1.75;}
+  .vs .box .en{font-family:Georgia,"Times New Roman",serif;font-size:13px;color:var(--ink);}
+
+  /* ---------- 提示条 ---------- */
+  .warn{
+    display:flex;
+    gap:10px;
+    background:#fdf7f6;
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    padding:11px 16px;
+    margin-bottom:12px;
+    font-size:12.5px;
+    color:#6b4a3d;
+  }
+  .warn b{color:#8f4426;}
+
+  /* ---------- 徽章 ---------- */
+  .signs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:4px 0 16px;
+  }
+  .sign{
+    display:inline-flex;
+    align-items:baseline;
+    gap:6px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+    font-size:12px;
+    color:#40536a;
+  }
+  .sign b{
+    font-family:Georgia,"Times New Roman",serif;
+    color:var(--brand-deep);
+    font-size:12.5px;
+  }
+
+  /* ---------- 页脚 ---------- */
+  .tips{
+    margin:6px 44px 0;
+    padding:18px 22px;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    font-size:12.5px;
+  }
+  .tips h3{
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+    margin-bottom:9px;
+    text-transform:uppercase;
+  }
+  .tips ul{list-style:none;}
+  .tips li{
+    position:relative;
+    padding-left:15px;
+    margin-bottom:6px;
+    color:#40536a;
+  }
+  .tips li::before{
+    content:"";
+    position:absolute;
+    left:0;top:9px;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:#9db3c8;
+  }
+  .tips b{color:var(--brand-deep);}
+  .tips .en{font-family:Georgia,"Times New Roman",serif;}
+  .foot{
+    padding:20px 44px 26px;
+    font-size:11px;
+    color:#9fb0c0;
+    display:flex;
+    justify-content:space-between;
+    letter-spacing:.05em;
+  }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:720px){
+    .cards,.cards.three{grid-template-columns:1fr 1fr;}
+    .steps{grid-template-columns:1fr;}
+    .vs{grid-template-columns:1fr;}
+    .hero,.howto,.group,.tips,.foot,.nav{padding-left:20px;padding-right:20px;}
+    .group-head{flex-wrap:wrap;}
+    .group-head .note{margin-left:0;width:100%;}
+    table{font-size:12px;}
+    .col-pat,.col-use{width:auto;}
+    .foot{flex-direction:column;gap:5px;}
+  }
+
+  /* ---------- 打印 ---------- */
+  @page{size:A4;margin:12mm 10mm;}
+  @media print{
+    body{background:#fff;padding:0;font-size:11.5px;}
+    .sheet{box-shadow:none;border-radius:0;max-width:none;}
+    .nav{display:none;}
+    .hero{padding:20px 22px 16px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .hero::after{display:none;}
+    .hero h1{font-size:21px;}
+    .hero p{font-size:11px;}
+    .howto,.group,.tips,.foot{padding-left:22px;padding-right:22px;}
+    .group{padding-top:14px;break-inside:avoid;}
+    .group-head{break-after:avoid;}
+    table{font-size:10.5px;}
+    thead{display:table-header-group;}
+    tr{break-inside:avoid;}
+    tbody td{padding:5px 8px;}
+    .eg{line-height:1.6;}
+    .cards{grid-template-columns:repeat(4,1fr);}
+    .card,.formula,.tips,.signs,.mnemonic,.step,.vs .box,.warn{break-inside:avoid;}
+    .group-head .no,.pat,.tagx,.sign,.card,.mnemonic,.step .n{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="hero">
+    <div class="kicker">CET-4 · Sentence Patterns 01</div>
+    <h1>按结构分 · <span>七种基本句型</span></h1>
+    <p>再长的英语句子，剥掉定语、状语、插入语之后，主干一定落在这七种句型之一。掌握它，就等于拿到了拆解所有长难句的通用钥匙。</p>
+    <div class="stats">
+      <div class="stat"><b>7</b><span>基本句型</span></div>
+      <div class="stat"><b>6</b><span>句子成分</span></div>
+      <div class="stat"><b>60+</b><span>典型例句</span></div>
+      <div class="stat"><b>10</b><span>易错点</span></div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <a class="active" href="四级句型-01-按结构-七种基本句型.html">01 按结构 · 七种句型</a>
+    <a href="四级句型-02-按用途-四大句类.html">02 按用途 · 四大句类</a>
+    <a href="四级句型-03-按复杂度-简单并列复合.html">03 按复杂度 · 三类组合</a>
+    <a href="四级句型-04-特殊句型-九大结构.html">04 特殊句型 · 九大结构</a>
+  </nav>
+
+  <div class="howto">
+    <span class="tag">读法</span>
+    <span>先看成分表，搞清"主谓宾表补状"到底指什么；再背七种公式；最后对着<b>正误对比</b>看动词性质。记住一句话：<b>句型由谓语动词决定，不由主语决定。</b></span>
+  </div>
+
+  <!-- 一 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">1</span>
+      <h2>为什么先学"结构"</h2>
+      <span class="en">Why Structure First</span>
+      <span class="note">结构是句子的骨架，词汇只是血肉</span>
+    </div>
+    <p class="lead">学英语句型，最忌讳一上来就背"定语从句、状语从句"这些名字。正确顺序是：<b>先认骨架，再挂装饰</b>。骨架就是基本句型，装饰就是定语、状语、插入语、从句。骨架认错了，装饰挂得再多也读不懂。</p>
+
+    <div class="mnemonic">
+      <span class="k">核心口诀</span>
+      <span class="v">一个句子只有<em>一个核心谓语</em>；<em>谓语动词的性质</em>决定句型；<em>主语是谁</em>不影响句型。</span>
+    </div>
+
+    <p class="lead">拿到任何一句话，按下面三步走，5 秒就能定出骨架：</p>
+    <div class="steps">
+      <div class="step">
+        <span class="n">1</span>
+        <h4>先找谓语动词</h4>
+        <p>句子里那个"有时态变化"的词，就是谓语。它通常只有一个。</p>
+      </div>
+      <div class="step">
+        <span class="n">2</span>
+        <h4>判断动词性质</h4>
+        <p>不及物？及物？系动词？双宾？带宾补？性质决定后面接什么。</p>
+      </div>
+      <div class="step">
+        <span class="n">3</span>
+        <h4>套进七种公式</h4>
+        <p>对号入座，主干立刻清晰，剩下的全是修饰成分。</p>
+      </div>
+    </div>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>最常见的误区：</b>把"主语"当成句型依据。实际上 <span style="font-family:Georgia,serif;">I</span> 既可以出现在 <span style="font-family:Georgia,serif;">I run.</span>（SV），也可以出现在 <span style="font-family:Georgia,serif;">I love it.</span>（SVO）里。变的永远是<b>动词</b>。</span>
+    </div>
+  </section>
+
+  <!-- 二 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">2</span>
+      <h2>六个句子成分，一次讲透</h2>
+      <span class="en">Six Sentence Elements</span>
+      <span class="note">别背术语，用"谁 + 干什么"去理解</span>
+    </div>
+    <p class="lead">英语句子的成分其实和中文的"谁、干什么、对谁、怎么样"高度对应。先建立直觉，再记英文缩写。</p>
+    <table>
+      <thead><tr><th class="col-use">成分</th><th class="col-pat">英文 / 缩写</th><th>一句话理解</th><th>例子</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">主语</td>
+          <td class="pat">Subject（S）</td>
+          <td class="eg">句子在讲"<b>谁</b>"或"<b>什么</b>"，是动作的发出者。<span class="zh">常由名词、代词、动名词、从句充当。</span></td>
+          <td class="eg"><b>Students</b> study hard.</td>
+        </tr>
+        <tr>
+          <td class="col-use">谓语</td>
+          <td class="pat">Verb（V）</td>
+          <td class="eg">句子的<b>心脏</b>，说明"做什么"或"是什么"。<span class="zh">有时态、人称变化的就是它。</span></td>
+          <td class="eg">Students <b>study</b> hard.</td>
+        </tr>
+        <tr>
+          <td class="col-use">宾语</td>
+          <td class="pat">Object（O）</td>
+          <td class="eg">动作的<b>承受者</b>，回答"对谁做 / 做了什么"。</td>
+          <td class="eg">I love <b>English</b>.</td>
+        </tr>
+        <tr>
+          <td class="col-use">表语</td>
+          <td class="pat">Predicative（P）</td>
+          <td class="eg">跟在<b>系动词</b>后面，说明主语"是什么 / 怎么样"。</td>
+          <td class="eg">She is <b>a teacher</b>.</td>
+        </tr>
+        <tr>
+          <td class="col-use">宾补</td>
+          <td class="pat">Complement（C）</td>
+          <td class="eg">补充说明<b>宾语</b>的状态或身份，删掉句子就不完整。</td>
+          <td class="eg">We made him <b>happy</b>.</td>
+        </tr>
+        <tr>
+          <td class="col-use">状语</td>
+          <td class="pat">Adverbial（A）</td>
+          <td class="eg">交代<b>时间、地点、原因、方式、程度</b>，位置灵活。</td>
+          <td class="eg">He works <b>hard</b>.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:8px;">注意区分：<b>表语说明主语，宾补说明宾语</b>。这两个是初学者最容易混淆的一对。</p>
+  </section>
+
+  <!-- 三 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">3</span>
+      <h2>七种句型总表</h2>
+      <span class="en">The Seven Patterns</span>
+      <span class="note">教材常说"五种"，其实漏掉了 SVA 和 SVOA</span>
+    </div>
+    <p class="lead">国内教材普遍讲"五种基本句型"：SV、SVO、SVP、SVOO、SVOC。但按国际通行的 Quirk 语法体系，完整是<b>七种</b>——多出来的 <b>SVA</b> 和 <b>SVOA</b>，是因为其中的状语<b>删不掉</b>。</p>
+    <table>
+      <thead><tr><th class="col-no">#</th><th class="col-pat">句型</th><th class="col-use">公式</th><th>典型例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-no">1</td>
+          <td class="pat">SV</td>
+          <td class="col-use">主 + 谓</td>
+          <td class="eg"><b>Birds fly.</b><span class="zh"> 鸟儿飞。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">2</td>
+          <td class="pat">SVA</td>
+          <td class="col-use">主 + 谓 + 状</td>
+          <td class="eg"><b>He lives in Beijing.</b><span class="zh"> 他住在北京。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">3</td>
+          <td class="pat">SVO</td>
+          <td class="col-use">主 + 谓 + 宾</td>
+          <td class="eg"><b>I love English.</b><span class="zh"> 我爱英语。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">4</td>
+          <td class="pat">SVOA</td>
+          <td class="col-use">主 + 谓 + 宾 + 状</td>
+          <td class="eg"><b>He put the book on the desk.</b><span class="zh"> 他把书放在桌上。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">5</td>
+          <td class="pat">SVP（SVC）</td>
+          <td class="col-use">主 + 系 + 表</td>
+          <td class="eg"><b>She is a teacher.</b><span class="zh"> 她是老师。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">6</td>
+          <td class="pat">SVOO</td>
+          <td class="col-use">主 + 谓 + 间宾 + 直宾</td>
+          <td class="eg"><b>He gave me a book.</b><span class="zh"> 他给了我一本书。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">7</td>
+          <td class="pat">SVOC</td>
+          <td class="col-use">主 + 谓 + 宾 + 宾补</td>
+          <td class="eg"><b>We elected him monitor.</b><span class="zh"> 我们选他当班长。</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="formula alt">
+      <div class="lab">补充 · 存现句</div>
+      <div class="f">
+        <em>There be</em> + 名词 + 地点　<span class="zh">表"某处存在某物"，本质是倒装，独立成一类</span><br>
+        <b>There is a book on the desk.</b>　<span class="zh">桌上有一本书。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">4</span>
+      <h2>逐个精讲：SV 与 SVA</h2>
+      <span class="en">SV &amp; SVA</span>
+      <span class="note">不及物动词的两种归宿</span>
+    </div>
+
+    <p class="lead"><b>SV（主 + 谓）</b>是最简单的句型，谓语是<b>不及物动词</b>，后面不接宾语。句子说完就完整了。</p>
+    <div class="formula">
+      <div class="lab">公式 · SV</div>
+      <div class="f">
+        主语 + <em>不及物动词</em>（+ 可选状语）<br>
+        <b>Birds fly.</b>　<span class="zh">鸟会飞。</span>　<b>The baby is crying.</b>　<span class="zh">婴儿在哭。</span><br>
+        <b>Time flies.</b>　<span class="zh">时光飞逝。</span>　<b>My head aches.</b>　<span class="zh">我头疼。</span>
+      </div>
+    </div>
+    <p class="lead">常见的不及物动词有：<span style="font-family:Georgia,serif;">happen, occur, arrive, come, go, rise, fall, sleep, work, swim, laugh, cry, die, appear, disappear</span>。</p>
+
+    <p class="lead" style="margin-top:14px;"><b>SVA（主 + 谓 + 状）</b>是不及物动词的"变种"：它必须带一个<b>地点或时间状语</b>，否则句子站不住。</p>
+    <div class="formula">
+      <div class="lab">公式 · SVA</div>
+      <div class="f">
+        主语 + <em>不及物动词</em> + <em>必带状语</em><br>
+        <b>He lives in Beijing.</b>　<span class="zh">他住在北京。</span>（不能说 He lives.）<br>
+        <b>The meeting lasted two hours.</b>　<span class="zh">会议持续了两小时。</span><br>
+        <b>She sat by the window.</b>　<span class="zh">她坐在窗边。</span>
+      </div>
+    </div>
+    <div class="vs">
+      <div class="box bad">
+        <div class="t">✗ 不成立</div>
+        <p class="en">He lives.</p>
+        <p>语义残缺，听者会问"住在哪儿"。</p>
+      </div>
+      <div class="box good">
+        <div class="t">✓ 成立</div>
+        <p class="en">He lives in Shanghai.</p>
+        <p>补上地点状语，句子才完整。</p>
+      </div>
+    </div>
+    <p class="lead">这类"必带状语"的动词还有 <span style="font-family:Georgia,serif;">live, lie, sit, stay, stand, hang, last, lean</span>。判断方法：<b>删掉状语后句意是否残缺</b>，残缺就是 SVA。</p>
+  </section>
+
+  <!-- 五 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">5</span>
+      <h2>逐个精讲：SVO 与 SVOA</h2>
+      <span class="en">SVO &amp; SVOA</span>
+      <span class="note">及物动词的两种归宿</span>
+    </div>
+
+    <p class="lead"><b>SVO（主 + 谓 + 宾）</b>是考试出现频率最高的句型。谓语是<b>及物动词</b>，必须有宾语。</p>
+    <div class="formula">
+      <div class="lab">公式 · SVO</div>
+      <div class="f">
+        主语 + <em>及物动词</em> + 宾语<br>
+        <b>I love English.</b>　<span class="zh">我爱英语。</span>　<b>She reads novels.</b>　<span class="zh">她读小说。</span><br>
+        <b>He wants to go.</b>　<span class="zh">他想去。</span>（宾语是不定式）<br>
+        <b>I enjoy reading.</b>　<span class="zh">我喜欢阅读。</span>（宾语是动名词）
+      </div>
+    </div>
+    <div class="warn">
+      <span>⚠</span>
+      <span>同一个动词可能<b>既是及物又是不及物</b>，要靠语境判断：<span style="font-family:Georgia,serif;">He runs a company.</span>（及物，经营公司）／ <span style="font-family:Georgia,serif;">He runs fast.</span>（不及物，跑得快）。</span>
+    </div>
+
+    <p class="lead" style="margin-top:4px;"><b>SVOA（主 + 谓 + 宾 + 状）</b>的特点是：<b>宾语有了，但还缺一个状语</b>，句子才完整。最典型的就是 <span style="font-family:Georgia,serif;">put</span>。</p>
+    <div class="formula">
+      <div class="lab">公式 · SVOA</div>
+      <div class="f">
+        主语 + <em>及物动词</em> + 宾语 + <em>必带状语</em><br>
+        <b>He put the book on the desk.</b>　<span class="zh">他把书放在桌上。</span>（不能说 He put the book.）<br>
+        <b>She placed the vase near the window.</b>　<span class="zh">她把花瓶放在窗边。</span>
+      </div>
+    </div>
+    <div class="vs">
+      <div class="box bad">
+        <div class="t">✗ 不成立</div>
+        <p class="en">He put the book.</p>
+        <p>只说了"放书"，没说放到哪儿。</p>
+      </div>
+      <div class="box good">
+        <div class="t">✓ 成立</div>
+        <p class="en">He put the book on the desk.</p>
+        <p>补上地点状语，动作才算完成。</p>
+      </div>
+    </div>
+    <p class="lead">这类动词集中在一小撮：<span style="font-family:Georgia,serif;">put, place, lay, set, keep, leave</span>。记一个 <span style="font-family:Georgia,serif;">put ... on/in/at</span> 就够了。</p>
+  </section>
+
+  <!-- 六 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">6</span>
+      <h2>逐个精讲：SVP 主系表（重点）</h2>
+      <span class="en">Subject + Linking Verb + Predicative</span>
+      <span class="note">系动词 = 等号，主语 ≈ 表语</span>
+    </div>
+    <p class="lead">SVP 的关键不是"表语"，而是<b>认出系动词</b>。系动词不表示具体动作，只负责把主语和表语"连"起来，相当于一个<b>等号</b>。</p>
+
+    <div class="mnemonic">
+      <span class="k">判断技巧</span>
+      <span class="v">把动词换成 <em>be</em>，如果句意基本不变，那它就是<em>系动词</em>，句型就是 SVP。</span>
+    </div>
+
+    <p class="lead"><b>系动词五大类，逐类记：</b></p>
+    <table>
+      <thead><tr><th class="col-use">类别</th><th class="col-pat">常见词</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">① be 类</td>
+          <td class="pat">be（am / is / are / was / were）</td>
+          <td class="eg"><b>She is a teacher.</b><span class="zh"> 她是老师。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">② 感官类</td>
+          <td class="pat">look, sound, smell, taste, feel</td>
+          <td class="eg"><b>The soup tastes good.</b><span class="zh"> 这汤尝起来不错。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">③ 变化类</td>
+          <td class="pat">become, get, grow, turn, go, come, fall</td>
+          <td class="eg"><b>The leaves turned yellow.</b><span class="zh"> 叶子变黄了。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">④ 保持类</td>
+          <td class="pat">remain, stay, keep, continue</td>
+          <td class="eg"><b>He remained calm.</b><span class="zh"> 他保持冷静。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">⑤ 表象类</td>
+          <td class="pat">seem, appear, prove, turn out</td>
+          <td class="eg"><b>She seems tired.</b><span class="zh"> 她似乎累了。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;"><b>表语可以是哪些词？</b>比想象中丰富：</p>
+    <div class="signs">
+      <span class="sign"><b>名词</b> She is a doctor.</span>
+      <span class="sign"><b>形容词</b> He is happy.</span>
+      <span class="sign"><b>副词</b> Time is up.</span>
+      <span class="sign"><b>介词短语</b> She is in danger.</span>
+      <span class="sign"><b>不定式</b> My job is to teach.</span>
+      <span class="sign"><b>动名词</b> His hobby is reading.</span>
+      <span class="sign"><b>从句</b> The truth is that he lied.</span>
+    </div>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>最容易错的地方：</b><span style="font-family:Georgia,serif;">look</span> 后面直接跟名词/形容词才是系动词；如果跟 <span style="font-family:Georgia,serif;">at</span>，那就是及物动词短语。<span style="font-family:Georgia,serif;">She looks happy.</span>（SVP）／<span style="font-family:Georgia,serif;">She looks at me.</span>（SVO）。</span>
+    </div>
+  </section>
+
+  <!-- 七 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">7</span>
+      <h2>逐个精讲：SVOO 双宾语（重点）</h2>
+      <span class="en">Subject + Verb + Indirect Object + Direct Object</span>
+      <span class="note">"给谁 + 什么"，可换成 to / for 结构</span>
+    </div>
+    <p class="lead">双宾语 = <b>间接宾语（通常是人）+ 直接宾语（通常是物）</b>。它的试金石是：<b>能不能改写成"动词 + 直接宾语 + to/for + 间接宾语"</b>。</p>
+
+    <div class="formula">
+      <div class="lab">公式 · SVOO</div>
+      <div class="f">
+        主语 + 动词 + <em>人</em>（间宾） + <em>物</em>（直宾）<br>
+        <b>He gave me a book.</b>　<span class="zh">他给了我一本书。</span><br>
+        ＝ <b>He gave a book to me.</b>
+      </div>
+    </div>
+
+    <p class="lead"><b>哪些动词用 to，哪些用 for？</b>这是四级常考点，用一句口诀区分：</p>
+    <div class="mnemonic">
+      <span class="k">记忆口诀</span>
+      <span class="v"><em>to</em> 表"方向"——东西<em>送到</em>某人手上；<em>for</em> 表"受益"——东西<em>替</em>某人做。</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">介词</th><th class="col-pat">高频动词</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">用 to</td>
+          <td class="pat">give, send, show, bring, lend, pass, tell, teach, offer, promise, hand, throw, write, read, pay</td>
+          <td class="eg"><b>She showed me the photo.</b> ＝ She showed the photo <b>to</b> me.<span class="zh"> 她把照片给我看。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">用 for</td>
+          <td class="pat">buy, make, cook, get, find, sing, fetch, order, spare, leave</td>
+          <td class="eg"><b>She bought him a gift.</b> ＝ She bought a gift <b>for</b> him.<span class="zh"> 她给他买了件礼物。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>不能直接跟双宾语的动词：</b><span style="font-family:Georgia,serif;">explain, suggest, describe, announce</span> 必须先说物、再说人，中间加介词。<span style="font-family:Georgia,serif;">He explained the rule to us.</span> ✓ ／ <span style="font-family:Georgia,serif;">He explained us the rule.</span> ✗</span>
+    </div>
+  </section>
+
+  <!-- 八 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">8</span>
+      <h2>逐个精讲：SVOC 复合宾语（重点）</h2>
+      <span class="en">Subject + Verb + Object + Complement</span>
+      <span class="note">宾语后面再挂一个"补语"，删了就残缺</span>
+    </div>
+    <p class="lead">SVOC 的结构是 <b>动词 + 宾语 + 宾语补足语</b>。宾补负责说明宾语"是什么身份、处于什么状态"。它的试金石是：<b>宾语和补语之间能加 be / 系动词</b>。</p>
+
+    <div class="formula">
+      <div class="lab">判断技巧</div>
+      <div class="f">
+        <b>We elected him monitor.</b> → <em>He is monitor.</em> ✓　所以 monitor 是宾补<br>
+        <b>I found the book interesting.</b> → <em>The book is interesting.</em> ✓　所以 interesting 是宾补
+      </div>
+    </div>
+
+    <p class="lead"><b>宾补可以是八种形式</b>，这是 SVOC 比 SVOO 难的地方：</p>
+    <table>
+      <thead><tr><th class="col-no">#</th><th class="col-use">宾补形式</th><th class="col-pat">公式</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-no">1</td>
+          <td class="col-use">名词</td>
+          <td class="pat">make / elect / call + 宾 + 名词</td>
+          <td class="eg"><b>We elected him monitor.</b><span class="zh"> 我们选他当班长。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">2</td>
+          <td class="col-use">形容词</td>
+          <td class="pat">make / keep / find + 宾 + 形容词</td>
+          <td class="eg"><b>The news made us happy.</b><span class="zh"> 这消息让我们高兴。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">3</td>
+          <td class="col-use">带 to 的不定式</td>
+          <td class="pat">ask / tell / want / advise + 宾 + to do</td>
+          <td class="eg"><b>He asked me to leave.</b><span class="zh"> 他让我离开。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">4</td>
+          <td class="col-use">不带 to 的不定式</td>
+          <td class="pat">make / let / have / see / hear + 宾 + do</td>
+          <td class="eg"><b>I saw him enter.</b><span class="zh"> 我看见他进去了。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">5</td>
+          <td class="col-use">现在分词</td>
+          <td class="pat">see / hear / keep + 宾 + doing</td>
+          <td class="eg"><b>I saw him running.</b><span class="zh"> 我看见他正在跑。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">6</td>
+          <td class="col-use">过去分词</td>
+          <td class="pat">have / get / make + 宾 + done</td>
+          <td class="eg"><b>I had my hair cut.</b><span class="zh"> 我理了发。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">7</td>
+          <td class="col-use">副词</td>
+          <td class="pat">let / keep + 宾 + 副词</td>
+          <td class="eg"><b>Let him out.</b><span class="zh"> 让他出去。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">8</td>
+          <td class="col-use">介词短语</td>
+          <td class="pat">keep / find + 宾 + 介词短语</td>
+          <td class="eg"><b>Keep the room in order.</b><span class="zh"> 保持房间整洁。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>死记一条：</b>感官动词（see / hear / watch / notice）和使役动词（make / let / have）后面接不定式<b>要省 to</b>，但变成被动语态时 <b>to 要还原</b>：<span style="font-family:Georgia,serif;">He was made to work.</span> ✓</span>
+    </div>
+  </section>
+
+  <!-- 九 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">9</span>
+      <h2>There be 存现句</h2>
+      <span class="en">Existential Sentence</span>
+      <span class="note">"某处有某物"，注意就近原则</span>
+    </div>
+    <p class="lead">There be 句型的核心是"<b>存在</b>"，而不是"拥有"。它形式上像倒装（there 是引导词，真正的主语在 be 后面），所以单独拿出来讲。</p>
+
+    <div class="formula">
+      <div class="lab">公式 · There be</div>
+      <div class="f">
+        <em>There be</em> + 名词（真正主语） + 地点 / 时间<br>
+        <b>There is a book on the desk.</b>　<span class="zh">桌上有一本书。</span><br>
+        <b>There are many students in the hall.</b>　<span class="zh">大厅里有很多学生。</span>
+      </div>
+    </div>
+
+    <p class="lead"><b>① 就近原则：</b>当 be 后面接多个并列名词时，<b>be 的单复数看最近的那个名词</b>。</p>
+    <table>
+      <thead><tr><th class="col-pat">结构</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">There is + 单数 + and + 复数</td>
+          <td class="eg"><b>There is a pen and two books on the desk.</b><span class="zh"> 桌上有一支笔和两本书。</span>（看 a pen，用 is）</td>
+        </tr>
+        <tr>
+          <td class="pat">There are + 复数 + and + 单数</td>
+          <td class="eg"><b>There are two books and a pen on the desk.</b><span class="zh"> 桌上有两本书和一支笔。</span>（看 two books，用 are）</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;"><b>② 时态与情态：</b>There be 的 be 可以换成各种形式。</p>
+    <div class="signs">
+      <span class="sign"><b>There was / were</b> 过去有</span>
+      <span class="sign"><b>There will be</b> 将来有</span>
+      <span class="sign"><b>There has / have been</b> 已经有</span>
+      <span class="sign"><b>There used to be</b> 过去曾有</span>
+      <span class="sign"><b>There seems to be</b> 似乎有</span>
+      <span class="sign"><b>There must be</b> 一定有</span>
+    </div>
+
+    <p class="lead" style="margin-top:6px;"><b>③ There be 与 have 的区别：</b>一个讲"存在"，一个讲"拥有"。</p>
+    <div class="vs">
+      <div class="box good">
+        <div class="t">There be · 存在</div>
+        <p class="en">There is a book on the desk.</p>
+        <p>桌子上有一本书（不强调谁拥有）。</p>
+      </div>
+      <div class="box good">
+        <div class="t">have · 拥有</div>
+        <p class="en">I have a book.</p>
+        <p>我有一本书（强调归属关系）。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 十 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">10</span>
+      <h2>五组高频易混辨析</h2>
+      <span class="en">Five Confusing Pairs</span>
+      <span class="note">考试丢分基本都在这五处</span>
+    </div>
+
+    <p class="lead"><b>① SVP 还是 SVO？看动词能不能换成 be。</b></p>
+    <div class="vs">
+      <div class="box good">
+        <div class="t">SVP · 系动词</div>
+        <p class="en">She looks <b>beautiful</b>.</p>
+        <p>＝ She <b>is</b> beautiful. 成立 → 系动词，SVP。</p>
+      </div>
+      <div class="box good">
+        <div class="t">SVO · 及物动词</div>
+        <p class="en">She looks <b>at the picture</b>.</p>
+        <p>不能说 She is at the picture（语义变）→ 及物，SVO。</p>
+      </div>
+    </div>
+
+    <p class="lead" style="margin-top:12px;"><b>② SVOO 还是 SVOC？看能不能加 to / for。</b></p>
+    <div class="vs">
+      <div class="box good">
+        <div class="t">SVOO · 双宾语</div>
+        <p class="en">He gave me a book.</p>
+        <p>＝ He gave a book <b>to</b> me. 成立 → 双宾。</p>
+      </div>
+      <div class="box good">
+        <div class="t">SVOC · 复合宾语</div>
+        <p class="en">We made him monitor.</p>
+        <p>不能说 make monitor to him；但 He is monitor 成立 → 宾补。</p>
+      </div>
+    </div>
+
+    <p class="lead" style="margin-top:12px;"><b>③ 宾补还是定语？看它修饰谁、位置在哪。</b></p>
+    <div class="vs">
+      <div class="box good">
+        <div class="t">宾补 · 说明宾语状态</div>
+        <p class="en">I found the boy <b>clever</b>.</p>
+        <p>clever 说明 boy 现在的状态，可还原为 The boy is clever。</p>
+      </div>
+      <div class="box good">
+        <div class="t">定语 · 修饰宾语本身</div>
+        <p class="en">I found the <b>clever</b> boy.</p>
+        <p>clever 直接修饰 boy，和 boy 一起构成宾语。</p>
+      </div>
+    </div>
+
+    <p class="lead" style="margin-top:12px;"><b>④ 双宾语用 to 还是 for？看"方向"还是"受益"。</b></p>
+    <table>
+      <thead><tr><th class="col-use">介词</th><th class="col-pat">语义</th><th>对比例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">to</td>
+          <td class="pat">东西转移给对方</td>
+          <td class="eg"><b>I sent him a letter.</b> ＝ I sent a letter <b>to</b> him.<span class="zh"> 信寄到他手上。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">for</td>
+          <td class="pat">替对方做事 / 对方受益</td>
+          <td class="eg"><b>I cooked him a meal.</b> ＝ I cooked a meal <b>for</b> him.<span class="zh"> 我替他做了饭。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;"><b>⑤ There be 还是 have？看"存在"还是"拥有"。</b></p>
+    <table>
+      <thead><tr><th class="col-use">句型</th><th class="col-pat">核心含义</th><th>对比例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">There be</td>
+          <td class="pat">某处存在某物</td>
+          <td class="eg"><b>There are two windows in the room.</b><span class="zh"> 房间里有两扇窗。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">have</td>
+          <td class="pat">某人拥有某物</td>
+          <td class="eg"><b>I have two windows in my room.</b><span class="zh"> 我的房间有两扇窗（强调归属）。</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 十一 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">11</span>
+      <h2>四级考点：七种句型怎么用</h2>
+      <span class="en">Exam Application</span>
+      <span class="note">阅读拆句、翻译选词、写作防错</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">题型</th><th class="col-pat">考法</th><th>应对策略</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">阅读理解</td>
+          <td class="pat">长难句主干提取</td>
+          <td class="eg">先划出<b>谓语动词</b>，再找它的主语和宾语/表语，把定语、状语、从句先"括起来"不看，主干立刻出来。</td>
+        </tr>
+        <tr>
+          <td class="col-use">翻译</td>
+          <td class="pat">"有"字怎么译</td>
+          <td class="eg">表"某处存在"用 <b>There be</b>；表"某人拥有"用 <b>have</b>；表"某物具有某特征"用 <b>have / be of</b>。</td>
+        </tr>
+        <tr>
+          <td class="col-use">写作</td>
+          <td class="pat">避免残缺句</td>
+          <td class="eg">及物动词必须带宾语；<b>put / live</b> 类必须带状语；系动词后必须带表语。写完逐句检查动词"身后"是否缺东西。</td>
+        </tr>
+        <tr>
+          <td class="col-use">语法填空</td>
+          <td class="pat">系动词后接形容词</td>
+          <td class="eg">看到 <b>look / sound / taste / feel / remain</b>，后面多半填<b>形容词</b>而不是副词。</td>
+        </tr>
+        <tr>
+          <td class="col-use">改错 / 语法</td>
+          <td class="pat">双宾语介词</td>
+          <td class="eg">辨认 <b>to</b> 型还是 <b>for</b> 型动词，<b>explain / suggest</b> 不能直接接双宾。</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="tips">
+    <h3>十个易错点 · 考前必看</h3>
+    <ul>
+      <li><b>句型由谓语决定：</b>换主语不改句型，换动词才改句型。</li>
+      <li><b>系动词后面是表语不是宾语：</b><span class="en">She is happy.</span> 中 happy 是表语，SVP。</li>
+      <li><b>look at 是及物短语：</b><span class="en">look at me</span> 是 SVO，不是 SVP。</li>
+      <li><b>live / put 类必须带状语：</b><span class="en">He lives.</span> ✗ → <span class="en">He lives in Beijing.</span> ✓</li>
+      <li><b>双宾语试金石是 to / for：</b>能换成 <span class="en">动词 + 物 + to/for + 人</span> 才是 SVOO。</li>
+      <li><b>宾补试金石是加 be：</b><span class="en">We made him happy.</span> → He is happy，所以 happy 是宾补。</li>
+      <li><b>感官 / 使役动词省 to：</b><span class="en">I saw him enter.</span> ✓ 但被动要还原：<span class="en">He was seen to enter.</span></li>
+      <li><b>explain / suggest 不能双宾：</b><span class="en">explain us the rule</span> ✗ → <span class="en">explain the rule to us</span> ✓</li>
+      <li><b>There be 就近原则：</b><span class="en">There is a pen and two books.</span> 看最近的 a pen。</li>
+      <li><b>There be 不表示拥有：</b>强调"某人有"请用 <span class="en">have</span>，别一律译成 there be。</li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    <span>CET-4 句型专题 01 · 按结构分 · 七种基本句型</span>
+    <span>下一篇：按用途分 · 四大句类</span>
+  </div>
+
+</div>
+</body>
+</html>

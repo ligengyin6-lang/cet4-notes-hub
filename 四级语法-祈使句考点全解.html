@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学英语四级 · 祈使句考点全解</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --ink-soft:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+    --tint:#f5f8fc;
+    --tint-warm:#fbf6f2;
+    --ok:#2f7a54;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;
+    color:var(--ink);
+    line-height:1.6;
+    padding:28px 16px 56px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:960px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);
+    overflow:hidden;
+  }
+
+  /* ---------- 页眉 ---------- */
+  .hero{
+    padding:34px 44px 28px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"DO";
+    position:absolute;
+    right:24px;
+    top:-22px;
+    font-family:Georgia,serif;
+    font-size:160px;
+    font-weight:700;
+    letter-spacing:-8px;
+    color:rgba(255,255,255,.06);
+    line-height:1;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:#9fc3e0;
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:.02em;
+    line-height:1.3;
+  }
+  .hero h1 span{color:#ffb98a;}
+  .hero p{
+    margin-top:9px;
+    font-size:13.5px;
+    color:#c9dceb;
+    max-width:660px;
+  }
+  .stats{
+    display:flex;
+    gap:26px;
+    margin-top:20px;
+    flex-wrap:wrap;
+  }
+  .stat b{
+    display:block;
+    font-size:22px;
+    font-family:Georgia,serif;
+    color:#ffd0ae;
+    line-height:1.2;
+  }
+  .stat span{font-size:11.5px;color:#a9c4da;letter-spacing:.06em;}
+
+  /* ---------- 使用说明 ---------- */
+  .howto{
+    display:flex;
+    gap:14px;
+    padding:16px 44px;
+    background:var(--tint-warm);
+    border-bottom:1px solid var(--line);
+    font-size:12.5px;
+    color:#6b5142;
+  }
+  .howto .tag{
+    flex:none;
+    font-weight:700;
+    color:var(--accent);
+    letter-spacing:.04em;
+  }
+  .howto b{color:#8f4426;}
+
+  /* ---------- 分组 ---------- */
+  .group{padding:26px 44px 4px;}
+  .group:last-of-type{padding-bottom:22px;}
+  .group-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding-bottom:9px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--brand);
+  }
+  .group-head .no{
+    font-family:Georgia,serif;
+    font-size:12px;
+    font-weight:700;
+    color:#fff;
+    background:var(--brand);
+    width:22px;height:22px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex:none;
+    transform:translateY(-1px);
+  }
+  .group-head h2{
+    font-size:16.5px;
+    font-weight:700;
+    letter-spacing:.04em;
+  }
+  .group-head .en{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#93a7bb;
+  }
+  .group-head .note{
+    margin-left:auto;
+    font-size:11.5px;
+    color:var(--ink-soft);
+    font-weight:400;
+  }
+
+  /* ---------- 段落与卡片 ---------- */
+  .lead{
+    font-size:13px;
+    color:#40536a;
+    margin-bottom:14px;
+  }
+  .lead b{color:var(--brand-deep);}
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-bottom:14px;
+  }
+  .card{
+    background:var(--tint);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 13px;
+  }
+  .card .c-no{
+    font-family:Georgia,serif;
+    font-size:11px;
+    color:#fff;
+    background:#5b7f9e;
+    width:18px;height:18px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:7px;
+  }
+  .card h3{font-size:13px;margin-bottom:4px;letter-spacing:.02em;}
+  .card p{font-size:11.5px;color:var(--ink-soft);line-height:1.65;}
+  .card .e{
+    display:block;
+    margin-top:6px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:12.5px;
+    font-style:italic;
+    color:var(--brand-deep);
+  }
+
+  /* ---------- 表格 ---------- */
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    margin-bottom:6px;
+  }
+  thead th{
+    text-align:left;
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    font-weight:600;
+    padding:0 10px 6px;
+    border-bottom:1px solid var(--line);
+  }
+  tbody tr{border-bottom:1px solid #eef3f8;}
+  tbody tr:nth-child(even){background:#fafcfe;}
+  tbody td{
+    padding:9px 10px;
+    vertical-align:top;
+  }
+  .col-no{width:34px;color:#9fb0c0;font-family:Georgia,serif;}
+  .col-pat{width:188px;}
+  .col-use{width:132px;color:var(--brand-deep);font-weight:600;}
+  .pat{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:13px;
+    color:var(--brand-deep);
+    font-weight:700;
+  }
+  .pat .opt{font-style:italic;font-weight:400;color:#7d8fa2;}
+  .eg{color:#33475b;line-height:1.85;}
+  .eg b{font-weight:700;color:var(--ink);font-family:Georgia,"Times New Roman",serif;}
+  .eg .zh{color:#7d8fa2;font-size:12px;}
+  .eg i{color:#c0cbd7;font-style:normal;padding:0 3px;}
+  .eg.wrong b{color:#b03a2e;}
+  .eg.right b{color:var(--ok);}
+  .tagx{
+    display:inline-block;
+    font-size:10px;
+    letter-spacing:.08em;
+    padding:0 5px;
+    border-radius:3px;
+    margin-right:4px;
+    vertical-align:1px;
+  }
+  .tagx.bad{background:#fbe9e7;color:#b03a2e;}
+  .tagx.good{background:#e6f3ec;color:var(--ok);}
+
+  /* ---------- 公式块 ---------- */
+  .formula{
+    background:var(--tint);
+    border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0;
+    padding:13px 18px;
+    margin-bottom:12px;
+  }
+  .formula .lab{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    margin-bottom:5px;
+  }
+  .formula .f{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:14px;
+    color:var(--brand-deep);
+    line-height:1.95;
+  }
+  .formula .f em{font-style:italic;color:var(--accent);font-weight:700;}
+  .formula .f .zh{font-family:"Microsoft YaHei",sans-serif;font-size:12px;color:#7d8fa2;font-style:normal;}
+  .formula.alt{border-left-color:var(--accent);background:var(--tint-warm);}
+
+  /* ---------- 标识语徽章 ---------- */
+  .signs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:4px 0 16px;
+  }
+  .sign{
+    display:inline-flex;
+    align-items:baseline;
+    gap:6px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+    font-size:12px;
+    color:#40536a;
+  }
+  .sign b{
+    font-family:Georgia,"Times New Roman",serif;
+    color:var(--brand-deep);
+    font-size:12.5px;
+  }
+
+  /* ---------- 页脚 ---------- */
+  .tips{
+    margin:6px 44px 0;
+    padding:18px 22px;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    font-size:12.5px;
+  }
+  .tips h3{
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+    margin-bottom:9px;
+    text-transform:uppercase;
+  }
+  .tips ul{list-style:none;}
+  .tips li{
+    position:relative;
+    padding-left:15px;
+    margin-bottom:6px;
+    color:#40536a;
+  }
+  .tips li::before{
+    content:"";
+    position:absolute;
+    left:0;top:9px;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:#9db3c8;
+  }
+  .tips b{color:var(--brand-deep);}
+  .tips .en{font-family:Georgia,"Times New Roman",serif;}
+  .foot{
+    padding:20px 44px 26px;
+    font-size:11px;
+    color:#9fb0c0;
+    display:flex;
+    justify-content:space-between;
+    letter-spacing:.05em;
+  }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:720px){
+    .cards{grid-template-columns:1fr 1fr;}
+    .hero,.howto,.group,.tips,.foot{padding-left:20px;padding-right:20px;}
+    .group-head{flex-wrap:wrap;}
+    .group-head .note{margin-left:0;width:100%;}
+    table{font-size:12px;}
+    .col-pat,.col-use{width:auto;}
+    .foot{flex-direction:column;gap:5px;}
+  }
+
+  /* ---------- 打印 ---------- */
+  @page{size:A4;margin:12mm 10mm;}
+  @media print{
+    body{background:#fff;padding:0;font-size:11.5px;}
+    .sheet{box-shadow:none;border-radius:0;max-width:none;}
+    .hero{padding:20px 22px 16px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .hero::after{display:none;}
+    .hero h1{font-size:21px;}
+    .hero p{font-size:11px;}
+    .howto,.group,.tips,.foot{padding-left:22px;padding-right:22px;}
+    .group{padding-top:14px;break-inside:avoid;}
+    .group-head{break-after:avoid;}
+    table{font-size:10.5px;}
+    thead{display:table-header-group;}
+    tr{break-inside:avoid;}
+    tbody td{padding:5px 8px;}
+    .eg{line-height:1.6;}
+    .cards{grid-template-columns:repeat(4,1fr);}
+    .card,.formula,.tips,.signs{break-inside:avoid;}
+    .group-head .no,.pat,.tagx,.sign,.card{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="hero">
+    <div class="kicker">CET-4 · Grammar Focus</div>
+    <h1>祈使句<span>考点全解</span></h1>
+    <p>从“动词原形 + 省略 you”的基本框架出发，覆盖否定、Let 结构、强调、反意疑问，以及四级阅读、翻译、写作中最常出现的“祈使句 + and / or”句型。</p>
+    <div class="stats">
+      <div class="stat"><b>6</b><span>大语法板块</span></div>
+      <div class="stat"><b>40+</b><span>典型例句</span></div>
+      <div class="stat"><b>9</b><span>易错点</span></div>
+    </div>
+  </header>
+
+  <div class="howto">
+    <span class="tag">读法</span>
+    <span>先记住一句总纲：<b>祈使句 = 动词原形开头 + 默认主语 you（省略）</b>。再看各句型表，重点对照 <b>正确 / 错误</b> 示例；带 ⚠ 的条目是四级选择题和翻译的高频坑。</span>
+  </div>
+
+  <!-- 一 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">1</span>
+      <h2>定义与四大特征</h2>
+      <span class="en">What Is an Imperative</span>
+      <span class="note">祈使句表达命令、请求、建议、警告或禁止</span>
+    </div>
+    <p class="lead">祈使句用来<strong>要求或劝告别人做（或不做）某事</strong>，说话对象是第二人称 you，但通常省略不写。判断一个句子是不是祈使句，看下面四个特征。</p>
+    <div class="cards">
+      <div class="card">
+        <span class="c-no">1</span>
+        <h3>主语 you 省略</h3>
+        <p>默认听话人就是主语，不必写出。</p>
+        <span class="e">Come in, please.</span>
+      </div>
+      <div class="card">
+        <span class="c-no">2</span>
+        <h3>动词用原形</h3>
+        <p>无人称、无时态变化，不加 -s、不加 to。</p>
+        <span class="e">Sit down. / Be quiet.</span>
+      </div>
+      <div class="card">
+        <span class="c-no">3</span>
+        <h3>句末用 . 或 !</h3>
+        <p>语气平和用句号，强烈用感叹号。</p>
+        <span class="e">Wait a moment. / Stop!</span>
+      </div>
+      <div class="card">
+        <span class="c-no">4</span>
+        <h3>可以带 please</h3>
+        <p>加 please 使语气礼貌、客气。</p>
+        <span class="e">Please be careful.</span>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">用途</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">命令</td>
+          <td class="eg"><b>Stand up!</b><span class="zh"> 起立！</span><i>·</i><b>Close the door.</b><span class="zh"> 把门关上。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">请求</td>
+          <td class="eg"><b>Please pass me the salt.</b><span class="zh"> 请把盐递给我。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">建议 / 劝告</td>
+          <td class="eg"><b>Take a rest.</b><span class="zh"> 休息一下吧。</span><i>·</i><b>Try again.</b><span class="zh"> 再试一次。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">警告</td>
+          <td class="eg"><b>Mind your head!</b><span class="zh"> 小心碰头！</span><i>·</i><b>Watch out!</b><span class="zh"> 当心！</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">禁止</td>
+          <td class="eg"><b>No smoking.</b><span class="zh"> 禁止吸烟。</span><i>·</i><b>Don't touch.</b><span class="zh"> 请勿触摸。</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 二 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">2</span>
+      <h2>七种基本句型</h2>
+      <span class="en">Core Patterns</span>
+      <span class="note">肯定、否定、强调、带主语，一张表看全</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-no">#</th><th class="col-pat">句型</th><th class="col-use">作用</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-no">1</td>
+          <td class="pat">动词原形 + 其他</td>
+          <td class="col-use">最基本形式</td>
+          <td class="eg"><b>Sit down, please.</b><span class="zh"> 请坐。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">2</td>
+          <td class="pat">Be + 表语</td>
+          <td class="col-use">be 动词型</td>
+          <td class="eg"><b>Be careful!</b><span class="zh"> 小心！</span><i>·</i><b>Be quiet.</b><span class="zh"> 安静。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">3</td>
+          <td class="pat">Do + 动词原形</td>
+          <td class="col-use">强调“务必、一定”</td>
+          <td class="eg"><b>Do come in.</b><span class="zh"> 请务必进来。</span><i>·</i><b>Do be careful.</b><span class="zh"> 一定要小心。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">4</td>
+          <td class="pat">Don't / Do not + 动词原形</td>
+          <td class="col-use">普通否定</td>
+          <td class="eg"><b>Don't be late.</b><span class="zh"> 别迟到。</span><i>·</i><b>Don't worry.</b><span class="zh"> 别担心。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">5</td>
+          <td class="pat">Never + 动词原形</td>
+          <td class="col-use">加强否定</td>
+          <td class="eg"><b>Never give up.</b><span class="zh"> 永不放弃。</span><i>·</i><b>Never tell lies.</b><span class="zh"> 绝不要说谎。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">6</td>
+          <td class="pat">保留主语 you / 他人</td>
+          <td class="col-use">强调、对比、生气</td>
+          <td class="eg"><b>You sit here.</b><span class="zh"> 你坐这儿。</span><i>·</i><b>Nobody move!</b><span class="zh"> 都不许动！</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">7</td>
+          <td class="pat"><span class="opt">Please</span> + 原形 / 句末加 please</td>
+          <td class="col-use">使语气客气</td>
+          <td class="eg"><b>Please sit down.</b><span class="zh"> 请坐。</span><i>·</i><b>Sit down, please.</b><span class="zh"> 请坐。</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 三 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">3</span>
+      <h2>Let 句型与 Let's / Let us 辨析</h2>
+      <span class="en">Let-Imperatives</span>
+      <span class="note">四级选择题最爱考“反意疑问用 shall we 还是 will you”</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-pat">结构</th><th class="col-use">含义</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">Let me + 原形</td>
+          <td class="col-use">让我……</td>
+          <td class="eg"><b>Let me help you.</b><span class="zh"> 让我帮你。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">Let's + 原形</td>
+          <td class="col-use">咱们……（含听话人）</td>
+          <td class="eg"><b>Let's go.</b><span class="zh"> 咱们走吧。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">Let us + 原形</td>
+          <td class="col-use">请允许我们……（不含听话人）</td>
+          <td class="eg"><b>Let us go, will you?</b><span class="zh"> 让我们走吧，好吗？</span></td>
+        </tr>
+        <tr>
+          <td class="pat">Let him / her / them + 原形</td>
+          <td class="col-use">让他 / 她 / 他们……</td>
+          <td class="eg"><b>Let him try.</b><span class="zh"> 让他试试。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">Let's not + 原形</td>
+          <td class="col-use">Let 句的否定</td>
+          <td class="eg"><b>Let's not waste time.</b><span class="zh"> 咱们别浪费时间。</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="formula">
+      <div class="lab">核心辨析</div>
+      <div class="f">
+        Let's = Let us（缩写），但语义要看语境：<br>
+        <em>Let's</em> go, <em>shall we?</em>　<span class="zh">“咱们”含听话人 → 附加疑问用 shall we</span><br>
+        <em>Let us</em> go, <em>will you?</em>　<span class="zh">“请允许我们”不含听话人 → 附加疑问用 will you</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">4</span>
+      <h2>祈使句 + and / or</h2>
+      <span class="en">Imperative + and / or</span>
+      <span class="note">四级翻译、阅读长句高频结构，等价于 if 条件句</span>
+    </div>
+    <div class="formula">
+      <div class="lab">公式一 · 顺承</div>
+      <div class="f">
+        祈使句 + <em>and</em> + 陈述句　=　<em>If</em> you …, you will …<br>
+        <b>Work hard, and you'll succeed.</b>　<span class="zh">＝ If you work hard, you'll succeed.（努力就会成功。）</span>
+      </div>
+    </div>
+    <div class="formula alt">
+      <div class="lab">公式二 · 否则</div>
+      <div class="f">
+        祈使句 + <em>or / otherwise</em> + 陈述句　=　<em>If</em> you don't …, you will …<br>
+        <b>Hurry up, or you'll miss the train.</b>　<span class="zh">＝ If you don't hurry up, you'll miss the train.（快点，否则赶不上火车。）</span>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">连接词</th><th class="col-pat">逻辑</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">and</td>
+          <td class="pat">这样做 → 就会……</td>
+          <td class="eg"><b>Take the medicine, and you'll feel better.</b><span class="zh"> 吃了药就会好些。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">or</td>
+          <td class="pat">不这样做 → 就会……</td>
+          <td class="eg"><b>Be quick, or you'll be late.</b><span class="zh"> 快点，否则要迟到了。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">otherwise</td>
+          <td class="pat">否则（更书面）</td>
+          <td class="eg"><b>Start now, otherwise you'll regret it.</b><span class="zh"> 现在就动手，否则你会后悔。</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:8px;">⚠ 注意：前半部分是祈使句，<b>动词用原形、不用将来时</b>；后半部分才是带 will 的陈述句。</p>
+  </section>
+
+  <!-- 五 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">5</span>
+      <h2>反意疑问与应答</h2>
+      <span class="en">Tag Questions &amp; Responses</span>
+      <span class="note">祈使句的附加疑问几乎只用 will you / shall we</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-pat">陈述部分</th><th class="col-use">附加疑问</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">一般祈使句</td>
+          <td class="col-use">will you?</td>
+          <td class="eg"><b>Open the window, will you?</b><span class="zh"> 开下窗好吗？</span></td>
+        </tr>
+        <tr>
+          <td class="pat">否定祈使句</td>
+          <td class="col-use">will you?</td>
+          <td class="eg"><b>Don't be late, will you?</b><span class="zh"> 别迟到，好吗？</span></td>
+        </tr>
+        <tr>
+          <td class="pat">Let's …</td>
+          <td class="col-use">shall we?</td>
+          <td class="eg"><b>Let's go for a walk, shall we?</b><span class="zh"> 咱们去散步吧，好吗？</span></td>
+        </tr>
+        <tr>
+          <td class="pat">Let us …（请求允许）</td>
+          <td class="col-use">will you?</td>
+          <td class="eg"><b>Let us use your phone, will you?</b><span class="zh"> 让我们用下你的电话，行吗？</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <table style="margin-top:12px;">
+      <thead><tr><th class="col-pat">常见应答</th><th>含义与语气</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">Yes, I will. / OK. / All right.</td>
+          <td class="eg">答应对方的要求<span class="zh"> 好的 / 没问题</span></td>
+        </tr>
+        <tr>
+          <td class="pat">Sorry, I won't. / I'm afraid not.</td>
+          <td class="eg">委婉拒绝<span class="zh"> 抱歉，我不会的 / 恐怕不行</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:10px;">祈使句变间接引语时，改用 <b>tell / ask / order sb (not) to do</b>：</p>
+    <table>
+      <thead><tr><th>直接引语</th><th>间接引语</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="eg"><b>"Close the door," he said.</b></td>
+          <td class="eg"><b>He told me to close the door.</b><span class="zh"> 他让我关门。</span></td>
+        </tr>
+        <tr>
+          <td class="eg"><b>"Don't be late," she said.</b></td>
+          <td class="eg"><b>She told me not to be late.</b><span class="zh"> 她让我别迟到。</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 六 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">6</span>
+      <h2>四级考点应用</h2>
+      <span class="en">Exam Application</span>
+      <span class="note">翻译、写作、听力、标识语四处都会出现</span>
+    </div>
+    <p class="lead"><b>翻译与写作</b>：倡议、提示、号召类句子几乎都用祈使句；公共标识则多用 <b>No + 动名词</b> 或省略式短语。</p>
+    <table>
+      <thead><tr><th class="col-use">场景</th><th>典型表达</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">翻译 · 提示</td>
+          <td class="eg"><b>Please save water.</b><span class="zh"> 请节约用水。</span><i>·</i><b>Turn off the lights when you leave.</b><span class="zh"> 离开时请关灯。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">翻译 · 禁止</td>
+          <td class="eg"><b>No smoking.</b><span class="zh"> 禁止吸烟。</span><i>·</i><b>No parking.</b><span class="zh"> 禁止停车。</span><i>·</i><b>Keep off the grass.</b><span class="zh"> 勿踏草坪。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">写作 · 号召</td>
+          <td class="eg"><b>Let's take action to protect our environment.</b><span class="zh"> 让我们行动起来保护环境。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">写作 · 倡议结尾</td>
+          <td class="eg"><b>Join us, and make a difference!</b><span class="zh"> 加入我们，改变世界！</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">听力 · 指令</td>
+          <td class="eg"><b>Take your time.</b><span class="zh"> 别急，慢慢来。</span><i>·</i><b>Make yourself at home.</b><span class="zh"> 别客气，像在家一样。</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:12px;"><b>常见公共标识（读题、看图表题会碰到）：</b></p>
+    <div class="signs">
+      <span class="sign"><b>No Smoking</b> 禁止吸烟</span>
+      <span class="sign"><b>No Parking</b> 禁止停车</span>
+      <span class="sign"><b>No Photos</b> 禁止拍照</span>
+      <span class="sign"><b>Keep Off the Grass</b> 勿踏草坪</span>
+      <span class="sign"><b>Mind Your Step</b> 小心台阶</span>
+      <span class="sign"><b>Handle with Care</b> 小心轻放</span>
+      <span class="sign"><b>Staff Only</b> 员工专用</span>
+      <span class="sign"><b>Wet Floor</b> 小心地滑</span>
+    </div>
+  </section>
+
+  <div class="tips">
+    <h3>九个易错点 · 考前必看</h3>
+    <ul>
+      <li><b>动词不加 -s：</b><span class="en">Don't tells him.</span> ✗ → <span class="en">Don't tell him.</span> ✓ 祈使句永远用原形。</li>
+      <li><b>不是所有句子都能补 you：</b>只在强调、对比或生气时才保留主语，如 <span class="en">You sit here, and I'll sit there.</span>，平时省略更自然。</li>
+      <li><b>Let's 后不加 to：</b><span class="en">Let's to go.</span> ✗ → <span class="en">Let's go.</span> ✓</li>
+      <li><b>Let's 的否定用 not：</b><span class="en">Let's not go.</span> ✓；<span class="en">Let's don't go.</span> ✗</li>
+      <li><b>Let's 与 Let us 的反意疑问不同：</b>前者 <span class="en">shall we</span>，后者 <span class="en">will you</span>，选择题常成对设选项。</li>
+      <li><b>No 后接动名词：</b><span class="en">No smoking</span> ✓，<span class="en">No smoke</span> ✗（标识语固定搭配）。</li>
+      <li><b>Be 型别丢 be：</b><span class="en">Don't late.</span> ✗ → <span class="en">Don't be late.</span> ✓</li>
+      <li><b>“祈使句 + and/or”前半不用将来时：</b><span class="en">You will work hard, and …</span> ✗ → <span class="en">Work hard, and …</span> ✓</li>
+      <li><b>间接引语要还原 to：</b><span class="en">He told me close the door.</span> ✗ → <span class="en">He told me to close the door.</span> ✓</li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    <span>CET-4 语法专题 · 祈使句考点全解</span>
+    <span>建议配合真题翻译与写作范文对照记忆</span>
+  </div>
+
+</div>
+</body>
+</html>

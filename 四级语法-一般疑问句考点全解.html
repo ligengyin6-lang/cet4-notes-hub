@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学英语四级 · 一般疑问句考点全解</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --ink-soft:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+    --tint:#f5f8fc;
+    --tint-warm:#fbf6f2;
+    --ok:#2f7a54;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;
+    color:var(--ink);
+    line-height:1.6;
+    padding:28px 16px 56px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:960px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);
+    overflow:hidden;
+  }
+
+  /* ---------- 页眉 ---------- */
+  .hero{
+    padding:34px 44px 28px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"?";
+    position:absolute;
+    right:24px;
+    top:-30px;
+    font-family:Georgia,serif;
+    font-size:190px;
+    font-weight:700;
+    color:rgba(255,255,255,.07);
+    line-height:1;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:#9fc3e0;
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:.02em;
+    line-height:1.3;
+  }
+  .hero h1 span{color:#ffb98a;}
+  .hero p{
+    margin-top:9px;
+    font-size:13.5px;
+    color:#c9dceb;
+    max-width:680px;
+  }
+  .stats{
+    display:flex;
+    gap:26px;
+    margin-top:20px;
+    flex-wrap:wrap;
+  }
+  .stat b{
+    display:block;
+    font-size:22px;
+    font-family:Georgia,serif;
+    color:#ffd0ae;
+    line-height:1.2;
+  }
+  .stat span{font-size:11.5px;color:#a9c4da;letter-spacing:.06em;}
+
+  /* ---------- 使用说明 ---------- */
+  .howto{
+    display:flex;
+    gap:14px;
+    padding:16px 44px;
+    background:var(--tint-warm);
+    border-bottom:1px solid var(--line);
+    font-size:12.5px;
+    color:#6b5142;
+  }
+  .howto .tag{
+    flex:none;
+    font-weight:700;
+    color:var(--accent);
+    letter-spacing:.04em;
+  }
+  .howto b{color:#8f4426;}
+
+  /* ---------- 分组 ---------- */
+  .group{padding:26px 44px 4px;}
+  .group:last-of-type{padding-bottom:22px;}
+  .group-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding-bottom:9px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--brand);
+  }
+  .group-head .no{
+    font-family:Georgia,serif;
+    font-size:12px;
+    font-weight:700;
+    color:#fff;
+    background:var(--brand);
+    width:22px;height:22px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex:none;
+    transform:translateY(-1px);
+  }
+  .group-head h2{
+    font-size:16.5px;
+    font-weight:700;
+    letter-spacing:.04em;
+  }
+  .group-head .en{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#93a7bb;
+  }
+  .group-head .note{
+    margin-left:auto;
+    font-size:11.5px;
+    color:var(--ink-soft);
+    font-weight:400;
+  }
+
+  /* ---------- 段落与卡片 ---------- */
+  .lead{
+    font-size:13px;
+    color:#40536a;
+    margin-bottom:14px;
+  }
+  .lead b{color:var(--brand-deep);}
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-bottom:14px;
+  }
+  .card{
+    background:var(--tint);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 13px;
+  }
+  .card .c-no{
+    font-family:Georgia,serif;
+    font-size:11px;
+    color:#fff;
+    background:#5b7f9e;
+    width:18px;height:18px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:7px;
+  }
+  .card h3{font-size:13px;margin-bottom:4px;letter-spacing:.02em;}
+  .card p{font-size:11.5px;color:var(--ink-soft);line-height:1.65;}
+  .card .e{
+    display:block;
+    margin-top:6px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:12.5px;
+    font-style:italic;
+    color:var(--brand-deep);
+  }
+
+  /* ---------- 表格 ---------- */
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    margin-bottom:6px;
+  }
+  thead th{
+    text-align:left;
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    font-weight:600;
+    padding:0 10px 6px;
+    border-bottom:1px solid var(--line);
+  }
+  tbody tr{border-bottom:1px solid #eef3f8;}
+  tbody tr:nth-child(even){background:#fafcfe;}
+  tbody td{
+    padding:9px 10px;
+    vertical-align:top;
+  }
+  .col-no{width:34px;color:#9fb0c0;font-family:Georgia,serif;}
+  .col-pat{width:200px;}
+  .col-use{width:132px;color:var(--brand-deep);font-weight:600;}
+  .pat{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:13px;
+    color:var(--brand-deep);
+    font-weight:700;
+  }
+  .pat .opt{font-style:italic;font-weight:400;color:#7d8fa2;}
+  .eg{color:#33475b;line-height:1.85;}
+  .eg b{font-weight:700;color:var(--ink);font-family:Georgia,"Times New Roman",serif;}
+  .eg .zh{color:#7d8fa2;font-size:12px;}
+  .eg i{color:#c0cbd7;font-style:normal;padding:0 3px;}
+  .eg.wrong b{color:#b03a2e;}
+  .eg.right b{color:var(--ok);}
+  .tagx{
+    display:inline-block;
+    font-size:10px;
+    letter-spacing:.08em;
+    padding:0 5px;
+    border-radius:3px;
+    margin-right:4px;
+    vertical-align:1px;
+  }
+  .tagx.bad{background:#fbe9e7;color:#b03a2e;}
+  .tagx.good{background:#e6f3ec;color:var(--ok);}
+
+  /* ---------- 公式块 ---------- */
+  .formula{
+    background:var(--tint);
+    border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0;
+    padding:13px 18px;
+    margin-bottom:12px;
+  }
+  .formula .lab{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    margin-bottom:5px;
+  }
+  .formula .f{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:14px;
+    color:var(--brand-deep);
+    line-height:1.95;
+  }
+  .formula .f em{font-style:italic;color:var(--accent);font-weight:700;}
+  .formula .f .zh{font-family:"Microsoft YaHei",sans-serif;font-size:12px;color:#7d8fa2;font-style:normal;}
+  .formula.alt{border-left-color:var(--accent);background:var(--tint-warm);}
+
+  /* ---------- 步骤条 ---------- */
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-bottom:16px;
+  }
+  .step{
+    position:relative;
+    background:#fff;
+    border:1px solid var(--line);
+    border-top:3px solid var(--brand);
+    border-radius:8px;
+    padding:12px 13px 13px;
+  }
+  .step .s-no{
+    font-family:Georgia,serif;
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--accent);
+    font-weight:700;
+    display:block;
+    margin-bottom:4px;
+  }
+  .step h3{font-size:13px;margin-bottom:5px;}
+  .step p{font-size:11.5px;color:var(--ink-soft);line-height:1.65;}
+  .step .e{
+    display:block;
+    margin-top:6px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:12px;
+    color:var(--brand-deep);
+  }
+  .step .e s{color:#b03a2e;text-decoration:line-through;}
+  .step .e b{color:var(--ok);}
+
+  /* ---------- 页脚 ---------- */
+  .tips{
+    margin:6px 44px 0;
+    padding:18px 22px;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    font-size:12.5px;
+  }
+  .tips h3{
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+    margin-bottom:9px;
+    text-transform:uppercase;
+  }
+  .tips ul{list-style:none;}
+  .tips li{
+    position:relative;
+    padding-left:15px;
+    margin-bottom:6px;
+    color:#40536a;
+  }
+  .tips li::before{
+    content:"";
+    position:absolute;
+    left:0;top:9px;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:#9db3c8;
+  }
+  .tips b{color:var(--brand-deep);}
+  .tips .en{font-family:Georgia,"Times New Roman",serif;}
+  .foot{
+    padding:20px 44px 26px;
+    font-size:11px;
+    color:#9fb0c0;
+    display:flex;
+    justify-content:space-between;
+    letter-spacing:.05em;
+  }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:720px){
+    .cards,.steps{grid-template-columns:1fr 1fr;}
+    .hero,.howto,.group,.tips,.foot{padding-left:20px;padding-right:20px;}
+    .group-head{flex-wrap:wrap;}
+    .group-head .note{margin-left:0;width:100%;}
+    table{font-size:12px;}
+    .col-pat,.col-use{width:auto;}
+    .foot{flex-direction:column;gap:5px;}
+  }
+
+  /* ---------- 打印 ---------- */
+  @page{size:A4;margin:12mm 10mm;}
+  @media print{
+    body{background:#fff;padding:0;font-size:11.5px;}
+    .sheet{box-shadow:none;border-radius:0;max-width:none;}
+    .hero{padding:20px 22px 16px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .hero::after{display:none;}
+    .hero h1{font-size:21px;}
+    .hero p{font-size:11px;}
+    .howto,.group,.tips,.foot{padding-left:22px;padding-right:22px;}
+    .group{padding-top:14px;break-inside:avoid;}
+    .group-head{break-after:avoid;}
+    table{font-size:10.5px;}
+    thead{display:table-header-group;}
+    tr{break-inside:avoid;}
+    tbody td{padding:5px 8px;}
+    .eg{line-height:1.6;}
+    .cards,.steps{grid-template-columns:repeat(4,1fr);}
+    .card,.formula,.tips,.step{break-inside:avoid;}
+    .group-head .no,.pat,.tagx,.card,.step{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="hero">
+    <div class="kicker">CET-4 · Grammar Focus</div>
+    <h1>一般疑问句<span>考点全解</span></h1>
+    <p>从“助动词提到句首、Yes / No 作答”这一条主线出发，系统梳理由 be 动词、情态动词、do 到完成时、被动语态的八大构成公式，并吃透答语、否定疑问句和四级听力、阅读中最容易设坑的考点。</p>
+    <div class="stats">
+      <div class="stat"><b>7</b><span>大语法板块</span></div>
+      <div class="stat"><b>45+</b><span>典型例句</span></div>
+      <div class="stat"><b>9</b><span>易错点</span></div>
+    </div>
+  </header>
+
+  <div class="howto">
+    <span class="tag">读法</span>
+    <span>先记住一句总纲：<b>一般疑问句 = 助动词 / be 动词 / 情态动词提前 + 主语 + 其余成分？</b>，用 <b>Yes / No</b> 作答。句中没有助动词时，才“借” do / does / did。带 ⚠ 的条目是四级听力和选择题的高频坑。</span>
+  </div>
+
+  <!-- 一 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">1</span>
+      <h2>定义、特征与语调</h2>
+      <span class="en">What Is a Yes-No Question</span>
+      <span class="note">也叫“是非问句”，答案是 Yes 或 No</span>
+    </div>
+    <p class="lead">一般疑问句用来<b>询问某件事是否属实</b>，期待对方用 <b>Yes</b> 或 <b>No</b> 直接回答，因此又叫“是非疑问句”（Yes-No Question）。它与特殊疑问句、选择疑问句、反意疑问句并列。</p>
+    <div class="cards">
+      <div class="card">
+        <span class="c-no">1</span>
+        <h3>疑问词提前</h3>
+        <p>句首是 be、助动词或情态动词，绝不直接以实义动词开头。</p>
+        <span class="e">Are you ready? / Can he swim?</span>
+      </div>
+      <div class="card">
+        <span class="c-no">2</span>
+        <h3>用 Yes / No 作答</h3>
+        <p>回答先给判断词，再补一个简短句。</p>
+        <span class="e">Yes, I am. / No, I'm not.</span>
+      </div>
+      <div class="card">
+        <span class="c-no">3</span>
+        <h3>口语用升调</h3>
+        <p>句尾语调上扬，以示“真的在问”。</p>
+        <span class="e">Do you ↗ like it?</span>
+      </div>
+      <div class="card">
+        <span class="c-no">4</span>
+        <h3>句末用问号</h3>
+        <p>书面语必须写“?”，语序是“倒装”的。</p>
+        <span class="e">Is she a teacher?</span>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">四大疑问句</th><th class="col-pat">提问方式</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">一般疑问句</td>
+          <td class="pat">助动词提前，Yes / No 作答</td>
+          <td class="eg"><b>Do you like tea?</b><span class="zh"> 你喜欢茶吗？</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">特殊疑问句</td>
+          <td class="pat">疑问词 + 一般疑问句语序</td>
+          <td class="eg"><b>What do you like?</b><span class="zh"> 你喜欢什么？</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">选择疑问句</td>
+          <td class="pat">一般疑问句 + or + 选项</td>
+          <td class="eg"><b>Do you like tea or coffee?</b><span class="zh"> 你喜欢茶还是咖啡？</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">反意疑问句</td>
+          <td class="pat">陈述句 + 简短附加问句</td>
+          <td class="eg"><b>You like tea, don't you?</b><span class="zh"> 你喜欢茶，对吧？</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 二 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">2</span>
+      <h2>八大构成公式</h2>
+      <span class="en">Core Patterns</span>
+      <span class="note">先判断谓语类型，再套对应公式</span>
+    </div>
+    <p class="lead">一般疑问句的构造<b>只取决于句子谓语里有什么</b>：有 be 动词就提 be，有情态动词就提情态动词，有助动词就提助动词；<b>只有实义动词</b>时才借助 do / does / did。</p>
+    <table>
+      <thead><tr><th class="col-no">#</th><th class="col-pat">谓语类型 · 公式</th><th class="col-use">要点</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-no">1</td>
+          <td class="pat">Be + 主语 + 表语 / 状语？</td>
+          <td class="col-use">be 动词直接提前</td>
+          <td class="eg"><b>Are you a student?</b><span class="zh"> 你是学生吗？</span><i>·</i><b>Is she at home?</b><span class="zh"> 她在家吗？</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">2</td>
+          <td class="pat">情态动词 + 主语 + 动词原形？</td>
+          <td class="col-use">can / must / may / should… 提前</td>
+          <td class="eg"><b>Can you drive?</b><span class="zh"> 你会开车吗？</span><i>·</i><b>Must I finish it today?</b><span class="zh"> 我必须今天完成吗？</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">3</td>
+          <td class="pat">Do / Does / Did + 主语 + 动词原形？</td>
+          <td class="col-use">实义动词借 do，动词还原</td>
+          <td class="eg"><b>Do you like coffee?</b><span class="zh"> 你喜欢咖啡吗？</span><i>·</i><b>Did he call you?</b><span class="zh"> 他给你打电话了吗？</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">4</td>
+          <td class="pat">Be + 主语 + 现在分词？</td>
+          <td class="col-use">进行时，提 be</td>
+          <td class="eg"><b>Are you listening to me?</b><span class="zh"> 你在听我说话吗？</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">5</td>
+          <td class="pat">Have / Has + 主语 + 过去分词？</td>
+          <td class="col-use">完成时，提 have / has</td>
+          <td class="eg"><b>Have you seen the film?</b><span class="zh"> 你看过这部电影吗？</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">6</td>
+          <td class="pat">Will / Shall + 主语 + 动词原形？</td>
+          <td class="col-use">将来时，提 will / shall</td>
+          <td class="eg"><b>Will you join us?</b><span class="zh"> 你会加入我们吗？</span><i>·</i><b>Are you going to stay?</b><span class="zh"> 你打算留下吗？</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">7</td>
+          <td class="pat">Be + 主语 + 过去分词？</td>
+          <td class="col-use">被动语态，提 be</td>
+          <td class="eg"><b>Was the bridge built in 1990?</b><span class="zh"> 这座桥是 1990 年建的吗？</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">8</td>
+          <td class="pat">Is / Are there + 主语 + 地点？</td>
+          <td class="col-use">there be 句型，be 提前</td>
+          <td class="eg"><b>Is there a bank near here?</b><span class="zh"> 这附近有银行吗？</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="formula">
+      <div class="lab">一句话判断</div>
+      <div class="f">
+        谓语含 <em>be / 助动词 / 情态动词</em> → 直接提到主语前；<br>
+        谓语只有 <em>实义动词</em> → 借 <em>do / does / did</em>，实义动词一律还原为原形。
+      </div>
+    </div>
+  </section>
+
+  <!-- 三 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">3</span>
+      <h2>陈述句 → 一般疑问句：四步转换法</h2>
+      <span class="en">Transformation in Four Steps</span>
+      <span class="note">四级翻译、写作改写句子最常用</span>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="s-no">Step 01</span>
+        <h3>找</h3>
+        <p>找出谓语里的 be 动词、助动词或情态动词。</p>
+        <span class="e">She <s>is</s> a nurse.</span>
+      </div>
+      <div class="step">
+        <span class="s-no">Step 02</span>
+        <h3>提</h3>
+        <p>有就提到句首，首字母大写，句末改问号。</p>
+        <span class="e"><b>Is</b> she a nurse?</span>
+      </div>
+      <div class="step">
+        <span class="s-no">Step 03</span>
+        <h3>借</h3>
+        <p>没有助动词时，按人称和时态借 do / does / did，动词还原。</p>
+        <span class="e">He <s>likes</s> music. → <b>Does</b> he <b>like</b> music?</span>
+      </div>
+      <div class="step">
+        <span class="s-no">Step 04</span>
+        <h3>改</h3>
+        <p>第一人称改第二人称；some→any，already→yet 等。</p>
+        <span class="e">I have some books. → <b>Do you</b> have <b>any</b> books?</span>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th>陈述句</th><th>一般疑问句</th><th class="col-use">变化点</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="eg"><b>She is a doctor.</b></td>
+          <td class="eg"><b>Is she a doctor?</b></td>
+          <td class="col-use">be 提前</td>
+        </tr>
+        <tr>
+          <td class="eg"><b>They can swim.</b></td>
+          <td class="eg"><b>Can they swim?</b></td>
+          <td class="col-use">情态动词提前</td>
+        </tr>
+        <tr>
+          <td class="eg"><b>He goes to school by bus.</b></td>
+          <td class="eg"><b>Does he go to school by bus?</b></td>
+          <td class="col-use">借 does，goes→go</td>
+        </tr>
+        <tr>
+          <td class="eg"><b>I finished my homework.</b></td>
+          <td class="eg"><b>Did you finish your homework?</b></td>
+          <td class="col-use">借 did；I→you；my→your</td>
+        </tr>
+        <tr>
+          <td class="eg"><b>We have already eaten.</b></td>
+          <td class="eg"><b>Have you eaten yet?</b></td>
+          <td class="col-use">we→you；already→yet</td>
+        </tr>
+        <tr>
+          <td class="eg"><b>There is some water.</b></td>
+          <td class="eg"><b>Is there any water?</b></td>
+          <td class="col-use">some→any</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 四 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">4</span>
+      <h2>答语规则</h2>
+      <span class="en">Short Answers</span>
+      <span class="note">问句用什么助动词，答语就用什么助动词</span>
+    </div>
+    <div class="formula">
+      <div class="lab">肯定回答</div>
+      <div class="f">
+        <em>Yes</em>, 主语（代词） + be / 助动词 / 情态动词.<br>
+        <b>Do you like it?</b> → <b>Yes, I do.</b>　<span class="zh">是的，我喜欢。</span>
+      </div>
+    </div>
+    <div class="formula alt">
+      <div class="lab">否定回答</div>
+      <div class="f">
+        <em>No</em>, 主语（代词） + be / 助动词 / 情态动词 + <em>n't</em>.<br>
+        <b>Does she know him?</b> → <b>No, she doesn't.</b>　<span class="zh">不，她不认识。</span>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th class="col-pat">问句</th><th class="col-use">肯定 / 否定回答</th><th>注意</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">Are you tired?</td>
+          <td class="col-use">Yes, I am. / No, I'm not.</td>
+          <td class="eg">be 动词问，be 动词答</td>
+        </tr>
+        <tr>
+          <td class="pat">Can he swim?</td>
+          <td class="col-use">Yes, he can. / No, he can't.</td>
+          <td class="eg">情态动词原样重复</td>
+        </tr>
+        <tr>
+          <td class="pat">Do they live here?</td>
+          <td class="col-use">Yes, they do. / No, they don't.</td>
+          <td class="eg">用 do 不用 live</td>
+        </tr>
+        <tr>
+          <td class="pat">Did she call?</td>
+          <td class="col-use">Yes, she did. / No, she didn't.</td>
+          <td class="eg">答语不再用过去式动词</td>
+        </tr>
+        <tr>
+          <td class="pat">Have you finished?</td>
+          <td class="col-use">Yes, I have. / No, I haven't.</td>
+          <td class="eg">用 have 不用 finished</td>
+        </tr>
+        <tr>
+          <td class="pat">Is there a park?</td>
+          <td class="col-use">Yes, there is. / No, there isn't.</td>
+          <td class="eg">用 there 作答</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:10px;">除了 Yes / No，口语中还常用这些应答：</p>
+    <table>
+      <thead><tr><th class="col-pat">应答</th><th>语气与含义</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">Certainly. / Of course. / Sure.</td>
+          <td class="eg">当然可以<span class="zh"> 爽快答应</span></td>
+        </tr>
+        <tr>
+          <td class="pat">I'm afraid not. / I don't think so.</td>
+          <td class="eg">恐怕不行 / 我不这么认为<span class="zh"> 委婉否定</span></td>
+        </tr>
+        <tr>
+          <td class="pat">It depends.</td>
+          <td class="eg">看情况<span class="zh"> 不做绝对回答</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 五 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">5</span>
+      <h2>否定疑问句及其中式思维陷阱</h2>
+      <span class="en">Negative Questions</span>
+      <span class="note">回答按“事实”，不看问句有没有 not</span>
+    </div>
+    <p class="lead">否定疑问句有两种写法：<b>助动词 + n't + 主语 …？</b>（口语常用）和 <b>助动词 + 主语 + not …？</b>（正式）。它常表达<b>惊讶、怀疑、期待对方同意</b>或<b>提出建议</b>。</p>
+    <div class="formula">
+      <div class="lab">形式</div>
+      <div class="f">
+        <em>Don't</em> you know him?　<span class="zh">你难道不认识他吗？</span><br>
+        <em>Isn't</em> she your sister?　<span class="zh">她不是你妹妹吗？</span>
+      </div>
+    </div>
+    <div class="formula alt">
+      <div class="lab">回答黄金法则</div>
+      <div class="f">
+        事实是肯定的 → 用 <em>Yes</em>；事实是否定的 → 用 <em>No</em>。<br>
+        中文的“是 / 不”跟着“同意不同意”走，英文的 Yes / No 只跟“事实真假”走。
+      </div>
+    </div>
+    <table>
+      <thead><tr><th class="col-pat">否定疑问句</th><th class="col-use">事实</th><th>正确回答（附中文）</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">Don't you like coffee?</td>
+          <td class="col-use">喜欢（肯定）</td>
+          <td class="eg"><b>Yes, I do.</b><span class="zh"> 不，我喜欢。（中文用“不”）</span></td>
+        </tr>
+        <tr>
+          <td class="pat">Don't you like coffee?</td>
+          <td class="col-use">不喜欢（否定）</td>
+          <td class="eg"><b>No, I don't.</b><span class="zh"> 是的，我不喜欢。（中文用“是的”）</span></td>
+        </tr>
+        <tr>
+          <td class="pat">Isn't he a teacher?</td>
+          <td class="col-use">他是老师</td>
+          <td class="eg"><b>Yes, he is.</b><span class="zh"> 不，他是老师。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">Didn't she call you?</td>
+          <td class="col-use">没打电话</td>
+          <td class="eg"><b>No, she didn't.</b><span class="zh"> 是的，她没打。</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:8px;">⚠ 这是四级听力、口语最经典的“中英反向”陷阱：<b>英文答语只陈述事实，中文翻译才按说话人态度调整“是 / 不”</b>。</p>
+  </section>
+
+  <!-- 六 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">6</span>
+      <h2>四级高频考点</h2>
+      <span class="en">Exam Application</span>
+      <span class="note">听力应答、阅读题干、宾语从句否定转移</span>
+    </div>
+    <p class="lead"><b>考点一 · 含否定词的句子照样按事实回答。</b>句中出现 hardly、never、few、little、seldom 时，句子在语义上已是否定，答语依旧只看事实。</p>
+    <table>
+      <thead><tr><th class="col-pat">问句</th><th class="col-use">回答</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">Can you hardly hear me?</td>
+          <td class="col-use">No, I can't.</td>
+          <td class="eg">hardly 表否定，事实是“听不清”</td>
+        </tr>
+        <tr>
+          <td class="pat">Do you have any money?</td>
+          <td class="col-use">No, I don't.</td>
+          <td class="eg">any 用于疑问句，属常规变化</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:12px;"><b>考点二 · I think / believe / suppose 的否定转移。</b>陈述句变疑问句时，疑问重点落在主句，从句语序不变。</p>
+    <div class="formula">
+      <div class="lab">否定转移</div>
+      <div class="f">
+        <b>I think he is right.</b> → <em>Do you think</em> he is right?　<span class="zh">你认为他对吗？（不说 Is he right you think?）</span><br>
+        <b>I don't think he will come.</b> → <em>Do you think</em> he will come?　<span class="zh">你认为他会来吗？</span>
+      </div>
+    </div>
+    <p class="lead" style="margin-top:12px;"><b>考点三 · 听力短对话的 Yes / No 应答。</b>听到一般疑问句，先抓“肯定还是否定”，再听具体信息。</p>
+    <table>
+      <thead><tr><th class="col-use">场景</th><th>典型问句 / 应答</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">邀请</td>
+          <td class="eg"><b>Would you like to join us?</b><span class="zh"> 你愿意加入我们吗？</span><i>·</i><b>I'd love to.</b><span class="zh"> 我很乐意。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">请求许可</td>
+          <td class="eg"><b>May I use your phone?</b><span class="zh"> 我可以用一下你的电话吗？</span><i>·</i><b>Go ahead.</b><span class="zh"> 请便。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">委婉请求</td>
+          <td class="eg"><b>Would you mind opening the window?</b><span class="zh"> 你介意开窗吗？</span><i>·</i><b>Not at all.</b><span class="zh"> 一点也不（不介意）。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">确认信息</td>
+          <td class="eg"><b>Are you sure?</b><span class="zh"> 你确定吗？</span><i>·</i><b>I'm afraid not.</b><span class="zh"> 恐怕不是。</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:12px;"><b>考点四 · 阅读题干设问。</b>题干中 <b>Is it true that …? / Does the author believe …?</b> 一类问法，答案定位后只需判断“属实 / 不属实”，不需要找具体细节。</p>
+  </section>
+
+  <!-- 七 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">7</span>
+      <h2>一般疑问句 vs 反意疑问句</h2>
+      <span class="en">Yes-No vs Tag Questions</span>
+      <span class="note">四级选择题常把两者混在一起考</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">对比项</th><th class="col-pat">一般疑问句</th><th class="col-pat">反意疑问句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">结构</td>
+          <td class="pat">助动词 + 主语 …？</td>
+          <td class="pat">陈述句 + 简短问句？</td>
+        </tr>
+        <tr>
+          <td class="col-use">例句</td>
+          <td class="eg"><b>Do you like it?</b></td>
+          <td class="eg"><b>You like it, don't you?</b></td>
+        </tr>
+        <tr>
+          <td class="col-use">提问倾向</td>
+          <td class="eg">真不知道，纯提问</td>
+          <td class="eg">已有看法，求证实</td>
+        </tr>
+        <tr>
+          <td class="col-use">答语</td>
+          <td class="eg">Yes, I do. / No, I don't.</td>
+          <td class="eg">Yes, I do. / No, I don't.（规则相同）</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:8px;">⚠ 两者<b>答语的 Yes / No 都按事实</b>，但结构不同：一般疑问句整体倒装，反意疑问句前半是陈述语序。</p>
+  </section>
+
+  <div class="tips">
+    <h3>九个易错点 · 考前必看</h3>
+    <ul>
+      <li><b>借了 do 后动词没还原：</b><span class="en">Does he likes music?</span> ✗ → <span class="en">Does he like music?</span> ✓</li>
+      <li><b>be 动词和 do 混用：</b><span class="en">Do you are a student?</span> ✗ → <span class="en">Are you a student?</span> ✓</li>
+      <li><b>Yes 后不能用缩写：</b><span class="en">Yes, I'm.</span> ✗ → <span class="en">Yes, I am.</span> ✓（否定回答才缩写：No, I'm not.）</li>
+      <li><b>答语助动词要和问句一致：</b><span class="en">Do you like it? — Yes, I am.</span> ✗ → <span class="en">Yes, I do.</span> ✓</li>
+      <li><b>答语主语必须用代词：</b><span class="en">Are your parents at home? — Yes, my parents are.</span> ✗ → <span class="en">Yes, they are.</span> ✓</li>
+      <li><b>否定疑问句按事实回答：</b><span class="en">Don't you like tea?</span> 若喜欢，答 <span class="en">Yes, I do.</span>（中文“不，我喜欢”），不能答 No。</li>
+      <li><b>I think 句变疑问要转移：</b><span class="en">Do you think he is right?</span> ✓；<span class="en">Is he right, do you think?</span> 可接受，但前者更标准。</li>
+      <li><b>疑问句里 some 一般变 any：</b><span class="en">Do you have any questions?</span> ✓（期待肯定回答时可用 some，如 <span class="en">Would you like some tea?</span>）</li>
+      <li><b>陈述句语序不能直接加问号：</b><span class="en">You are a teacher?</span> ✗ → <span class="en">Are you a teacher?</span> ✓（口语升调可勉强接受，书面必须倒装）</li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    <span>CET-4 语法专题 · 一般疑问句考点全解</span>
+    <span>建议配合祈使句专题、反意疑问句专题对照记忆</span>
+  </div>
+
+</div>
+</body>
+</html>

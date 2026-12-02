@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学英语四级 · 句型专题 04：特殊句型 · 九大结构</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --ink-soft:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+    --tint:#f5f8fc;
+    --tint-warm:#fbf6f2;
+    --ok:#2f7a54;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;
+    color:var(--ink);
+    line-height:1.6;
+    padding:28px 16px 56px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:960px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);
+    overflow:hidden;
+  }
+
+  .hero{
+    padding:34px 44px 28px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"!";
+    position:absolute;
+    right:52px;
+    top:-48px;
+    font-family:Georgia,serif;
+    font-size:210px;
+    font-weight:700;
+    color:rgba(255,255,255,.05);
+    line-height:1;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:#9fc3e0;
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:.02em;
+    line-height:1.3;
+  }
+  .hero h1 span{color:#ffb98a;}
+  .hero p{
+    margin-top:9px;
+    font-size:13.5px;
+    color:#c9dceb;
+    max-width:690px;
+  }
+  .stats{
+    display:flex;
+    gap:26px;
+    margin-top:20px;
+    flex-wrap:wrap;
+  }
+  .stat b{
+    display:block;
+    font-size:22px;
+    font-family:Georgia,serif;
+    color:#ffd0ae;
+    line-height:1.2;
+  }
+  .stat span{font-size:11.5px;color:#a9c4da;letter-spacing:.06em;}
+
+  .nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    padding:12px 44px;
+    background:#eef4f9;
+    border-bottom:1px solid var(--line);
+  }
+  .nav a{
+    font-size:12px;
+    padding:6px 12px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:#fff;
+    color:var(--brand-deep);
+    text-decoration:none;
+    letter-spacing:.02em;
+    transition:border-color .15s,background .15s;
+  }
+  .nav a:hover{border-color:var(--brand);}
+  .nav a.active{
+    background:var(--brand);
+    border-color:var(--brand);
+    color:#fff;
+    font-weight:700;
+  }
+
+  .howto{
+    display:flex;
+    gap:14px;
+    padding:16px 44px;
+    background:var(--tint-warm);
+    border-bottom:1px solid var(--line);
+    font-size:12.5px;
+    color:#6b5142;
+  }
+  .howto .tag{
+    flex:none;
+    font-weight:700;
+    color:var(--accent);
+    letter-spacing:.04em;
+  }
+  .howto b{color:#8f4426;}
+
+  .group{padding:26px 44px 4px;}
+  .group:last-of-type{padding-bottom:22px;}
+  .group-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding-bottom:9px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--brand);
+  }
+  .group-head .no{
+    font-family:Georgia,serif;
+    font-size:12px;
+    font-weight:700;
+    color:#fff;
+    background:var(--brand);
+    width:22px;height:22px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex:none;
+    transform:translateY(-1px);
+  }
+  .group-head h2{
+    font-size:16.5px;
+    font-weight:700;
+    letter-spacing:.04em;
+  }
+  .group-head .en{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#93a7bb;
+  }
+  .group-head .note{
+    margin-left:auto;
+    font-size:11.5px;
+    color:var(--ink-soft);
+    font-weight:400;
+  }
+
+  .lead{
+    font-size:13px;
+    color:#40536a;
+    margin-bottom:14px;
+  }
+  .lead b{color:var(--brand-deep);}
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    margin-bottom:14px;
+  }
+  .card{
+    background:var(--tint);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 13px;
+  }
+  .card .c-no{
+    font-family:Georgia,serif;
+    font-size:11px;
+    color:#fff;
+    background:#5b7f9e;
+    width:18px;height:18px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:7px;
+  }
+  .card h3{font-size:13px;margin-bottom:4px;letter-spacing:.02em;}
+  .card p{font-size:11.5px;color:var(--ink-soft);line-height:1.65;}
+  .card .e{
+    display:block;
+    margin-top:6px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:12.5px;
+    font-style:italic;
+    color:var(--brand-deep);
+  }
+
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    margin-bottom:6px;
+  }
+  thead th{
+    text-align:left;
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    font-weight:600;
+    padding:0 10px 6px;
+    border-bottom:1px solid var(--line);
+  }
+  tbody tr{border-bottom:1px solid #eef3f8;}
+  tbody tr:nth-child(even){background:#fafcfe;}
+  tbody td{
+    padding:9px 10px;
+    vertical-align:top;
+  }
+  .col-no{width:34px;color:#9fb0c0;font-family:Georgia,serif;}
+  .col-pat{width:172px;}
+  .col-use{width:112px;color:var(--brand-deep);font-weight:600;}
+  .pat{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:13px;
+    color:var(--brand-deep);
+    font-weight:700;
+  }
+  .pat .opt{font-style:italic;font-weight:400;color:#7d8fa2;}
+  .eg{color:#33475b;line-height:1.85;}
+  .eg b{font-weight:700;color:var(--ink);font-family:Georgia,"Times New Roman",serif;}
+  .eg .zh{color:#7d8fa2;font-size:12px;}
+  .eg i{color:#c0cbd7;font-style:normal;padding:0 3px;}
+  .eg.wrong b{color:#b03a2e;}
+  .eg.right b{color:var(--ok);}
+  .tagx{
+    display:inline-block;
+    font-size:10px;
+    letter-spacing:.08em;
+    padding:0 5px;
+    border-radius:3px;
+    margin-right:4px;
+    vertical-align:1px;
+  }
+  .tagx.bad{background:#fbe9e7;color:#b03a2e;}
+  .tagx.good{background:#e6f3ec;color:var(--ok);}
+
+  .formula{
+    background:var(--tint);
+    border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0;
+    padding:13px 18px;
+    margin-bottom:12px;
+  }
+  .formula .lab{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    margin-bottom:5px;
+  }
+  .formula .f{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:14px;
+    color:var(--brand-deep);
+    line-height:1.95;
+  }
+  .formula .f em{font-style:italic;color:var(--accent);font-weight:700;}
+  .formula .f .zh{font-family:"Microsoft YaHei",sans-serif;font-size:12px;color:#7d8fa2;font-style:normal;}
+  .formula.alt{border-left-color:var(--accent);background:var(--tint-warm);}
+
+  .mnemonic{
+    display:flex;
+    gap:14px;
+    align-items:flex-start;
+    background:var(--brand-deep);
+    color:#dbe9f5;
+    border-radius:10px;
+    padding:16px 20px;
+    margin-bottom:16px;
+  }
+  .mnemonic .k{
+    flex:none;
+    font-size:10.5px;
+    letter-spacing:.18em;
+    color:#8fb4d1;
+    text-transform:uppercase;
+    padding-top:3px;
+  }
+  .mnemonic .v{font-size:13.5px;line-height:1.9;}
+  .mnemonic em{color:#ffb98a;font-style:normal;font-weight:700;}
+
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    margin-bottom:16px;
+  }
+  .step{
+    position:relative;
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:13px 15px 13px 44px;
+    background:var(--tint);
+  }
+  .step .n{
+    position:absolute;
+    left:13px;top:14px;
+    width:20px;height:20px;
+    border-radius:50%;
+    background:var(--brand);
+    color:#fff;
+    font-family:Georgia,serif;
+    font-size:11px;
+    font-weight:700;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .step h4{font-size:12.5px;margin-bottom:3px;}
+  .step p{font-size:11.5px;color:var(--ink-soft);line-height:1.6;}
+
+  .vs{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-bottom:12px;
+  }
+  .vs .box{
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 14px;
+    background:#fff;
+  }
+  .vs .box .t{
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    margin-bottom:6px;
+    font-weight:700;
+  }
+  .vs .box.bad{border-color:#f0cfc9;background:#fdf7f6;}
+  .vs .box.bad .t{color:#b03a2e;}
+  .vs .box.good{border-color:#cbe5d8;background:#f5fbf8;}
+  .vs .box.good .t{color:var(--ok);}
+  .vs .box p{font-size:12.5px;color:#40536a;line-height:1.75;}
+  .vs .box .en{font-family:Georgia,"Times New Roman",serif;font-size:13px;color:var(--ink);}
+
+  .warn{
+    display:flex;
+    gap:10px;
+    background:#fdf7f6;
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    padding:11px 16px;
+    margin-bottom:12px;
+    font-size:12.5px;
+    color:#6b4a3d;
+  }
+  .warn b{color:#8f4426;}
+
+  .signs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:4px 0 16px;
+  }
+  .sign{
+    display:inline-flex;
+    align-items:baseline;
+    gap:6px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+    font-size:12px;
+    color:#40536a;
+  }
+  .sign b{
+    font-family:Georgia,"Times New Roman",serif;
+    color:var(--brand-deep);
+    font-size:12.5px;
+  }
+
+  .tips{
+    margin:6px 44px 0;
+    padding:18px 22px;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    font-size:12.5px;
+  }
+  .tips h3{
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+    margin-bottom:9px;
+    text-transform:uppercase;
+  }
+  .tips ul{list-style:none;}
+  .tips li{
+    position:relative;
+    padding-left:15px;
+    margin-bottom:6px;
+    color:#40536a;
+  }
+  .tips li::before{
+    content:"";
+    position:absolute;
+    left:0;top:9px;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:#9db3c8;
+  }
+  .tips b{color:var(--brand-deep);}
+  .tips .en{font-family:Georgia,"Times New Roman",serif;}
+  .foot{
+    padding:20px 44px 26px;
+    font-size:11px;
+    color:#9fb0c0;
+    display:flex;
+    justify-content:space-between;
+    letter-spacing:.05em;
+  }
+
+  @media (max-width:720px){
+    .cards{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr;}
+    .vs{grid-template-columns:1fr;}
+    .hero,.howto,.group,.tips,.foot,.nav{padding-left:20px;padding-right:20px;}
+    .group-head{flex-wrap:wrap;}
+    .group-head .note{margin-left:0;width:100%;}
+    table{font-size:12px;}
+    .col-pat,.col-use{width:auto;}
+    .foot{flex-direction:column;gap:5px;}
+  }
+
+  @page{size:A4;margin:12mm 10mm;}
+  @media print{
+    body{background:#fff;padding:0;font-size:11.5px;}
+    .sheet{box-shadow:none;border-radius:0;max-width:none;}
+    .nav{display:none;}
+    .hero{padding:20px 22px 16px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .hero::after{display:none;}
+    .hero h1{font-size:21px;}
+    .hero p{font-size:11px;}
+    .howto,.group,.tips,.foot{padding-left:22px;padding-right:22px;}
+    .group{padding-top:14px;break-inside:avoid;}
+    .group-head{break-after:avoid;}
+    table{font-size:10.5px;}
+    thead{display:table-header-group;}
+    tr{break-inside:avoid;}
+    tbody td{padding:5px 8px;}
+    .eg{line-height:1.6;}
+    .cards{grid-template-columns:repeat(3,1fr);}
+    .card,.formula,.tips,.signs,.mnemonic,.step,.vs .box,.warn{break-inside:avoid;}
+    .group-head .no,.pat,.tagx,.sign,.card,.mnemonic,.step .n{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="hero">
+    <div class="kicker">CET-4 · Sentence Patterns 04</div>
+    <h1>特殊句型 · <span>九大结构</span></h1>
+    <p>基本句型是"标准款"，特殊句型是"定制款"。它们靠倒装、强调、省略、虚拟等手段改变语序和语气，是四级语法题、翻译题和写作提分的集中火力区。</p>
+    <div class="stats">
+      <div class="stat"><b>9</b><span>大特殊结构</span></div>
+      <div class="stat"><b>20+</b><span>固定公式</span></div>
+      <div class="stat"><b>80+</b><span>典型例句</span></div>
+      <div class="stat"><b>14</b><span>易错点</span></div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <a href="四级句型-01-按结构-七种基本句型.html">01 按结构 · 七种句型</a>
+    <a href="四级句型-02-按用途-四大句类.html">02 按用途 · 四大句类</a>
+    <a href="四级句型-03-按复杂度-简单并列复合.html">03 按复杂度 · 三类组合</a>
+    <a class="active" href="四级句型-04-特殊句型-九大结构.html">04 特殊句型 · 九大结构</a>
+  </nav>
+
+  <div class="howto">
+    <span class="tag">读法</span>
+    <span>九类里，<b>强调句、倒装句、虚拟语气</b>是四级必考的三座大山，务必先啃。每类都先用一句话记住"公式"，再看例句，最后看正误对比。<b>别死记例句，要记结构。</b></span>
+  </div>
+
+  <!-- 一 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">1</span>
+      <h2>什么是"特殊句型"</h2>
+      <span class="en">What Makes It Special</span>
+      <span class="note">基本句型 + 变形手段 = 特殊句型</span>
+    </div>
+    <p class="lead">前三个专题讲的是"标准句"：SVO 就是 SVO，主语在前谓语在后。特殊句型则是通过<b>改变语序、增减成分、替换语气</b>形成的固定套路，表达特定的强调或逻辑关系。</p>
+    <div class="cards">
+      <div class="card">
+        <span class="c-no">1</span>
+        <h3>改语序</h3>
+        <p>把该在前面的成分挪到后面，或把该在后面的挪到前面。</p>
+        <span class="e">倒装句、强调句</span>
+      </div>
+      <div class="card">
+        <span class="c-no">2</span>
+        <h3>增减成分</h3>
+        <p>用 it 占位，或省略重复部分，让句子更简洁。</p>
+        <span class="e">It 句型、省略句</span>
+      </div>
+      <div class="card">
+        <span class="c-no">3</span>
+        <h3>换语气</h3>
+        <p>用过去时、should 等表达假设、愿望或委婉。</p>
+        <span class="e">虚拟语气、比较结构</span>
+      </div>
+    </div>
+    <p class="lead">这九类结构不是孤立考点，它们经常<b>叠加</b>：一个强调句里可以含倒装，一个虚拟条件句省略 if 就变成倒装。学的时候要能"拆开看"，用的时候要能"合起来写"。</p>
+  </section>
+
+  <!-- 二 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">2</span>
+      <h2>强调句：把重点"打光"</h2>
+      <span class="en">Emphatic Sentences</span>
+      <span class="note">It is/was ... that/who ...，四级超高频</span>
+    </div>
+    <p class="lead">强调句只有一个公式，但用途极广：<b>把句子里任何一个成分拎出来，用 It is/was ... that 包住</b>，告诉读者"重点在这里"。</p>
+
+    <div class="formula">
+      <div class="lab">核心公式</div>
+      <div class="f">
+        <em>It is / was</em> + 被强调部分 + <em>that / who</em> + 句子剩余部分<br>
+        原句：<b>Tom broke the window yesterday.</b><br>
+        强调主语：<b>It was <em>Tom</em> that broke the window yesterday.</b><br>
+        强调宾语：<b>It was <em>the window</em> that Tom broke yesterday.</b><br>
+        强调时间：<b>It was <em>yesterday</em> that Tom broke the window.</b>
+      </div>
+    </div>
+
+    <p class="lead"><b>三个必须掌握的点：</b></p>
+    <table>
+      <thead><tr><th class="col-no">#</th><th class="col-pat">要点</th><th>说明与例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-no">1</td>
+          <td class="pat">只能用 that / who</td>
+          <td class="eg">强调<b>人</b>可用 who，其余一律用 that；<b>不能用 which / where / when</b>。<br><span class="tagx bad">✗</span><b>It was yesterday when he came.</b><br><span class="tagx good">✓</span><b>It was yesterday that he came.</b></td>
+        </tr>
+        <tr>
+          <td class="col-no">2</td>
+          <td class="pat">判断方法：去掉外壳仍完整</td>
+          <td class="eg">去掉 <b>It was ... that</b>，剩下的部分如果能组成完整句子，就是强调句。<br><b>It was in 2020 that he left.</b> → <b>He left in 2020.</b> ✓ 完整，是强调句。</td>
+        </tr>
+        <tr>
+          <td class="col-no">3</td>
+          <td class="pat">不能强调谓语动词</td>
+          <td class="eg">谓语要强调，得用 <b>do / does / did + 动词原形</b>。<br><b>He <em>did</em> come yesterday.</b><span class="zh"> 他昨天确实来了。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;"><b>强调句的两个高频变体：</b></p>
+    <div class="formula alt">
+      <div class="lab">变体一 · not until 强调</div>
+      <div class="f">
+        <em>It was not until</em> + 时间 + <em>that</em> + 主句（主句用肯定式）<br>
+        <b>It was not until he came back that I knew the truth.</b><br>
+        <span class="zh">直到他回来，我才知道真相。</span>
+      </div>
+    </div>
+    <div class="formula alt">
+      <div class="lab">变体二 · 特殊疑问句的强调</div>
+      <div class="f">
+        <em>疑问词</em> + is / was it that + 其余?<br>
+        <b>Who was it that broke the window?</b>　<span class="zh">究竟是谁打破了窗户？</span><br>
+        <b>Where was it that you lost your key?</b>　<span class="zh">你到底在哪儿丢的钥匙？</span>
+      </div>
+    </div>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>强调句 vs 定语从句：</b>两者外形相似（都有 it is ... that），区别在于——强调句去掉 It is 和 that 后<b>句子仍完整</b>；定语从句去掉后<b>主干不成立</b>。<span style="font-family:Georgia,serif;">It is the book that I bought.</span>（强调句，去掉后 "The book I bought" 不通）需结合语境判断。</span>
+    </div>
+  </section>
+
+  <!-- 三 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">3</span>
+      <h2>倒装句：语序的"变阵"</h2>
+      <span class="en">Inversion</span>
+      <span class="note">分完全倒装和部分倒装，后者是重点</span>
+    </div>
+    <p class="lead">正常语序是"主语 + 谓语"。倒装就是把谓语（或助动词）挪到主语前面。分两种：<b>完全倒装</b>（整个谓语提前）和<b>部分倒装</b>（只把助动词/情态动词提前）。</p>
+
+    <p class="lead"><b>① 完全倒装：</b>常见于"地点/方向副词开头"的句子。</p>
+    <div class="formula">
+      <div class="lab">完全倒装公式</div>
+      <div class="f">
+        地点 / 方向副词 + <em>谓语动词</em> + 主语<br>
+        <b>Here comes the bus.</b>　<span class="zh">公交车来了。</span><br>
+        <b>There goes the bell.</b>　<span class="zh">铃响了。</span><br>
+        <b>Out rushed the children.</b>　<span class="zh">孩子们冲了出去。</span><br>
+        <b>On the wall hangs a picture.</b>　<span class="zh">墙上挂着一幅画。</span>
+      </div>
+    </div>
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>例外：主语是代词时不倒装。</b><span style="font-family:Georgia,serif;">Here <b>he comes</b>.</span> ✓ ／ <span style="font-family:Georgia,serif;">Here comes he.</span> ✗</span>
+    </div>
+
+    <p class="lead" style="margin-top:4px;"><b>② 部分倒装（重点）：</b>助动词/情态动词提到主语前，实义动词留在后面。触发条件有五种，必须记牢。</p>
+    <table>
+      <thead><tr><th class="col-no">#</th><th class="col-pat">触发条件</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-no">1</td>
+          <td class="pat">否定 / 半否定词置于句首<br><span class="opt" style="font-size:11px;color:#7d8fa2;">never, hardly, seldom, rarely, little, nowhere, by no means, in no way, at no time</span></td>
+          <td class="eg"><b>Never have I seen such a beautiful place.</b><span class="zh"> 我从没见过这么美的地方。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">2</td>
+          <td class="pat">only + 状语置于句首</td>
+          <td class="eg"><b>Only then did I realize my mistake.</b><span class="zh"> 直到那时我才意识到错误。</span><br><b>Only by working hard can you succeed.</b></td>
+        </tr>
+        <tr>
+          <td class="col-no">3</td>
+          <td class="pat">so / neither / nor 表"也 / 也不"</td>
+          <td class="eg"><b>He likes music. So do I.</b><span class="zh"> 他喜欢音乐，我也是。</span><br><b>She can't swim. Neither can I.</b><span class="zh"> 她不会游泳，我也不会。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">4</td>
+          <td class="pat">as / though 引导让步从句</td>
+          <td class="eg"><b>Tired as he was, he kept working.</b><span class="zh"> 尽管很累，他还是继续工作。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">5</td>
+          <td class="pat">虚拟条件句省略 if</td>
+          <td class="eg"><b>Were I you, I would go.</b><span class="zh"> 如果我是你，我就去。</span><br><b>Had I known it, I would have told you.</b></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:10px;"><b>还有两个"半固定"倒装：</b></p>
+    <div class="formula">
+      <div class="lab">hardly / no sooner 句型</div>
+      <div class="f">
+        <b>Hardly had I arrived <em>when</em> it began to rain.</b><span class="zh"> 我刚到就下雨了。</span><br>
+        <b>No sooner had he left <em>than</em> the phone rang.</b><span class="zh"> 他刚走，电话就响了。</span><br>
+        <span class="zh">注意：hardly 配 when，no sooner 配 than，且主句用过去完成时。</span>
+      </div>
+    </div>
+    <div class="formula alt">
+      <div class="lab">so + 形容词置于句首</div>
+      <div class="f">
+        <b>So tired was he that he fell asleep immediately.</b><span class="zh"> 他太累了，立刻就睡着了。</span><br>
+        <span class="zh">还原：He was so tired that he fell asleep immediately.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">4</span>
+      <h2>省略句：能省则省，但别省错</h2>
+      <span class="en">Ellipsis</span>
+      <span class="note">四种场合，各有省法</span>
+    </div>
+    <p class="lead">英语极重简洁，重复的成分常常省掉。省略不是随便删，要遵循"<b>删掉后意思清楚、结构成立</b>"的原则。</p>
+    <table>
+      <thead><tr><th class="col-use">场合</th><th class="col-pat">省略什么</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">简单句</td>
+          <td class="pat">口语中省主语或谓语</td>
+          <td class="eg"><b>(I) Beg your pardon.</b><span class="zh"> 请再说一遍。</span><br><b>(Do you) Want some?</b><span class="zh"> 要来点吗？</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">并列句</td>
+          <td class="pat">省去与前面重复的成分</td>
+          <td class="eg"><b>He likes tea, and she (likes) coffee.</b><span class="zh"> 他喜欢茶，她喜欢咖啡。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">从句</td>
+          <td class="pat">时间/条件/让步从句中省"主语 + be"</td>
+          <td class="eg"><b>When (he was) young, he lived in Paris.</b><br><b>If (it is) possible, call me.</b></td>
+        </tr>
+        <tr>
+          <td class="col-use">不定式</td>
+          <td class="pat">保留 to，省去后面重复的动词</td>
+          <td class="eg"><b>He asked me to go, but I didn't want to.</b><span class="zh"> 他让我去，但我不想去。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">虚拟条件</td>
+          <td class="pat">省 if，触发倒装</td>
+          <td class="eg"><b>Had I known it, I would have told you.</b></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>常考细节：</b>时间状语从句省略后，<span style="font-family:Georgia,serif;">when / while / though / if</span> 后面直接跟形容词或分词。<span style="font-family:Georgia,serif;">While <b>waiting</b> for the bus, I met him.</span>（＝While I was waiting）／<span style="font-family:Georgia,serif;">Though <b>tired</b>, he went on.</span></span>
+    </div>
+  </section>
+
+  <!-- 五 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">5</span>
+      <h2>It 句型：一个 it，五种身份</h2>
+      <span class="en">The Many Faces of "It"</span>
+      <span class="note">形式主语、形式宾语、强调、指代、固定搭配</span>
+    </div>
+    <p class="lead">it 是英语里最忙的词。搞清它在句中"扮演谁"，才能读懂句子。</p>
+    <table>
+      <thead><tr><th class="col-no">#</th><th class="col-use">身份</th><th class="col-pat">结构</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-no">1</td>
+          <td class="col-use">形式主语</td>
+          <td class="pat">It + be + adj / n + to do / that 从句</td>
+          <td class="eg"><b>It is important to learn English.</b><span class="zh"> 学英语很重要。</span><br><b>It is clear that he is right.</b></td>
+        </tr>
+        <tr>
+          <td class="col-no">2</td>
+          <td class="col-use">形式宾语</td>
+          <td class="pat">动词 + it + adj / n + to do / that 从句</td>
+          <td class="eg"><b>I find it hard to finish the task.</b><span class="zh"> 我发现完成任务很难。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">3</td>
+          <td class="col-use">强调</td>
+          <td class="pat">It is / was ... that ...</td>
+          <td class="eg"><b>It was he that broke the window.</b></td>
+        </tr>
+        <tr>
+          <td class="col-no">4</td>
+          <td class="col-use">指代</td>
+          <td class="pat">指天气、时间、距离、温度、环境</td>
+          <td class="eg"><b>It is raining.</b><span class="zh"> 在下雨。</span>／<b>It is five o'clock.</b>／<b>It is ten miles away.</b></td>
+        </tr>
+        <tr>
+          <td class="col-no">5</td>
+          <td class="col-use">固定搭配</td>
+          <td class="pat">习语中的 it</td>
+          <td class="eg"><b>make it</b>（成功/赶到）／<b>take it easy</b>（别紧张）／<b>as it were</b>（可以说）</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="formula alt">
+      <div class="lab">形式宾语 vs 形式主语</div>
+      <div class="f">
+        形式主语：<em>It</em> is + adj + <b>to do</b>（it 在句首，真正主语后置）<br>
+        形式宾语：动词 + <em>it</em> + adj + <b>to do</b>（it 在动词后，真正宾语后置）<br>
+        <b>I think it necessary to tell him.</b>　<span class="zh">我认为有必要告诉他。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 六 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">6</span>
+      <h2>比较结构：比的是"同一类东西"</h2>
+      <span class="en">Comparison</span>
+      <span class="note">倍数表达和比较对象一致是高频坑</span>
+    </div>
+    <p class="lead">比较结构看似简单，错误率却很高，核心原因只有一个：<b>比较对象没对齐</b>。</p>
+
+    <table>
+      <thead><tr><th class="col-use">类型</th><th class="col-pat">结构</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">同级</td>
+          <td class="pat">as + adj/adv + as</td>
+          <td class="eg"><b>He is as tall as his brother.</b><span class="zh"> 他和他哥哥一样高。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">否定同级</td>
+          <td class="pat">not as / so + adj + as</td>
+          <td class="eg"><b>This book is not so interesting as that one.</b><span class="zh"> 这本不如那本有趣。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">比较级</td>
+          <td class="pat">adj-er / more + adj + than</td>
+          <td class="eg"><b>She runs faster than I do.</b><span class="zh"> 她跑得比我快。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">最高级</td>
+          <td class="pat">the + adj-est / most + adj</td>
+          <td class="eg"><b>He is the tallest in his class.</b><span class="zh"> 他是班里最高的。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">the more...the more</td>
+          <td class="pat">The + 比较级 ... , the + 比较级 ...</td>
+          <td class="eg"><b>The more you read, the more you know.</b><span class="zh"> 读得越多，懂得越多。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;"><b>倍数表达三种写法（四级翻译高频）：</b></p>
+    <div class="formula">
+      <div class="lab">A 是 B 的三倍</div>
+      <div class="f">
+        <b>A is three times <em>as</em> large <em>as</em> B.</b><br>
+        <b>A is three times <em>larger than</em> B.</b><br>
+        <b>A is three times <em>the size of</em> B.</b><br>
+        <span class="zh">三种写法意思相同，但第一种最规范。</span>
+      </div>
+    </div>
+
+    <div class="vs">
+      <div class="box bad">
+        <div class="t">✗ 比较对象不一致</div>
+        <p class="en">My English is better than him.</p>
+        <p>英语和"他"不能比，应该是和"他的英语"比。</p>
+      </div>
+      <div class="box good">
+        <div class="t">✓ 比较对象一致</div>
+        <p class="en">My English is better than his.</p>
+        <p>his = his English，同类相比。</p>
+      </div>
+    </div>
+
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>两个书面高频表达：</b><span style="font-family:Georgia,serif;">no more than</span> = 只有（表少）；<span style="font-family:Georgia,serif;">not more than</span> = 不超过。<span style="font-family:Georgia,serif;">no less than</span> = 多达；<span style="font-family:Georgia,serif;">not less than</span> = 不少于。含义差别不小，别混。</span>
+    </div>
+  </section>
+
+  <!-- 七 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">7</span>
+      <h2>虚拟语气：说"不是事实"的话</h2>
+      <span class="en">Subjunctive Mood</span>
+      <span class="note">if 虚拟三时态 + should 型 + wish 家族</span>
+    </div>
+    <p class="lead">虚拟语气专门表达<b>与事实相反、不可能实现或主观愿望</b>。判断用哪种形式，只看两件事：<b>是与哪个时间的事实相反</b>，以及<b>是否由特定动词触发</b>。</p>
+
+    <p class="lead"><b>① if 虚拟条件句（三种时间）：</b></p>
+    <table>
+      <thead><tr><th class="col-use">与什么相反</th><th class="col-pat">从句（if 部分）</th><th class="col-pat">主句</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">与现在相反</td>
+          <td class="pat">did / were</td>
+          <td class="pat">would / could / might + do</td>
+          <td class="eg"><b>If I were you, I would go.</b><span class="zh"> 如果我是你，我就去。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">与过去相反</td>
+          <td class="pat">had done</td>
+          <td class="pat">would have done</td>
+          <td class="eg"><b>If I had known, I would have told you.</b><span class="zh"> 我要是早知道，就告诉你了。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">与将来相反</td>
+          <td class="pat">did / were to do / should do</td>
+          <td class="pat">would + do</td>
+          <td class="eg"><b>If it should rain tomorrow, we would stay at home.</b><span class="zh"> 万一明天下雨，我们就待在家。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="formula">
+      <div class="lab">省略 if 的倒装</div>
+      <div class="f">
+        <b>Were I you, I would go.</b><span class="zh">（＝If I were you）</span><br>
+        <b>Had I known it, I would have told you.</b><span class="zh">（＝If I had known it）</span><br>
+        <b>Should it rain, we would stay at home.</b><span class="zh">（＝If it should rain）</span>
+      </div>
+    </div>
+
+    <p class="lead" style="margin-top:4px;"><b>② should 型虚拟（建议、要求、命令）：</b>某些动词后的 that 从句用 <span style="font-family:Georgia,serif;">(should) + 动词原形</span>，should 常省略。</p>
+    <table>
+      <thead><tr><th class="col-use">触发词类别</th><th class="col-pat">常见动词</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">建议</td>
+          <td class="pat">suggest, advise, propose, recommend</td>
+          <td class="eg"><b>I suggest that he (should) go now.</b></td>
+        </tr>
+        <tr>
+          <td class="col-use">要求 / 请求</td>
+          <td class="pat">demand, require, request, ask, insist</td>
+          <td class="eg"><b>They demanded that the plan (should) be changed.</b></td>
+        </tr>
+        <tr>
+          <td class="col-use">命令 / 决定</td>
+          <td class="pat">order, command, decide</td>
+          <td class="eg"><b>He ordered that the door (should) be closed.</b></td>
+        </tr>
+        <tr>
+          <td class="col-use">形容词后</td>
+          <td class="pat">It is important / necessary / natural / strange that ...</td>
+          <td class="eg"><b>It is important that we (should) protect nature.</b></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>两个"变形"的动词：</b><span style="font-family:Georgia,serif;">suggest</span> 表"暗示"、<span style="font-family:Georgia,serif;">insist</span> 表"坚持说"时，<b>不用虚拟语气</b>。对比：<span style="font-family:Georgia,serif;">He insisted that he was innocent.</span>（坚持说，用陈述）／<span style="font-family:Georgia,serif;">He insisted that we (should) leave.</span>（坚持要求，用虚拟）。</span>
+    </div>
+
+    <p class="lead"><b>③ wish / would rather / as if / if only 家族：</b></p>
+    <table>
+      <thead><tr><th class="col-pat">结构</th><th class="col-use">时态规则</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">wish + 从句</td>
+          <td class="col-use">现在相反用 did；过去相反用 had done；将来用 would do</td>
+          <td class="eg"><b>I wish I were a bird.</b><span class="zh"> 我希望我是只鸟。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">would rather + 从句</td>
+          <td class="col-use">用过去式</td>
+          <td class="eg"><b>I would rather you didn't go.</b><span class="zh"> 我宁愿你别去。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">as if / as though</td>
+          <td class="col-use">看与哪段时间相反</td>
+          <td class="eg"><b>He talks as if he knew everything.</b><span class="zh"> 他说话好像什么都懂。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">if only</td>
+          <td class="col-use">同 wish，语气更强</td>
+          <td class="eg"><b>If only I had studied harder!</b><span class="zh"> 要是我当初更用功就好了！</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lead" style="margin-top:12px;"><b>④ 两个固定虚拟句型：</b></p>
+    <div class="formula">
+      <div class="lab">It is (high) time ...</div>
+      <div class="f">
+        <b>It is (high) time that we <em>left</em>.</b>　<span class="zh">我们该走了。</span><br>
+        <b>It is (high) time that we <em>should leave</em>.</b>　<span class="zh">（两种形式都对，但不能用一般现在时）</span>
+      </div>
+    </div>
+    <div class="formula alt">
+      <div class="lab">but for / otherwise / without · 含蓄虚拟</div>
+      <div class="f">
+        <b>But for your help, I would have failed.</b><span class="zh"> 要不是你帮忙，我就失败了。</span><br>
+        <b>I was busy yesterday; otherwise I would have come.</b><span class="zh"> 我昨天忙，否则就来了。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 八 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">8</span>
+      <h2>独立主格：没有连词的"迷你从句"</h2>
+      <span class="en">Absolute Construction</span>
+      <span class="note">名词 + 分词，逻辑上的主谓关系</span>
+    </div>
+    <p class="lead">独立主格是一个"没有连词、没有谓语动词、自带主语"的短语结构。它常代替状语从句，让句子更紧凑。</p>
+    <div class="formula">
+      <div class="lab">核心公式</div>
+      <div class="f">
+        <em>名词 / 代词</em> + 分词（-ing / -ed）/ 形容词 / 副词 / 介词短语 / 不定式<br>
+        <b>Weather permitting, we will go out.</b>　<span class="zh">天气允许的话，我们就出去。</span><br>
+        <b>He sat there, his eyes fixed on the screen.</b>　<span class="zh">他坐在那儿，眼睛盯着屏幕。</span><br>
+        <b>The meeting over, everyone left.</b>　<span class="zh">会议结束，大家都走了。</span>
+      </div>
+    </div>
+    <p class="lead"><b>怎么选分词形式？</b>看名词和动词是"主动"还是"被动"：</p>
+    <table>
+      <thead><tr><th class="col-use">关系</th><th class="col-pat">用哪种形式</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">主动 / 进行</td>
+          <td class="pat">现在分词 -ing</td>
+          <td class="eg"><b>Weather permitting</b>, we'll go.<span class="zh">（天气"允许"，主动）</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">被动 / 完成</td>
+          <td class="pat">过去分词 -ed</td>
+          <td class="eg"><b>His work finished</b>, he went home.<span class="zh">（工作"被完成"，被动）</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>别和状语从句混：</b>独立主格<b>没有连词、没有 be 动词</b>；一旦补上连词和谓语，就变回普通状语从句。<span style="font-family:Georgia,serif;">Because the weather was fine, we went out.</span>（从句）→ <span style="font-family:Georgia,serif;">The weather being fine, we went out.</span>（独立主格）。</span>
+    </div>
+  </section>
+
+  <!-- 九 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">9</span>
+      <h2>插入语：打断一下，补充说明</h2>
+      <span class="en">Parenthesis</span>
+      <span class="note">阅读时先跳过，不影响主干</span>
+    </div>
+    <p class="lead">插入语是<b>插在主句中间、补充说明或表达态度</b>的成分，前后通常用逗号或破折号隔开。它不是句子主干，阅读时可以暂时跳过。</p>
+    <table>
+      <thead><tr><th class="col-use">功能</th><th class="col-pat">常见插入语</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">表达观点</td>
+          <td class="pat">I think, I believe, in my opinion, to be honest</td>
+          <td class="eg"><b>The plan, I think, will work.</b><span class="zh"> 我觉得这计划能行。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">补充说明</td>
+          <td class="pat">that is (to say), in other words, for example</td>
+          <td class="eg"><b>He is, in other words, a genius.</b><span class="zh"> 换句话说，他是个天才。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">强调 / 转折</td>
+          <td class="pat">however, therefore, after all, above all</td>
+          <td class="eg"><b>This, however, is not the whole story.</b><span class="zh"> 然而，这并不是全部。</span></td>
+        </tr>
+        <tr>
+          <td class="col-use">解释名词</td>
+          <td class="pat">名词 + , 同位语 ,</td>
+          <td class="eg"><b>Mr. Li, our teacher, is very kind.</b><span class="zh"> 李老师，我们的老师，人很好。</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="warn">
+      <span>⚠</span>
+      <span><b>阅读技巧：</b>遇到成对的逗号或破折号，先判断中间是不是插入语；如果是，<b>直接跳过</b>，句子主干立刻显形。<span style="font-family:Georgia,serif;">The book, <b>which was written in 1990</b>, is still popular.</span> 主干是 The book is still popular。</span>
+    </div>
+  </section>
+
+  <!-- 十 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">10</span>
+      <h2>四级考点：九大结构怎么考</h2>
+      <span class="en">Exam Focus</span>
+      <span class="note">选择题、翻译、写作三处集中出现</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">题型</th><th class="col-pat">考法</th><th>应对</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">语法选择</td>
+          <td class="pat">强调句 vs 定语从句</td>
+          <td class="eg">去掉 It is ... that 看句子是否完整；强调句后面接 that/who，不接 which/where。</td>
+        </tr>
+        <tr>
+          <td class="col-use">语法选择</td>
+          <td class="pat">倒装触发条件</td>
+          <td class="eg">看到否定词、only、so/neither 在句首，立刻想到<b>助动词提前</b>。</td>
+        </tr>
+        <tr>
+          <td class="col-use">语法填空</td>
+          <td class="pat">虚拟语气时态</td>
+          <td class="eg">先判断"与哪个时间相反"，再套 did / had done / would have done。</td>
+        </tr>
+        <tr>
+          <td class="col-use">翻译</td>
+          <td class="pat">倍数、强调、虚拟</td>
+          <td class="eg">"是……的三倍"用 three times as ... as；"正是……"用 It was ... that；"要不是"用 But for。</td>
+        </tr>
+        <tr>
+          <td class="col-use">写作</td>
+          <td class="pat">句式亮点</td>
+          <td class="eg">开头用强调句点题，结尾用虚拟或倒装增强气势，但要确保结构正确，宁少勿错。</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="tips">
+    <h3>十四个易错点 · 考前必看</h3>
+    <ul>
+      <li><b>强调句只能用 that / who：</b>不能用 which、where、when。</li>
+      <li><b>强调谓语用 do：</b><span class="en">He did come.</span> ✓，不能说 <span class="en">It was came that ...</span>。</li>
+      <li><b>not until 强调后主句用肯定：</b><span class="en">It was not until ... that I knew.</span> ✓</li>
+      <li><b>Here comes the bus 但 Here he comes：</b>主语是代词时不倒装。</li>
+      <li><b>only + 状语才倒装：</b><span class="en">Only then did I know.</span> ✓；only 修饰主语时不倒装。</li>
+      <li><b>hardly 配 when，no sooner 配 than：</b>别配反。</li>
+      <li><b>so do I 是"我也是"：</b>前面是肯定句才用 so，否定句用 neither / nor。</li>
+      <li><b>as 引导让步要倒装：</b><span class="en">Tired as he was</span> ✓</li>
+      <li><b>比较对象要同类：</b><span class="en">My English is better than his.</span> 不是 than him。</li>
+      <li><b>倍数三写法别混用：</b>as ... as / -er than / the size of，选一种写到底。</li>
+      <li><b>suggest 表"暗示"不用虚拟：</b><span class="en">His smile suggested that he was happy.</span></li>
+      <li><b>It is time 后用过去式或 should do：</b>不能用一般现在时。</li>
+      <li><b>独立主格没有连词和 be：</b>补上连词就变状语从句。</li>
+      <li><b>插入语先跳过再读主干：</b>成对逗号/破折号中间多半是插入语。</li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    <span>CET-4 句型专题 04 · 特殊句型 · 九大结构</span>
+    <span>本系列完 · 建议四篇对照复习：结构 → 用途 → 复杂度 → 特殊结构</span>
+  </div>
+
+</div>
+</body>
+</html>

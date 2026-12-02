@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学英语四级 · 高频前缀速查表</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --ink-soft:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+    --tint:#f5f8fc;
+    --tint-warm:#fbf6f2;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;
+    color:var(--ink);
+    line-height:1.6;
+    padding:28px 16px 56px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:960px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);
+    overflow:hidden;
+  }
+
+  /* ---------- 页眉 ---------- */
+  .hero{
+    padding:34px 44px 28px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"ABC";
+    position:absolute;
+    right:28px;
+    top:-18px;
+    font-family:Georgia,serif;
+    font-size:150px;
+    font-weight:700;
+    letter-spacing:-6px;
+    color:rgba(255,255,255,.06);
+    line-height:1;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:#9fc3e0;
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:.02em;
+    line-height:1.3;
+  }
+  .hero h1 span{color:#ffb98a;}
+  .hero p{
+    margin-top:9px;
+    font-size:13.5px;
+    color:#c9dceb;
+    max-width:640px;
+  }
+  .stats{
+    display:flex;
+    gap:26px;
+    margin-top:20px;
+    flex-wrap:wrap;
+  }
+  .stat b{
+    display:block;
+    font-size:22px;
+    font-family:Georgia,serif;
+    color:#ffd0ae;
+    line-height:1.2;
+  }
+  .stat span{font-size:11.5px;color:#a9c4da;letter-spacing:.06em;}
+
+  /* ---------- 使用说明 ---------- */
+  .howto{
+    display:flex;
+    gap:14px;
+    padding:16px 44px;
+    background:var(--tint-warm);
+    border-bottom:1px solid var(--line);
+    font-size:12.5px;
+    color:#6b5142;
+  }
+  .howto .tag{
+    flex:none;
+    font-weight:700;
+    color:var(--accent);
+    letter-spacing:.04em;
+  }
+
+  /* ---------- 分组 ---------- */
+  .group{padding:26px 44px 4px;}
+  .group:last-of-type{padding-bottom:22px;}
+  .group-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding-bottom:9px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--brand);
+  }
+  .group-head .no{
+    font-family:Georgia,serif;
+    font-size:12px;
+    font-weight:700;
+    color:#fff;
+    background:var(--brand);
+    width:22px;height:22px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex:none;
+    transform:translateY(-1px);
+  }
+  .group-head h2{
+    font-size:16.5px;
+    font-weight:700;
+    letter-spacing:.04em;
+  }
+  .group-head .en{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#93a7bb;
+  }
+  .group-head .note{
+    margin-left:auto;
+    font-size:11.5px;
+    color:var(--ink-soft);
+    font-weight:400;
+  }
+
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    margin-bottom:6px;
+  }
+  thead th{
+    text-align:left;
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    font-weight:600;
+    padding:0 10px 6px;
+    border-bottom:1px solid var(--line);
+  }
+  tbody tr{border-bottom:1px solid #eef3f8;}
+  tbody tr:nth-child(even){background:#fafcfe;}
+  tbody td{
+    padding:9px 10px;
+    vertical-align:top;
+  }
+  .col-p{width:132px;}
+  .col-m{width:118px;color:var(--brand-deep);font-weight:600;}
+  .pfx{
+    display:inline-block;
+    font-family:"Consolas","Courier New",monospace;
+    font-size:13.5px;
+    font-weight:700;
+    color:#fff;
+    background:var(--brand);
+    padding:1px 8px;
+    border-radius:4px;
+    letter-spacing:.02em;
+  }
+  .pfx.alt{background:#5b7f9e;font-weight:600;font-size:12px;}
+  .var{
+    display:inline-block;
+    margin-left:5px;
+    font-family:"Consolas","Courier New",monospace;
+    font-size:11px;
+    color:#7d8fa2;
+  }
+  .eg{color:#33475b;line-height:1.85;}
+  .eg b{
+    font-weight:700;
+    color:var(--ink);
+    font-family:Georgia,"Times New Roman",serif;
+  }
+  .eg .zh{color:#7d8fa2;font-size:12px;}
+  .eg i{color:#c0cbd7;font-style:normal;padding:0 3px;}
+
+  /* ---------- 页脚 ---------- */
+  .tips{
+    margin:6px 44px 0;
+    padding:18px 22px;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    font-size:12.5px;
+  }
+  .tips h3{
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+    margin-bottom:9px;
+    text-transform:uppercase;
+  }
+  .tips ul{list-style:none;}
+  .tips li{
+    position:relative;
+    padding-left:15px;
+    margin-bottom:6px;
+    color:#40536a;
+  }
+  .tips li::before{
+    content:"";
+    position:absolute;
+    left:0;top:9px;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:#9db3c8;
+  }
+  .tips b{color:var(--brand-deep);}
+  .foot{
+    padding:20px 44px 26px;
+    font-size:11px;
+    color:#9fb0c0;
+    display:flex;
+    justify-content:space-between;
+    letter-spacing:.05em;
+  }
+
+  /* ---------- 打印 ---------- */
+  @page{size:A4;margin:12mm 10mm;}
+  @media print{
+    body{background:#fff;padding:0;font-size:11.5px;}
+    .sheet{box-shadow:none;border-radius:0;max-width:none;}
+    .hero{padding:20px 22px 16px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .hero::after{display:none;}
+    .hero h1{font-size:21px;}
+    .hero p{font-size:11px;}
+    .howto,.group,.tips,.foot{padding-left:22px;padding-right:22px;}
+    .group{padding-top:14px;break-inside:avoid;}
+    .group-head{break-after:avoid;}
+    table{font-size:10.5px;}
+    thead{display:table-header-group;}
+    tr{break-inside:avoid;}
+    tbody td{padding:5px 8px;}
+    .eg{line-height:1.6;}
+    .pfx,.pfx.alt,.group-head .no{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .tips{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="hero">
+    <div class="kicker">CET-4 · Vocabulary Builder</div>
+    <h1>四级高频<span>前缀</span>速查表</h1>
+    <p>按“否定—方向—数量—关系—时间”五类归纳，覆盖阅读、选词填空与翻译中最常考的构词成分。看到生词先拆前缀，再猜整词。</p>
+    <div class="stats">
+      <div class="stat"><b>43</b><span>条前缀</span></div>
+      <div class="stat"><b>5</b><span>大语义类</span></div>
+      <div class="stat"><b>190+</b><span>典型例词</span></div>
+    </div>
+  </header>
+
+  <div class="howto">
+    <span class="tag">读法</span>
+    <span>先看“含义”列建立语义方向，再用例词验证；带 <b>灰色小字</b> 的是同一前缀的拼写变体（如 in- 在 m/b/p 前变 im-），考试中按同一个意思处理即可。</span>
+  </div>
+
+  <!-- 一 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">1</span>
+      <h2>否定与相反</h2>
+      <span class="en">Negation</span>
+      <span class="note">考频最高的一组，先判断“是不是反义”</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-p">前缀</th><th class="col-m">含义</th><th>四级典型例词</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="pfx">un-</span></td>
+          <td>不、非、相反</td>
+          <td class="eg"><b>unable</b><span class="zh"> 不能的</span><i>·</i><b>unfair</b><span class="zh"> 不公平的</span><i>·</i><b>unexpected</b><span class="zh"> 意外的</span><i>·</i><b>unaware</b><span class="zh"> 未察觉的</span><i>·</i><b>unemployment</b><span class="zh"> 失业</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">in-</span><span class="var">im- il- ir-</span></td>
+          <td>不、无</td>
+          <td class="eg"><b>incorrect</b><span class="zh"> 不正确的</span><i>·</i><b>invisible</b><span class="zh"> 看不见的</span><i>·</i><b>impossible</b><span class="zh"> 不可能的</span><i>·</i><b>illegal</b><span class="zh"> 非法的</span><i>·</i><b>irregular</b><span class="zh"> 不规则的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">dis-</span></td>
+          <td>否定、相反、分开</td>
+          <td class="eg"><b>disagree</b><span class="zh"> 不同意</span><i>·</i><b>disappear</b><span class="zh"> 消失</span><i>·</i><b>discover</b><span class="zh"> 发现</span><i>·</i><b>disadvantage</b><span class="zh"> 劣势</span><i>·</i><b>dishonest</b><span class="zh"> 不诚实的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">non-</span></td>
+          <td>非、无</td>
+          <td class="eg"><b>nonsense</b><span class="zh"> 胡说</span><i>·</i><b>nonstop</b><span class="zh"> 直达的</span><i>·</i><b>nonprofit</b><span class="zh"> 非营利的</span><i>·</i><b>nonverbal</b><span class="zh"> 非言语的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">mis-</span></td>
+          <td>错误地、坏地</td>
+          <td class="eg"><b>mistake</b><span class="zh"> 错误</span><i>·</i><b>misunderstand</b><span class="zh"> 误解</span><i>·</i><b>mislead</b><span class="zh"> 误导</span><i>·</i><b>misuse</b><span class="zh"> 滥用</span><i>·</i><b>misjudge</b><span class="zh"> 误判</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">anti-</span></td>
+          <td>反对、抗、防</td>
+          <td class="eg"><b>antisocial</b><span class="zh"> 反社会的</span><i>·</i><b>antibiotic</b><span class="zh"> 抗生素</span><i>·</i><b>anti-smoking</b><span class="zh"> 禁烟的</span><i>·</i><b>antifreeze</b><span class="zh"> 防冻液</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">counter-</span></td>
+          <td>反对、对抗、相对应</td>
+          <td class="eg"><b>counterattack</b><span class="zh"> 反击</span><i>·</i><b>counterpart</b><span class="zh"> 对应物/人</span><i>·</i><b>countermeasure</b><span class="zh"> 对策</span><i>·</i><b>counterproductive</b><span class="zh"> 适得其反的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">de-</span></td>
+          <td>向下、去除、相反</td>
+          <td class="eg"><b>decrease</b><span class="zh"> 减少</span><i>·</i><b>decline</b><span class="zh"> 下降；拒绝</span><i>·</i><b>defrost</b><span class="zh"> 除霜</span><i>·</i><b>devalue</b><span class="zh"> 贬值</span><i>·</i><b>decode</b><span class="zh"> 解码</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">mal-</span></td>
+          <td>坏、不良</td>
+          <td class="eg"><b>malfunction</b><span class="zh"> 故障</span><i>·</i><b>malnutrition</b><span class="zh"> 营养不良</span><i>·</i><b>malpractice</b><span class="zh"> 渎职</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">a-</span></td>
+          <td>无、非（希腊来源）</td>
+          <td class="eg"><b>atypical</b><span class="zh"> 非典型的</span><i>·</i><b>asymmetric</b><span class="zh"> 不对称的</span><i>·</i><b>amoral</b><span class="zh"> 无道德感的</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 二 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">2</span>
+      <h2>方向与位置</h2>
+      <span class="en">Direction &amp; Place</span>
+      <span class="note">抓住“上/下/内/外/前后”的空间感</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-p">前缀</th><th class="col-m">含义</th><th>四级典型例词</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="pfx">inter-</span></td>
+          <td>在…之间、相互</td>
+          <td class="eg"><b>international</b><span class="zh"> 国际的</span><i>·</i><b>interaction</b><span class="zh"> 互动</span><i>·</i><b>interview</b><span class="zh"> 面试；采访</span><i>·</i><b>interfere</b><span class="zh"> 干涉</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">trans-</span></td>
+          <td>横过、转移、变化</td>
+          <td class="eg"><b>transport</b><span class="zh"> 运输</span><i>·</i><b>transfer</b><span class="zh"> 转移</span><i>·</i><b>transform</b><span class="zh"> 转变</span><i>·</i><b>translate</b><span class="zh"> 翻译</span><i>·</i><b>transaction</b><span class="zh"> 交易</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">sub-</span></td>
+          <td>在下、次级、副</td>
+          <td class="eg"><b>subway</b><span class="zh"> 地铁</span><i>·</i><b>submarine</b><span class="zh"> 潜艇</span><i>·</i><b>subtitle</b><span class="zh"> 字幕</span><i>·</i><b>substitute</b><span class="zh"> 代替</span><i>·</i><b>substandard</b><span class="zh"> 不达标的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">super-</span></td>
+          <td>在上、超过、超级</td>
+          <td class="eg"><b>supermarket</b><span class="zh"> 超市</span><i>·</i><b>supervise</b><span class="zh"> 监督</span><i>·</i><b>supernatural</b><span class="zh"> 超自然的</span><i>·</i><b>supersonic</b><span class="zh"> 超音速的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">pre-</span></td>
+          <td>在前、预先</td>
+          <td class="eg"><b>predict</b><span class="zh"> 预测</span><i>·</i><b>prepare</b><span class="zh"> 准备</span><i>·</i><b>preview</b><span class="zh"> 预览</span><i>·</i><b>prevent</b><span class="zh"> 阻止</span><i>·</i><b>preschool</b><span class="zh"> 学前的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">post-</span></td>
+          <td>在后、之后</td>
+          <td class="eg"><b>postgraduate</b><span class="zh"> 研究生</span><i>·</i><b>postpone</b><span class="zh"> 推迟</span><i>·</i><b>postwar</b><span class="zh"> 战后的</span><i>·</i><b>postscript</b><span class="zh"> 附言</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">fore-</span></td>
+          <td>前、预先</td>
+          <td class="eg"><b>forecast</b><span class="zh"> 预报</span><i>·</i><b>foresee</b><span class="zh"> 预见</span><i>·</i><b>foreword</b><span class="zh"> 前言</span><i>·</i><b>forehead</b><span class="zh"> 前额</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">over-</span></td>
+          <td>过度、在上、越过</td>
+          <td class="eg"><b>overweight</b><span class="zh"> 超重的</span><i>·</i><b>overcome</b><span class="zh"> 克服</span><i>·</i><b>overlook</b><span class="zh"> 忽视</span><i>·</i><b>overtime</b><span class="zh"> 加班</span><i>·</i><b>overseas</b><span class="zh"> 海外的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">under-</span></td>
+          <td>在下、不足</td>
+          <td class="eg"><b>undergraduate</b><span class="zh"> 本科生</span><i>·</i><b>underestimate</b><span class="zh"> 低估</span><i>·</i><b>underground</b><span class="zh"> 地下的</span><i>·</i><b>undergo</b><span class="zh"> 经历</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">out-</span></td>
+          <td>向外、超过</td>
+          <td class="eg"><b>outnumber</b><span class="zh"> 数量超过</span><i>·</i><b>outgrow</b><span class="zh"> 长得超过</span><i>·</i><b>outcome</b><span class="zh"> 结果</span><i>·</i><b>outstanding</b><span class="zh"> 杰出的</span><i>·</i><b>outdoor</b><span class="zh"> 户外的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">up-</span></td>
+          <td>向上、完全</td>
+          <td class="eg"><b>upgrade</b><span class="zh"> 升级</span><i>·</i><b>update</b><span class="zh"> 更新</span><i>·</i><b>uphold</b><span class="zh"> 维护</span><i>·</i><b>upstairs</b><span class="zh"> 楼上</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">mid-</span></td>
+          <td>中间、中部</td>
+          <td class="eg"><b>midnight</b><span class="zh"> 午夜</span><i>·</i><b>midterm</b><span class="zh"> 期中的</span><i>·</i><b>midway</b><span class="zh"> 中途</span><i>·</i><b>midday</b><span class="zh"> 正午</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 三 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">3</span>
+      <h2>数量与程度</h2>
+      <span class="en">Number &amp; Degree</span>
+      <span class="note">一/二/三/多/半/微/超，数字感最强</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-p">前缀</th><th class="col-m">含义</th><th>四级典型例词</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="pfx">uni-</span></td>
+          <td>单一、统一</td>
+          <td class="eg"><b>uniform</b><span class="zh"> 制服；一致的</span><i>·</i><b>unite</b><span class="zh"> 联合</span><i>·</i><b>unique</b><span class="zh"> 独特的</span><i>·</i><b>universal</b><span class="zh"> 普遍的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">mono-</span></td>
+          <td>单一、独</td>
+          <td class="eg"><b>monopoly</b><span class="zh"> 垄断</span><i>·</i><b>monotonous</b><span class="zh"> 单调的</span><i>·</i><b>monologue</b><span class="zh"> 独白</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">bi-</span></td>
+          <td>二、双</td>
+          <td class="eg"><b>bicycle</b><span class="zh"> 自行车</span><i>·</i><b>bilingual</b><span class="zh"> 双语的</span><i>·</i><b>bimonthly</b><span class="zh"> 双月的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">tri-</span></td>
+          <td>三</td>
+          <td class="eg"><b>triangle</b><span class="zh"> 三角形</span><i>·</i><b>tricycle</b><span class="zh"> 三轮车</span><i>·</i><b>trio</b><span class="zh"> 三重奏</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">multi-</span></td>
+          <td>多、多重的</td>
+          <td class="eg"><b>multimedia</b><span class="zh"> 多媒体</span><i>·</i><b>multitask</b><span class="zh"> 多任务处理</span><i>·</i><b>multicultural</b><span class="zh"> 多元文化的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">semi-</span></td>
+          <td>半</td>
+          <td class="eg"><b>semicircle</b><span class="zh"> 半圆</span><i>·</i><b>semifinal</b><span class="zh"> 半决赛</span><i>·</i><b>semiconductor</b><span class="zh"> 半导体</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">micro-</span></td>
+          <td>微小</td>
+          <td class="eg"><b>microscope</b><span class="zh"> 显微镜</span><i>·</i><b>microphone</b><span class="zh"> 麦克风</span><i>·</i><b>microwave</b><span class="zh"> 微波</span><i>·</i><b>microchip</b><span class="zh"> 芯片</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">hyper-</span></td>
+          <td>过度、超</td>
+          <td class="eg"><b>hyperlink</b><span class="zh"> 超链接</span><i>·</i><b>hyperactive</b><span class="zh"> 极度活跃的</span><i>·</i><b>hypertension</b><span class="zh"> 高血压</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">ultra-</span></td>
+          <td>超、极</td>
+          <td class="eg"><b>ultraviolet</b><span class="zh"> 紫外线的</span><i>·</i><b>ultrasonic</b><span class="zh"> 超声的</span><i>·</i><b>ultra-modern</b><span class="zh"> 超现代的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">extra-</span></td>
+          <td>超出、额外</td>
+          <td class="eg"><b>extraordinary</b><span class="zh"> 非凡的</span><i>·</i><b>extracurricular</b><span class="zh"> 课外的</span><i>·</i><b>extra</b><span class="zh"> 额外的</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 四 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">4</span>
+      <h2>重复、共同与关系</h2>
+      <span class="en">Repetition &amp; Relation</span>
+      <span class="note">co-/con-/com- 是同一个家族，别拆错</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-p">前缀</th><th class="col-m">含义</th><th>四级典型例词</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="pfx">re-</span></td>
+          <td>再、重新、回</td>
+          <td class="eg"><b>return</b><span class="zh"> 返回</span><i>·</i><b>review</b><span class="zh"> 复习；评论</span><i>·</i><b>rebuild</b><span class="zh"> 重建</span><i>·</i><b>recover</b><span class="zh"> 恢复</span><i>·</i><b>reject</b><span class="zh"> 拒绝</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">co-</span><span class="var">con- com- col- cor-</span></td>
+          <td>共同、一起、加强</td>
+          <td class="eg"><b>cooperate</b><span class="zh"> 合作</span><i>·</i><b>connect</b><span class="zh"> 连接</span><i>·</i><b>combine</b><span class="zh"> 结合</span><i>·</i><b>collect</b><span class="zh"> 收集</span><i>·</i><b>correct</b><span class="zh"> 正确的</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">sym-</span><span class="var">syn-</span></td>
+          <td>共同、同时、相同</td>
+          <td class="eg"><b>sympathy</b><span class="zh"> 同情</span><i>·</i><b>symphony</b><span class="zh"> 交响乐</span><i>·</i><b>synchronize</b><span class="zh"> 同步</span><i>·</i><b>synonym</b><span class="zh"> 同义词</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">auto-</span></td>
+          <td>自己、自动</td>
+          <td class="eg"><b>automatic</b><span class="zh"> 自动的</span><i>·</i><b>automobile</b><span class="zh"> 汽车</span><i>·</i><b>autobiography</b><span class="zh"> 自传</span><i>·</i><b>autonomy</b><span class="zh"> 自治</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">tele-</span></td>
+          <td>远、远距离</td>
+          <td class="eg"><b>telephone</b><span class="zh"> 电话</span><i>·</i><b>television</b><span class="zh"> 电视</span><i>·</i><b>telescope</b><span class="zh"> 望远镜</span><i>·</i><b>telecommunications</b><span class="zh"> 电信</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">en-</span><span class="var">em-</span></td>
+          <td>使成为、进入</td>
+          <td class="eg"><b>enable</b><span class="zh"> 使能够</span><i>·</i><b>enlarge</b><span class="zh"> 扩大</span><i>·</i><b>enrich</b><span class="zh"> 使丰富</span><i>·</i><b>encourage</b><span class="zh"> 鼓励</span><i>·</i><b>empower</b><span class="zh"> 授权</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 五 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">5</span>
+      <h2>时间、顺序与其他</h2>
+      <span class="en">Time &amp; Others</span>
+      <span class="note">多为拉丁来源，靠词根配合记忆</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-p">前缀</th><th class="col-m">含义</th><th>四级典型例词</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="pfx">ex-</span></td>
+          <td>出、向外、前任</td>
+          <td class="eg"><b>exit</b><span class="zh"> 出口</span><i>·</i><b>export</b><span class="zh"> 出口</span><i>·</i><b>exclude</b><span class="zh"> 排除</span><i>·</i><b>expand</b><span class="zh"> 扩张</span><i>·</i><b>ex-president</b><span class="zh"> 前总统</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">pro-</span></td>
+          <td>向前、支持、代替</td>
+          <td class="eg"><b>progress</b><span class="zh"> 进步</span><i>·</i><b>promote</b><span class="zh"> 促进；晋升</span><i>·</i><b>propose</b><span class="zh"> 提议</span><i>·</i><b>protect</b><span class="zh"> 保护</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">per-</span></td>
+          <td>贯穿、完全、通过</td>
+          <td class="eg"><b>permanent</b><span class="zh"> 永久的</span><i>·</i><b>persist</b><span class="zh"> 坚持</span><i>·</i><b>perform</b><span class="zh"> 执行；表演</span><i>·</i><b>perceive</b><span class="zh"> 感知</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">circum-</span></td>
+          <td>环绕、周围</td>
+          <td class="eg"><b>circumstance</b><span class="zh"> 情况</span><i>·</i><b>circumference</b><span class="zh"> 圆周</span><i>·</i><b>circulate</b><span class="zh"> 循环</span></td>
+        </tr>
+        <tr>
+          <td><span class="pfx">ad-</span><span class="var">ac- af- ag- al- ap- ar- as- at-</span></td>
+          <td>朝向、加强</td>
+          <td class="eg"><b>adapt</b><span class="zh"> 适应</span><i>·</i><b>advance</b><span class="zh"> 前进</span><i>·</i><b>affect</b><span class="zh"> 影响</span><i>·</i><b>approach</b><span class="zh"> 接近；方法</span><i>·</i><b>attend</b><span class="zh"> 出席</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="tips">
+    <h3>记忆与避坑提示</h3>
+    <ul>
+      <li><b>in- 有“两副面孔”：</b>作否定是“不”（invisible 看不见的），作方向是“进入”（import 进口、include 包含）。遇到生词先用整词语境判断，不要一见 in- 就译“不”。</li>
+      <li><b>同化拼写只是“长得不一样”：</b>in- 在 b/m/p 前写 im-（impossible），l 前写 il-（illegal），r 前写 ir-（irregular）；con- 在 l 前变 col-（collect），在 r 前变 cor-（correct），在 b/m/p 前变 com-（combine）。</li>
+      <li><b>over- 与 under- 成对记：</b>overestimate 高估 / underestimate 低估；overweight 超重 / underweight 体重不足。选词填空常成对设选项。</li>
+      <li><b>re- 不全是“再”：</b>review 是“再看→复习/评论”，reject 是“往回扔→拒绝”，recover 是“重新拿回→恢复”，要按词根理解。</li>
+      <li><b>拆词三步：</b>先认前缀定方向 → 再找词根定核心义 → 最后结合词性（-tion 名词、-able 形容词）猜整词，比死背单词表更抗遗忘。</li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    <span>CET-4 高频前缀速查表 · 共 43 条</span>
+    <span>建议每周复盘 1 次，配合真题阅读验证</span>
+  </div>
+
+</div>
+</body>
+</html>

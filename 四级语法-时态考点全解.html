@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学英语四级 · 时态考点全解（16 种时态）</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --ink-soft:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+    --tint:#f5f8fc;
+    --tint-warm:#fbf6f2;
+    --ok:#2f7a54;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;
+    color:var(--ink);
+    line-height:1.6;
+    padding:28px 16px 56px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:960px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);
+    overflow:hidden;
+  }
+
+  /* ---------- 页眉 ---------- */
+  .hero{
+    padding:34px 44px 28px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"16";
+    position:absolute;
+    right:30px;
+    top:-30px;
+    font-family:Georgia,serif;
+    font-size:170px;
+    font-weight:700;
+    letter-spacing:-8px;
+    color:rgba(255,255,255,.06);
+    line-height:1;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:#9fc3e0;
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:.02em;
+    line-height:1.3;
+  }
+  .hero h1 span{color:#ffb98a;}
+  .hero p{
+    margin-top:9px;
+    font-size:13.5px;
+    color:#c9dceb;
+    max-width:660px;
+  }
+  .stats{
+    display:flex;
+    gap:26px;
+    margin-top:20px;
+    flex-wrap:wrap;
+  }
+  .stat b{
+    display:block;
+    font-size:22px;
+    font-family:Georgia,serif;
+    color:#ffd0ae;
+    line-height:1.2;
+  }
+  .stat span{font-size:11.5px;color:#a9c4da;letter-spacing:.06em;}
+
+  /* ---------- 使用说明 ---------- */
+  .howto{
+    display:flex;
+    gap:14px;
+    padding:16px 44px;
+    background:var(--tint-warm);
+    border-bottom:1px solid var(--line);
+    font-size:12.5px;
+    color:#6b5142;
+  }
+  .howto .tag{
+    flex:none;
+    font-weight:700;
+    color:var(--accent);
+    letter-spacing:.04em;
+  }
+  .howto b{color:#8f4426;}
+
+  /* ---------- 分组 ---------- */
+  .group{padding:26px 44px 4px;}
+  .group:last-of-type{padding-bottom:22px;}
+  .group-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding-bottom:9px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--brand);
+  }
+  .group-head .no{
+    font-family:Georgia,serif;
+    font-size:12px;
+    font-weight:700;
+    color:#fff;
+    background:var(--brand);
+    width:22px;height:22px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex:none;
+    transform:translateY(-1px);
+  }
+  .group-head h2{
+    font-size:16.5px;
+    font-weight:700;
+    letter-spacing:.04em;
+  }
+  .group-head .en{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#93a7bb;
+  }
+  .group-head .note{
+    margin-left:auto;
+    font-size:11.5px;
+    color:var(--ink-soft);
+    font-weight:400;
+  }
+
+  /* ---------- 段落与卡片 ---------- */
+  .lead{
+    font-size:13px;
+    color:#40536a;
+    margin-bottom:14px;
+  }
+  .lead b{color:var(--brand-deep);}
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-bottom:14px;
+  }
+  .card{
+    background:var(--tint);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 13px;
+  }
+  .card .c-no{
+    font-family:Georgia,serif;
+    font-size:11px;
+    color:#fff;
+    background:#5b7f9e;
+    width:18px;height:18px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:7px;
+  }
+  .card h3{font-size:13px;margin-bottom:4px;letter-spacing:.02em;}
+  .card p{font-size:11.5px;color:var(--ink-soft);line-height:1.65;}
+  .card .e{
+    display:block;
+    margin-top:6px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:12.5px;
+    font-style:italic;
+    color:var(--brand-deep);
+  }
+
+  /* ---------- 单个时态块 ---------- */
+  .tense{margin-bottom:20px;}
+  .tense:last-child{margin-bottom:8px;}
+  .tense-head{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:8px;
+  }
+  .tense-head h3{font-size:14.5px;color:var(--brand-deep);letter-spacing:.02em;}
+  .tense-head .en{
+    font-family:Georgia,"Times New Roman",serif;
+    font-style:italic;
+    font-size:11.5px;
+    color:#93a7bb;
+  }
+  .tense-head .form{
+    margin-left:auto;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:13px;
+    font-weight:700;
+    color:var(--accent);
+  }
+  .hot,.cold{
+    display:inline-block;
+    font-size:10px;
+    letter-spacing:.06em;
+    padding:1px 6px;
+    border-radius:3px;
+    vertical-align:1px;
+    flex:none;
+  }
+  .hot{background:#fbe9e7;color:#b03a2e;}
+  .cold{background:#eef2f6;color:#8b9bad;}
+
+  /* ---------- 表格 ---------- */
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    margin-bottom:6px;
+  }
+  thead th{
+    text-align:left;
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    font-weight:600;
+    padding:0 10px 6px;
+    border-bottom:1px solid var(--line);
+  }
+  tbody tr{border-bottom:1px solid #eef3f8;}
+  tbody tr:nth-child(even){background:#fafcfe;}
+  tbody td{
+    padding:9px 10px;
+    vertical-align:top;
+  }
+  .col-no{width:34px;color:#9fb0c0;font-family:Georgia,serif;}
+  .col-pat{width:200px;}
+  .col-use{width:148px;color:var(--brand-deep);font-weight:600;}
+  .pat{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:13px;
+    color:var(--brand-deep);
+    font-weight:700;
+  }
+  .pat .opt{font-style:italic;font-weight:400;color:#7d8fa2;}
+  .eg{color:#33475b;line-height:1.85;}
+  .eg b{font-weight:700;color:var(--ink);font-family:Georgia,"Times New Roman",serif;}
+  .eg .zh{color:#7d8fa2;font-size:12px;}
+  .eg i{color:#c0cbd7;font-style:normal;padding:0 3px;}
+  .eg.wrong b{color:#b03a2e;}
+  .eg.right b{color:var(--ok);}
+  .tagx{
+    display:inline-block;
+    font-size:10px;
+    letter-spacing:.08em;
+    padding:0 5px;
+    border-radius:3px;
+    margin-right:4px;
+    vertical-align:1px;
+  }
+  .tagx.bad{background:#fbe9e7;color:#b03a2e;}
+  .tagx.good{background:#e6f3ec;color:var(--ok);}
+  /* 16 时态矩阵 */
+  .matrix td{text-align:left;}
+  .matrix .rowh{font-weight:700;color:var(--brand-deep);background:var(--tint);font-size:12px;}
+  .matrix .m-form{
+    display:block;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:12px;
+    color:var(--brand-deep);
+    font-weight:700;
+    line-height:1.5;
+  }
+  .matrix .m-star{font-size:10px;color:var(--accent);letter-spacing:1px;}
+  .matrix .m-dim{font-size:10px;color:#a5b4c3;}
+
+  /* ---------- 公式块 ---------- */
+  .formula{
+    background:var(--tint);
+    border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0;
+    padding:13px 18px;
+    margin-bottom:12px;
+  }
+  .formula .lab{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    margin-bottom:5px;
+  }
+  .formula .f{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:14px;
+    color:var(--brand-deep);
+    line-height:1.95;
+  }
+  .formula .f em{font-style:italic;color:var(--accent);font-weight:700;}
+  .formula .f .zh{font-family:"Microsoft YaHei",sans-serif;font-size:12px;color:#7d8fa2;font-style:normal;}
+  .formula.alt{border-left-color:var(--accent);background:var(--tint-warm);}
+
+  /* ---------- 标志词徽章 ---------- */
+  .signs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:4px 0 16px;
+  }
+  .sign{
+    display:inline-flex;
+    align-items:baseline;
+    gap:6px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+    font-size:12px;
+    color:#40536a;
+  }
+  .sign b{
+    font-family:Georgia,"Times New Roman",serif;
+    color:var(--brand-deep);
+    font-size:12.5px;
+  }
+  .signs .cap{
+    flex:none;
+    align-self:center;
+    font-size:11px;
+    color:#8b9bad;
+    letter-spacing:.1em;
+  }
+
+  /* ---------- 易错点与页脚 ---------- */
+  .tips{
+    margin:6px 44px 0;
+    padding:18px 22px;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    font-size:12.5px;
+  }
+  .tips h3{
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+    margin-bottom:9px;
+    text-transform:uppercase;
+  }
+  .tips ul{list-style:none;}
+  .tips li{
+    position:relative;
+    padding-left:15px;
+    margin-bottom:6px;
+    color:#40536a;
+  }
+  .tips li::before{
+    content:"";
+    position:absolute;
+    left:0;top:9px;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:#9db3c8;
+  }
+  .tips b{color:var(--brand-deep);}
+  .tips .en{font-family:Georgia,"Times New Roman",serif;}
+  .tips .wrong{color:#b03a2e;}
+  .tips .right{color:var(--ok);}
+  .foot{
+    padding:20px 44px 26px;
+    font-size:11px;
+    color:#9fb0c0;
+    display:flex;
+    justify-content:space-between;
+    letter-spacing:.05em;
+  }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:720px){
+    .cards{grid-template-columns:1fr 1fr;}
+    .hero,.howto,.group,.tips,.foot{padding-left:20px;padding-right:20px;}
+    .group-head{flex-wrap:wrap;}
+    .group-head .note{margin-left:0;width:100%;}
+    table{font-size:12px;}
+    .col-pat,.col-use{width:auto;}
+    .tense-head .form{margin-left:0;width:100%;}
+    .foot{flex-direction:column;gap:5px;}
+  }
+
+  /* ---------- 打印 ---------- */
+  @page{size:A4;margin:12mm 10mm;}
+  @media print{
+    body{background:#fff;padding:0;font-size:11.5px;}
+    .sheet{box-shadow:none;border-radius:0;max-width:none;}
+    .hero{padding:20px 22px 16px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .hero::after{display:none;}
+    .hero h1{font-size:21px;}
+    .hero p{font-size:11px;}
+    .howto,.group,.tips,.foot{padding-left:22px;padding-right:22px;}
+    .group{padding-top:14px;}
+    .group-head{break-after:avoid;}
+    .tense{break-inside:avoid;}
+    table{font-size:10.5px;}
+    thead{display:table-header-group;}
+    tr{break-inside:avoid;}
+    tbody td{padding:5px 8px;}
+    .eg{line-height:1.6;}
+    .cards{grid-template-columns:repeat(4,1fr);}
+    .card,.formula,.tips,.signs{break-inside:avoid;}
+    .group-head .no,.pat,.tagx,.sign,.card,.hot,.cold,.matrix .rowh{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="hero">
+    <div class="kicker">CET-4 · Grammar Focus</div>
+    <h1>时态体系<span>考点全解</span></h1>
+    <p>英语 16 种时态 = 4 个时间（现在 / 过去 / 将来 / 过去将来）× 4 种体（一般 / 进行 / 完成 / 完成进行）。本页先给总览矩阵，再逐个讲解构成、用法、标志词与例句，最后聚焦四级最高频的时态呼应与易混辨析。</p>
+    <div class="stats">
+      <div class="stat"><b>16</b><span>种时态全覆盖</span></div>
+      <div class="stat"><b>8</b><span>大语法板块</span></div>
+      <div class="stat"><b>100+</b><span>典型例句</span></div>
+      <div class="stat"><b>12</b><span>易错点</span></div>
+    </div>
+  </header>
+
+  <div class="howto">
+    <span class="tag">读法</span>
+    <span>先记一句总纲：<b>时态 = 时间 + 体；谓语第一个词定“时间”，后面的结构定“体”</b>。先背第 1 节的 4×4 矩阵，再按“体”分四条线学习；标 <b>高频</b> 的是四级重点，标 <b>了解</b> 的能看懂即可，带 <b>⚠</b> 的是高频坑。</span>
+  </div>
+
+  <!-- 一 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">1</span>
+      <h2>总览：一张矩阵看懂 16 种时态</h2>
+      <span class="en">The Tense System</span>
+      <span class="note">以动词 work 为例，★ 越多四级越常考</span>
+    </div>
+    <p class="lead">“时间”指动作发生的参照点，“体”指动作的展开方式。<b>一般体</b>陈述事实或习惯，<b>进行体</b>强调某刻正在发生，<b>完成体</b>强调在参照点前已经完成、产生影响，<b>完成进行体</b>强调一直持续到参照点、并可能继续。</p>
+    <table class="matrix">
+      <thead><tr><th>时间 ＼ 体</th><th>一般</th><th>进行</th><th>完成</th><th>完成进行</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="rowh">现在</td>
+          <td><span class="m-form">work / works</span><span class="m-star">★★★</span></td>
+          <td><span class="m-form">am / is / are working</span><span class="m-star">★★★</span></td>
+          <td><span class="m-form">have / has worked</span><span class="m-star">★★★</span></td>
+          <td><span class="m-form">have / has been working</span><span class="m-star">★★</span></td>
+        </tr>
+        <tr>
+          <td class="rowh">过去</td>
+          <td><span class="m-form">worked</span><span class="m-star">★★★</span></td>
+          <td><span class="m-form">was / were working</span><span class="m-star">★★★</span></td>
+          <td><span class="m-form">had worked</span><span class="m-star">★★★</span></td>
+          <td><span class="m-form">had been working</span><span class="m-star">★★</span></td>
+        </tr>
+        <tr>
+          <td class="rowh">将来</td>
+          <td><span class="m-form">will work</span><span class="m-star">★★★</span></td>
+          <td><span class="m-form">will be working</span><span class="m-star">★★</span></td>
+          <td><span class="m-form">will have worked</span><span class="m-star">★★</span></td>
+          <td><span class="m-form">will have been working</span><span class="m-dim">了解</span></td>
+        </tr>
+        <tr>
+          <td class="rowh">过去将来</td>
+          <td><span class="m-form">would work</span><span class="m-star">★★</span></td>
+          <td><span class="m-form">would be working</span><span class="m-dim">了解</span></td>
+          <td><span class="m-form">would have worked</span><span class="m-dim">了解</span></td>
+          <td><span class="m-form">would have been working</span><span class="m-dim">了解</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="formula">
+      <div class="lab">构成总公式（理解了这个，16 种时态不用死记）</div>
+      <div class="f">
+        一般 = <em>动词原形 / 过去式</em>　<span class="zh">无额外助动词</span><br>
+        进行 = <em>be + doing</em>　<span class="zh">be 随时态变化</span><br>
+        完成 = <em>have + done</em>　<span class="zh">have 随时态变化</span><br>
+        完成进行 = <em>have been + doing</em>　<span class="zh">完成 + 进行的叠加</span><br>
+        将来加 <em>will</em>，过去将来加 <em>would</em>；<span class="zh">will / would 后一律接动词原形</span>
+      </div>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="c-no">1</span>
+        <h3>现在</h3>
+        <p>以说话时刻为参照：现在的事实、正在做的事、已完成的经历。</p>
+        <span class="e">I work. / I am working. / I have worked.</span>
+      </div>
+      <div class="card">
+        <span class="c-no">2</span>
+        <h3>过去</h3>
+        <p>以过去某时刻为参照，常与明确的过去时间状语连用。</p>
+        <span class="e">I worked yesterday.</span>
+      </div>
+      <div class="card">
+        <span class="c-no">3</span>
+        <h3>将来</h3>
+        <p>以现在为起点向后看：预测、计划、安排。</p>
+        <span class="e">I will work tomorrow.</span>
+      </div>
+      <div class="card">
+        <span class="c-no">4</span>
+        <h3>过去将来</h3>
+        <p>站在过去某时刻向后看，最常见于宾语从句和间接引语。</p>
+        <span class="e">He said he would work.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 二 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">2</span>
+      <h2>一般体：陈述事实与习惯</h2>
+      <span class="en">Simple Tenses</span>
+      <span class="note">一般现在 / 一般过去 / 一般将来 / 过去将来</span>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>2.1 一般现在时</h3><span class="hot">高频</span>
+        <span class="en">Simple Present</span>
+        <span class="form">do / does（三单加 -s）</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">习惯性动作</td>
+            <td class="eg"><b>She gets up at six every morning.</b><span class="zh"> 她每天早上六点起床。</span><i>·</i><b>He goes to the library twice a week.</b><span class="zh"> 他每周去两次图书馆。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">客观真理 / 科学事实</td>
+            <td class="eg"><b>The earth moves around the sun.</b><span class="zh"> 地球绕太阳转。</span><i>·</i><b>Water boils at 100°C.</b><span class="zh"> 水在 100 摄氏度沸腾。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">现在的状态、特征</td>
+            <td class="eg"><b>He works in a bank.</b><span class="zh"> 他在银行工作。</span><i>·</i><b>This book belongs to me.</b><span class="zh"> 这本书是我的。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">时刻表 / 日程（表将来）</td>
+            <td class="eg"><b>The train leaves at 9:30 tomorrow morning.</b><span class="zh"> 火车明早 9:30 发车。</span><i>·</i><b>The new term begins next Monday.</b><span class="zh"> 新学期下周一开始。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">主将从现 ⚠</td>
+            <td class="eg"><b>If it rains tomorrow, we will stay at home.</b><span class="zh"> 如果明天下雨，我们就待在家。</span><i>·</i><b>As soon as he arrives, I will let you know.</b><span class="zh"> 他一到我就通知你。</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="signs">
+        <span class="cap">标志词</span>
+        <span class="sign"><b>always / usually / often / sometimes / seldom / never</b></span>
+        <span class="sign"><b>every day / week / year</b></span>
+        <span class="sign"><b>once a week</b></span>
+        <span class="sign"><b>on Sundays</b></span>
+      </div>
+      <div class="formula">
+        <div class="lab">第三人称单数变化规则（he / she / it 及单数主语）</div>
+        <div class="f">
+          一般直接加 <em>-s</em>：work → works<br>
+          以 s, x, ch, sh, o 结尾加 <em>-es</em>：watch → watches, go → goes<br>
+          辅音字母 + y → 变 y 为 i 加 <em>-es</em>：study → studies　<span class="zh">元音 + y 直接加 -s：play → plays</span><br>
+          特殊：have → <em>has</em>；be → <em>is</em>　<span class="zh">否定与疑问借助 do / does，动词还原：He doesn't like it. / Does he like it?</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>2.2 一般过去时</h3><span class="hot">高频</span>
+        <span class="en">Simple Past</span>
+        <span class="form">did（动词过去式）</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">过去某时发生的动作</td>
+            <td class="eg"><b>I visited the science museum last weekend.</b><span class="zh"> 上周末我参观了科技馆。</span><i>·</i><b>He graduated from college in 2020.</b><span class="zh"> 他 2020 年大学毕业。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">过去的习惯、反复动作</td>
+            <td class="eg"><b>When I was a child, I often played by the river.</b><span class="zh"> 小时候我常在河边玩。</span><i>·</i><b>She used to live in the countryside.</b><span class="zh"> 她过去住在乡下（现在不住了）。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">叙述过去的一连串事件</td>
+            <td class="eg"><b>He opened the door, walked in and sat down.</b><span class="zh"> 他开门、走进来、坐下。</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="signs">
+        <span class="cap">标志词</span>
+        <span class="sign"><b>yesterday / the day before yesterday</b></span>
+        <span class="sign"><b>last night / week / year</b></span>
+        <span class="sign"><b>two days ago</b></span>
+        <span class="sign"><b>in 2019</b></span>
+        <span class="sign"><b>just now</b></span>
+        <span class="sign"><b>once upon a time</b></span>
+      </div>
+      <div class="formula alt">
+        <div class="lab">提醒</div>
+        <div class="f">过去式分规则（加 -ed）与不规则（go → went, take → took, write → wrote）两类，<span class="zh">不规则动词表必须单独记忆；be 的过去式为 was / were。否定与疑问借助 did，动词还原：He didn't come. / Did he come?</span></div>
+      </div>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>2.3 一般将来时</h3><span class="hot">高频</span>
+        <span class="en">Simple Future</span>
+        <span class="form">will / shall do</span>
+      </div>
+      <p class="lead">英语表达“将来”有 <b>5 种常见方式</b>，四级完形、翻译常考它们的细微差别。</p>
+      <table>
+        <thead><tr><th class="col-pat">结构</th><th class="col-use">语义侧重</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="pat">will do</td>
+            <td class="col-use">预测、意愿、临时决定</td>
+            <td class="eg"><b>I will call you tonight.</b><span class="zh"> 我今晚给你打电话。</span><i>·</i><b>— The phone is ringing. — I will get it.</b><span class="zh"> 电话响了，我去接（临时决定）。</span></td>
+          </tr>
+          <tr>
+            <td class="pat">be going to do</td>
+            <td class="col-use">事先计划；有迹象要发生</td>
+            <td class="eg"><b>We are going to hold a lecture next Friday.</b><span class="zh"> 我们计划下周五办讲座。</span><i>·</i><b>Look at the dark clouds. It is going to rain.</b><span class="zh"> 看那些乌云，要下雨了。</span></td>
+          </tr>
+          <tr>
+            <td class="pat">be to do</td>
+            <td class="col-use">正式安排、官方计划</td>
+            <td class="eg"><b>The president is to visit our university next month.</b><span class="zh"> 校长定于下月访问我校。</span></td>
+          </tr>
+          <tr>
+            <td class="pat">be about to do</td>
+            <td class="col-use">马上就要发生 ⚠</td>
+            <td class="eg"><b>The meeting is about to start.</b><span class="zh"> 会议马上开始。</span><span class="zh"> 不与 tomorrow 等具体将来时间状语连用；常与 when 搭配：I was about to leave when the phone rang.</span></td>
+          </tr>
+          <tr>
+            <td class="pat">be doing / do 表将来</td>
+            <td class="col-use">进行表安排；一般表现在表时刻表</td>
+            <td class="eg"><b>We are leaving for Shanghai tomorrow.</b><span class="zh"> 我们明天动身去上海。</span><i>·</i><b>The plane takes off at 8 tomorrow.</b><span class="zh"> 飞机明天 8 点起飞。</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="signs">
+        <span class="cap">标志词</span>
+        <span class="sign"><b>tomorrow / the day after tomorrow</b></span>
+        <span class="sign"><b>next week / month / year</b></span>
+        <span class="sign"><b>soon</b></span>
+        <span class="sign"><b>in two days</b><span>两天后</span></span>
+        <span class="sign"><b>in the future</b></span>
+      </div>
+      <div class="formula">
+        <div class="lab">主将从现（四级必考）</div>
+        <div class="f">
+          在 <em>if / unless / when / as soon as / before / after / until</em> 等引导的时间、条件状语从句中，<span class="zh">主句用一般将来时，从句用一般现在时代替将来：</span><br>
+          <em>When</em> he <em>comes</em> back, I <em>will tell</em> him the news.　<span class="zh">他回来后我会告诉他这个消息。</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>2.4 过去将来时</h3>
+        <span class="en">Future-in-the-Past</span>
+        <span class="form">would do / was / were going to do</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">从过去看将要发生（多用于宾语从句）</td>
+            <td class="eg"><b>He said he would come to the party.</b><span class="zh"> 他说过他会来参加聚会。</span><i>·</i><b>I thought it was going to rain.</b><span class="zh"> 我当时觉得要下雨了。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">过去进行 / 一般过去表过去将来</td>
+            <td class="eg"><b>She told me she was leaving the next day.</b><span class="zh"> 她告诉我她第二天要走。</span><i>·</i><b>He said the meeting began at nine the next morning.</b><span class="zh"> 他说会议次日九点开始（时刻表）。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">was / were to do</td>
+            <td class="eg"><b>They were to meet at the school gate at seven.</b><span class="zh"> 他们约定七点在校门口见面（过去的安排）。</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="signs">
+        <span class="cap">标志词（间接引语中）</span>
+        <span class="sign"><b>the next day</b></span>
+        <span class="sign"><b>the following week</b></span>
+        <span class="sign"><b>said / thought / told me ...</b></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">3</span>
+      <h2>进行体：强调“正在发生”</h2>
+      <span class="en">Progressive Tenses</span>
+      <span class="note">基本结构 be + doing，be 随时间变化</span>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>3.1 现在进行时</h3><span class="hot">高频</span>
+        <span class="en">Present Progressive</span>
+        <span class="form">am / is / are + doing</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">此刻正在进行</td>
+            <td class="eg"><b>Look! The students are playing basketball.</b><span class="zh"> 看！学生们正在打篮球。</span><i>·</i><b>Listen! Someone is singing next door.</b><span class="zh"> 听！隔壁有人在唱歌。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">现阶段进行（此刻不一定在做）</td>
+            <td class="eg"><b>We are preparing for the CET-4 these days.</b><span class="zh"> 这些天我们在备考四级。</span><i>·</i><b>She is writing a paper on environmental protection.</b><span class="zh"> 她最近在写一篇环保论文。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">位移动词表将来安排</td>
+            <td class="eg"><b>My uncle is coming to see us next week.</b><span class="zh"> 我叔叔下周来看我们。</span><span class="zh"> 常见动词：go, come, leave, arrive, start, fly, stay。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">与 always 等连用，带情绪色彩</td>
+            <td class="eg"><b>He is always complaining about his job.</b><span class="zh"> 他总是抱怨工作（不满）。</span><i>·</i><b>She is always helping others.</b><span class="zh"> 她总是乐于助人（赞赏）。</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="signs">
+        <span class="cap">标志词</span>
+        <span class="sign"><b>now / right now</b></span>
+        <span class="sign"><b>at present / at the moment</b></span>
+        <span class="sign"><b>these days</b></span>
+        <span class="sign"><b>Look! / Listen!</b></span>
+      </div>
+      <div class="formula alt">
+        <div class="lab">⚠ 状态动词一般不用进行时</div>
+        <div class="f">know, believe, understand, like, love, hate, want, need, own, belong to, seem <span class="zh">等表示状态、心理、拥有的动词通常只用一般时：</span><br>
+        I know the answer. <span class="zh">（不说 I am knowing）</span>　I am having lunch. <span class="zh">（have 表“吃”时可用进行时；表“拥有”时不行）</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>3.2 过去进行时</h3><span class="hot">高频</span>
+        <span class="en">Past Progressive</span>
+        <span class="form">was / were + doing</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">过去某刻正在进行</td>
+            <td class="eg"><b>I was reading a novel at eight last night.</b><span class="zh"> 昨晚八点我正在看小说。</span><i>·</i><b>What were you doing at this time yesterday?</b><span class="zh"> 昨天这个时候你在做什么？</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">作背景，衬托另一动作 ⚠</td>
+            <td class="eg"><b>While I was walking in the park, I met an old friend.</b><span class="zh"> 我在公园散步时，遇见了一位老朋友。</span><i>·</i><b>When the bell rang, we were having a class.</b><span class="zh"> 铃响时我们正在上课。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">过去某阶段的临时情况</td>
+            <td class="eg"><b>They were building a bridge at that time last year.</b><span class="zh"> 去年那个时候他们正在建一座桥。</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="signs">
+        <span class="cap">标志词</span>
+        <span class="sign"><b>at eight last night</b></span>
+        <span class="sign"><b>at this time yesterday</b></span>
+        <span class="sign"><b>at that time / then</b></span>
+        <span class="sign"><b>when / while + 过去句</b></span>
+      </div>
+      <div class="formula">
+        <div class="lab">when / while 分工（四级常考）</div>
+        <div class="f">
+          <em>while</em> + 延续性动作（常用进行时）：While I <em>was cooking</em>, the phone rang.<br>
+          <em>when</em> 既可接短暂动作也可接延续动作：When the phone <em>rang</em>, I was cooking.　<span class="zh">长动作用进行体作背景，短动作用一般过去时打断背景。</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>3.3 将来进行时</h3>
+        <span class="en">Future Progressive</span>
+        <span class="form">will be + doing</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">将来某刻正在进行</td>
+            <td class="eg"><b>This time tomorrow, I will be sitting in the examination hall.</b><span class="zh"> 明天这个时候，我正坐在考场里。</span><i>·</i><b>Don't call me at nine tonight; I will be studying.</b><span class="zh"> 今晚九点别打电话，我那会儿在学习。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">预料中的自然进程 / 礼貌询问</td>
+            <td class="eg"><b>We will be flying over the Pacific at noon.</b><span class="zh"> 中午时我们将正飞越太平洋。</span><i>·</i><b>Will you be using the computer tonight?</b><span class="zh"> 你今晚要用电脑吗？（委婉）</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="signs">
+        <span class="cap">标志词</span>
+        <span class="sign"><b>this time tomorrow</b></span>
+        <span class="sign"><b>at nine tonight</b></span>
+        <span class="sign"><b>at that moment next ...</b></span>
+      </div>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>3.4 过去将来进行时</h3><span class="cold">了解</span>
+        <span class="en">Past-Future Progressive</span>
+        <span class="form">would be + doing</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">从过去看，将来某刻正在进行（多见于间接引语）</td>
+            <td class="eg"><b>He said he would be waiting for me at the gate at seven the next morning.</b><span class="zh"> 他说他次日早上七点会在大门口等我。</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 四 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">4</span>
+      <h2>完成体：在参照点之前“已完成”</h2>
+      <span class="en">Perfect Tenses</span>
+      <span class="note">基本结构 have + done，have 随时间变化</span>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>4.1 现在完成时</h3><span class="hot">高频</span>
+        <span class="en">Present Perfect</span>
+        <span class="form">have / has + done</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">过去动作对现在有影响</td>
+            <td class="eg"><b>I have just finished my homework.</b><span class="zh"> 我刚写完作业（现在可以休息了）。</span><i>·</i><b>He has lost his key.</b><span class="zh"> 他把钥匙丢了（现在进不了门）。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">至今为止的经历、次数</td>
+            <td class="eg"><b>Have you ever been to Beijing?</b><span class="zh"> 你去过北京吗？</span><i>·</i><b>I have read this novel three times.</b><span class="zh"> 这本小说我读过三遍。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">从过去持续到现在</td>
+            <td class="eg"><b>She has studied English for eight years.</b><span class="zh"> 她学英语已经八年了。</span><i>·</i><b>We have known each other since 2018.</b><span class="zh"> 我们自 2018 年就认识。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">近期变化、新闻性事件</td>
+            <td class="eg"><b>Great changes have taken place in my hometown in the past ten years.</b><span class="zh"> 过去十年家乡发生了巨大变化。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">固定句型 ⚠</td>
+            <td class="eg"><b>It is the first time (that) I have visited the Great Wall.</b><span class="zh"> 这是我第一次参观长城。</span><i>·</i><b>This is the best film that I have ever seen.</b><span class="zh"> 这是我看过的最好的电影。</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="signs">
+        <span class="cap">标志词</span>
+        <span class="sign"><b>already / yet / just</b></span>
+        <span class="sign"><b>ever / never / before</b></span>
+        <span class="sign"><b>so far / up to now</b></span>
+        <span class="sign"><b>recently / lately</b></span>
+        <span class="sign"><b>in the past / last few years</b></span>
+        <span class="sign"><b>since + 过去时点 / 过去时从句</b></span>
+        <span class="sign"><b>for + 时间段</b></span>
+      </div>
+      <div class="formula">
+        <div class="lab">⚠ 短暂性动词 → 延续性动词（与 for / since 连用时必须转换）</div>
+        <div class="f">
+          buy → <em>have had</em>　borrow → <em>have kept</em>　die → <em>have been dead</em><br>
+          leave → <em>have been away</em>　join → <em>have been in / a member of</em>　begin → <em>have been on</em><br>
+          marry → <em>have been married</em>　fall ill → <em>have been ill</em>　come here → <em>have been here</em><br>
+          <span class="zh">He has joined the army for three years. ✗ → He has been in the army for three years. ✓ 他参军三年了。</span>
+        </div>
+      </div>
+      <div class="formula alt">
+        <div class="lab">have been to / have gone to / have been in</div>
+        <div class="f">
+          He <em>has been to</em> Shanghai twice. <span class="zh">他去过上海两次（人已回来，谈经历）</span><br>
+          He <em>has gone to</em> Shanghai. <span class="zh">他去上海了（人在途中或上海，不在这里）</span><br>
+          He <em>has been in</em> Shanghai for two years. <span class="zh">他在上海已经待了两年（表停留）</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>4.2 过去完成时</h3><span class="hot">高频</span>
+        <span class="en">Past Perfect</span>
+        <span class="form">had + done</span>
+      </div>
+      <p class="lead">核心概念：<b>“过去的过去”</b>——必须有一个过去的时间或动作作参照，表示在它之前已经完成。</p>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">过去动作之前已完成</td>
+            <td class="eg"><b>When I got to the station, the train had already left.</b><span class="zh"> 我到车站时，火车已经开走了。</span><i>·</i><b>By the time the police arrived, the thief had run away.</b><span class="zh"> 警察赶到时，小偷已经跑了。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">by + 过去时间</td>
+            <td class="eg"><b>By the end of last year, we had learned 3,000 words.</b><span class="zh"> 到去年年底，我们已学了 3000 个单词。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">Hardly / No sooner 句型 ⚠</td>
+            <td class="eg"><b>No sooner had he arrived home than it began to rain.</b><span class="zh"> 他刚到家就下雨了。</span><i>·</i><b>Hardly had I entered the room when the phone rang.</b><span class="zh"> 我刚进房间电话就响了。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">过去未实现的愿望、打算</td>
+            <td class="eg"><b>I had hoped to pass the exam, but I failed.</b><span class="zh"> 我本希望通过考试，但没及格。</span><span class="zh"> 常用动词：hope, expect, intend, mean, plan, think。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">虚拟语气（与过去相反）</td>
+            <td class="eg"><b>If I had known the truth, I would have told you.</b><span class="zh"> 要是我当时知道真相，就告诉你了。</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="signs">
+        <span class="cap">标志词</span>
+        <span class="sign"><b>by + 过去时间</b></span>
+        <span class="sign"><b>by the time + 一般过去时从句</b></span>
+        <span class="sign"><b>before / when + 过去动作</b></span>
+        <span class="sign"><b>no sooner ... than / hardly ... when</b></span>
+      </div>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>4.3 将来完成时</h3>
+        <span class="en">Future Perfect</span>
+        <span class="form">will have + done</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">到将来某时将已完成</td>
+            <td class="eg"><b>By the end of next month, I will have finished this project.</b><span class="zh"> 到下月底，我将已完成这个项目。</span><i>·</i><b>By next year, they will have built the new library.</b><span class="zh"> 到明年，新图书馆将已建成。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">by the time + 现在时从句 ⚠</td>
+            <td class="eg"><b>By the time you come back, I will have cleaned the room.</b><span class="zh"> 等你回来时，我会把房间打扫完。</span><i>·</i><b>The train will have left by the time we arrive.</b><span class="zh"> 等我们到达时火车将已开走。</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="signs">
+        <span class="cap">标志词</span>
+        <span class="sign"><b>by + 将来时间</b></span>
+        <span class="sign"><b>by then</b></span>
+        <span class="sign"><b>by the time + 一般现在时从句</b><span>主将从现</span></span>
+      </div>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>4.4 过去将来完成时</h3><span class="cold">了解</span>
+        <span class="en">Past-Future Perfect</span>
+        <span class="form">would have + done</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">从过去看，到某时将已完成（间接引语）</td>
+            <td class="eg"><b>He said he would have completed the work by the end of that month.</b><span class="zh"> 他说到那个月底他就会完成这项工作。</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 五 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">5</span>
+      <h2>完成进行体：一直持续到参照点</h2>
+      <span class="en">Perfect Progressive Tenses</span>
+      <span class="note">have been + doing，强调过程与持续</span>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>5.1 现在完成进行时</h3><span class="hot">高频</span>
+        <span class="en">Present Perfect Progressive</span>
+        <span class="form">have / has been + doing</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">从过去持续到现在，仍在进行</td>
+            <td class="eg"><b>It has been raining since yesterday.</b><span class="zh"> 从昨天起一直在下雨（还在下）。</span><i>·</i><b>She has been waiting for you for two hours.</b><span class="zh"> 她已经等你两个小时了（还在等）。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">强调过程，未完成的动作</td>
+            <td class="eg"><b>I have been reading this book all morning; I still haven't finished it.</b><span class="zh"> 我一上午都在读这本书，还没读完。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">解释现在的状态、痕迹</td>
+            <td class="eg"><b>Your eyes are red. Have you been crying?</b><span class="zh"> 你眼睛红了，刚才哭过吗？</span><i>·</i><b>I am tired because I have been working all day.</b><span class="zh"> 我很累，因为干了一整天活。</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="signs">
+        <span class="cap">标志词</span>
+        <span class="sign"><b>for + 时间段 / since + 时点</b></span>
+        <span class="sign"><b>all morning / all day</b></span>
+        <span class="sign"><b>these days / the whole week</b></span>
+      </div>
+      <div class="formula">
+        <div class="lab">与现在完成时的核心差别（详见第 7 节辨析）</div>
+        <div class="f">
+          I <em>have read</em> this book. <span class="zh">这本书我读完了（结果）。</span><br>
+          I <em>have been reading</em> this book. <span class="zh">我一直在读这本书（过程，未必读完）。</span><br>
+          <span class="zh">表“次数、数量”只能用完成时：I have written three letters this morning. 今天上午我写了三封信。</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>5.2 过去完成进行时</h3>
+        <span class="en">Past Perfect Progressive</span>
+        <span class="form">had been + doing</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">持续到过去某刻，当时仍在进行</td>
+            <td class="eg"><b>They had been waiting for two hours when the bus finally came.</b><span class="zh"> 公交车终于来时，他们已经等了两个小时。</span><i>·</i><b>He was tired because he had been working all day.</b><span class="zh"> 他很累，因为此前一直在工作。</span></td>
+          </tr>
+          <tr>
+            <td class="col-use">解释过去的状态、痕迹</td>
+            <td class="eg"><b>Her eyes were red because she had been crying.</b><span class="zh"> 她眼睛红红的，因为之前哭过。</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>5.3 将来完成进行时</h3><span class="cold">了解</span>
+        <span class="en">Future Perfect Progressive</span>
+        <span class="form">will have been + doing</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">到将来某时，动作已持续若干时间</td>
+            <td class="eg"><b>By next June, I will have been studying at this university for four years.</b><span class="zh"> 到明年六月，我在这所大学学习就满四年了。</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tense">
+      <div class="tense-head">
+        <h3>5.4 过去将来完成进行时</h3><span class="cold">了解</span>
+        <span class="en">Past-Future Perfect Progressive</span>
+        <span class="form">would have been + doing</span>
+      </div>
+      <table>
+        <thead><tr><th class="col-use">用法</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="col-use">从过去看，到某时动作已持续若干时间（极罕见）</td>
+            <td class="eg"><b>She said she would have been teaching for thirty years by the following summer.</b><span class="zh"> 她说到第二年夏天，她教书就满三十年了。</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 六 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">6</span>
+      <h2>时态呼应：主句与从句如何配合</h2>
+      <span class="en">Sequence of Tenses</span>
+      <span class="note">宾语从句、间接引语是四级翻译与改错的高频点</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-pat">主句时态</th><th class="col-use">从句规则</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">一般现在 / 一般将来</td>
+          <td class="col-use">从句按实际需要用任何时态</td>
+          <td class="eg"><b>I know he is busy now / was busy yesterday / will be busy tomorrow.</b><span class="zh"> 我知道他现在忙 / 昨天忙 / 明天会忙。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">一般过去时</td>
+          <td class="col-use">同时发生 → 一般过去</td>
+          <td class="eg"><b>He said he was tired.</b><span class="zh"> 他说他累了。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">一般过去时</td>
+          <td class="col-use">先发生 → 过去完成</td>
+          <td class="eg"><b>He said he had finished the work.</b><span class="zh"> 他说他已经完成了工作。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">一般过去时</td>
+          <td class="col-use">后发生 → 过去将来</td>
+          <td class="eg"><b>He said he would go to Beijing.</b><span class="zh"> 他说他将去北京。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">客观真理例外 ⚠</td>
+          <td class="col-use">真理、格言仍用一般现在时</td>
+          <td class="eg"><b>The teacher told us that the earth goes around the sun.</b><span class="zh"> 老师告诉我们地球绕太阳转。</span><i>·</i><b>He said that practice makes perfect.</b><span class="zh"> 他说熟能生巧。</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 七 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">7</span>
+      <h2>四组高频易混辨析</h2>
+      <span class="en">Confusing Pairs</span>
+      <span class="note">四级选词填空、翻译最常设陷阱的四组对比</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-pat">辨析</th><th>要点与例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">一般过去时 <span class="opt">vs</span> 现在完成时</td>
+          <td class="eg">过去时只讲“那时”，与现在无关；完成时强调“到现在为止”的结果或经历。<br><b>I saw this film last week.</b><span class="zh"> 我上周看的（明确过去时间）。</span><i>·</i><b>I have seen this film.</b><span class="zh"> 我看过（现在了解内容）。</span><br>⚠ 完成时不与 yesterday / ago / in 2019 等具体过去时间状语连用。</td>
+        </tr>
+        <tr>
+          <td class="pat">现在完成时 <span class="opt">vs</span> 现在完成进行时</td>
+          <td class="eg">完成时看结果与次数，完成进行时看过程与持续。<br><b>I have written three letters this morning.</b><span class="zh"> 写了三封（结果）。</span><i>·</i><b>I have been writing letters all morning.</b><span class="zh"> 一上午都在写信（过程）。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">一般过去时 <span class="opt">vs</span> 过去完成时</td>
+          <td class="eg">两个过去动作，先发生的用过去完成时，后发生的用一般过去时；有 before / after 明确顺序时可都用过去时。<br><b>When I arrived, the meeting had begun.</b><span class="zh"> 我到时会议已经开始。</span><i>·</i><b>The meeting began before I arrived.</b><span class="zh"> 会议在我到达前开始。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">will do <span class="opt">vs</span> be going to <span class="opt">vs</span> be doing</td>
+          <td class="eg">will：临时决定、主观预测；be going to：事先计划、客观迹象；be doing：已安排好的日程。<br><b>I will answer the door.</b><span class="zh"> 我去开门（临时）。</span><i>·</i><b>It is going to rain.</b><span class="zh"> 要下雨了（有迹象）。</span><i>·</i><b>I am meeting my tutor at three.</b><span class="zh"> 我三点见导师（已约定）。</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 八 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">8</span>
+      <h2>考场三步判断时态</h2>
+      <span class="en">Exam Strategy</span>
+      <span class="note">遇到动词填空、翻译时按这个顺序想</span>
+    </div>
+    <div class="cards" style="grid-template-columns:repeat(3,1fr);">
+      <div class="card">
+        <span class="c-no">1</span>
+        <h3>找时间状语</h3>
+        <p>since / for → 完成体；by + 时间 → 完成体；at this time yesterday → 过去进行；every day → 一般现在。</p>
+        <span class="e">By the end of last month → had done</span>
+      </div>
+      <div class="card">
+        <span class="c-no">2</span>
+        <h3>找参照点</h3>
+        <p>句中另一个动作就是参照：参照是过去，先发生的用 had done；参照是将来的现在时从句，主句用 will have done。</p>
+        <span class="e">When I got there, he had left.</span>
+      </div>
+      <div class="card">
+        <span class="c-no">3</span>
+        <h3>确定“体”</h3>
+        <p>强调结果、次数 → 完成体；强调当时正在、临时背景 → 进行体；强调一直持续 → 完成进行体；陈述事实习惯 → 一般体。</p>
+        <span class="e">I have read it. / I have been reading it.</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="tips">
+    <h3>易错点清单 · 12 条</h3>
+    <ul>
+      <li><b>主将从现</b>：时间、条件状语从句中不用 will —— <span class="wrong en">If it will rain ✗</span> → <span class="right en">If it rains ✓</span>；但 if 表“是否”引导宾语从句时可用 will：<span class="en">I don't know if it will rain.</span></li>
+      <li><b>since 从句用一般过去时</b>，主句用现在完成时：<span class="en">He has worked here since he graduated.</span> 他毕业后一直在这里工作。</li>
+      <li><b>短暂动词不能接 for / since</b>：<span class="wrong en">He has bought the car for two years. ✗</span> → <span class="right en">He has had the car for two years. ✓</span></li>
+      <li><b>现在完成时不与具体过去时间连用</b>：<span class="wrong en">I have seen it yesterday. ✗</span> → <span class="right en">I saw it yesterday. ✓</span></li>
+      <li><b>have gone to ≠ have been to</b>：<span class="en">He has gone to Shanghai.</span> 人去了未回；<span class="en">He has been to Shanghai twice.</span> 去过两次（已回）。</li>
+      <li><b>by the time 的时态分工</b>：从句一般现在时 → 主句将来完成时；从句一般过去时 → 主句过去完成时。</li>
+      <li><b>It is the first time + 现在完成时；It was the first time + 过去完成时</b>：<span class="en">It was the first time I had spoken in public.</span> 那是我第一次当众发言。</li>
+      <li><b>状态动词不用进行时</b>：<span class="wrong en">I am knowing the answer. ✗</span> → <span class="right en">I know the answer. ✓</span>；have 表“拥有”时同理。</li>
+      <li><b>while 只接延续性动作</b>（常用进行时），when 两者皆可：<span class="en">While I was cooking, the phone rang.</span></li>
+      <li><b>过去完成时不能脱离“过去参照点”单用</b>：没有上下文时用一般过去时即可，不要见到“已经”就写 had done。</li>
+      <li><b>be about to do 不接具体将来时间状语</b>，且常与 when 连用：<span class="en">I was about to leave when the phone rang.</span> 我正要离开，电话响了。</li>
+      <li><b>客观真理不随时态呼应变化</b>：主句过去时，从句是真理仍用一般现在时 —— <span class="en">The teacher said the earth goes around the sun.</span></li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    <span>CET-4 语法专题 · 时态考点全解</span>
+    <span>建议配合真题逐句精析中的时态标注对照记忆</span>
+  </div>
+
+</div>
+</body>
+</html>

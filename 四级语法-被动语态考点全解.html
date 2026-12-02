@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学英语四级 · 被动语态考点全解</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --ink-soft:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+    --tint:#f5f8fc;
+    --tint-warm:#fbf6f2;
+    --ok:#2f7a54;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;
+    color:var(--ink);
+    line-height:1.6;
+    padding:28px 16px 56px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:960px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);
+    overflow:hidden;
+  }
+
+  /* ---------- 页眉 ---------- */
+  .hero{
+    padding:34px 44px 28px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"BE";
+    position:absolute;
+    right:24px;
+    top:-24px;
+    font-family:Georgia,serif;
+    font-size:160px;
+    font-weight:700;
+    letter-spacing:-8px;
+    color:rgba(255,255,255,.06);
+    line-height:1;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:#9fc3e0;
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:.02em;
+    line-height:1.3;
+  }
+  .hero h1 span{color:#ffb98a;}
+  .hero p{
+    margin-top:9px;
+    font-size:13.5px;
+    color:#c9dceb;
+    max-width:660px;
+  }
+  .stats{
+    display:flex;
+    gap:26px;
+    margin-top:20px;
+    flex-wrap:wrap;
+  }
+  .stat b{
+    display:block;
+    font-size:22px;
+    font-family:Georgia,serif;
+    color:#ffd0ae;
+    line-height:1.2;
+  }
+  .stat span{font-size:11.5px;color:#a9c4da;letter-spacing:.06em;}
+
+  /* ---------- 使用说明 ---------- */
+  .howto{
+    display:flex;
+    gap:14px;
+    padding:16px 44px;
+    background:var(--tint-warm);
+    border-bottom:1px solid var(--line);
+    font-size:12.5px;
+    color:#6b5142;
+  }
+  .howto .tag{
+    flex:none;
+    font-weight:700;
+    color:var(--accent);
+    letter-spacing:.04em;
+  }
+  .howto b{color:#8f4426;}
+
+  /* ---------- 分组 ---------- */
+  .group{padding:26px 44px 4px;}
+  .group:last-of-type{padding-bottom:22px;}
+  .group-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding-bottom:9px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--brand);
+  }
+  .group-head .no{
+    font-family:Georgia,serif;
+    font-size:12px;
+    font-weight:700;
+    color:#fff;
+    background:var(--brand);
+    width:22px;height:22px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex:none;
+    transform:translateY(-1px);
+  }
+  .group-head h2{
+    font-size:16.5px;
+    font-weight:700;
+    letter-spacing:.04em;
+  }
+  .group-head .en{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#93a7bb;
+  }
+  .group-head .note{
+    margin-left:auto;
+    font-size:11.5px;
+    color:var(--ink-soft);
+    font-weight:400;
+  }
+
+  /* ---------- 段落与卡片 ---------- */
+  .lead{
+    font-size:13px;
+    color:#40536a;
+    margin-bottom:14px;
+  }
+  .lead b{color:var(--brand-deep);}
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-bottom:14px;
+  }
+  .cards.c3{grid-template-columns:repeat(3,1fr);}
+  .card{
+    background:var(--tint);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 13px;
+  }
+  .card .c-no{
+    font-family:Georgia,serif;
+    font-size:11px;
+    color:#fff;
+    background:#5b7f9e;
+    width:18px;height:18px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:7px;
+  }
+  .card h3{font-size:13px;margin-bottom:4px;letter-spacing:.02em;}
+  .card p{font-size:11.5px;color:var(--ink-soft);line-height:1.65;}
+  .card .e{
+    display:block;
+    margin-top:6px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:12.5px;
+    font-style:italic;
+    color:var(--brand-deep);
+  }
+
+  /* ---------- 表格 ---------- */
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    margin-bottom:6px;
+  }
+  thead th{
+    text-align:left;
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    font-weight:600;
+    padding:0 10px 6px;
+    border-bottom:1px solid var(--line);
+  }
+  tbody tr{border-bottom:1px solid #eef3f8;}
+  tbody tr:nth-child(even){background:#fafcfe;}
+  tbody td{
+    padding:9px 10px;
+    vertical-align:top;
+  }
+  .col-no{width:34px;color:#9fb0c0;font-family:Georgia,serif;}
+  .col-pat{width:210px;}
+  .col-use{width:150px;color:var(--brand-deep);font-weight:600;}
+  .pat{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:13px;
+    color:var(--brand-deep);
+    font-weight:700;
+  }
+  .pat .opt{font-style:italic;font-weight:400;color:#7d8fa2;}
+  .eg{color:#33475b;line-height:1.85;}
+  .eg b{font-weight:700;color:var(--ink);font-family:Georgia,"Times New Roman",serif;}
+  .eg .zh{color:#7d8fa2;font-size:12px;}
+  .eg i{color:#c0cbd7;font-style:normal;padding:0 3px;}
+  .eg.wrong b{color:#b03a2e;}
+  .eg.right b{color:var(--ok);}
+  .tagx{
+    display:inline-block;
+    font-size:10px;
+    letter-spacing:.08em;
+    padding:0 5px;
+    border-radius:3px;
+    margin-right:4px;
+    vertical-align:1px;
+  }
+  .tagx.bad{background:#fbe9e7;color:#b03a2e;}
+  .tagx.good{background:#e6f3ec;color:var(--ok);}
+  .hot,.cold{
+    display:inline-block;
+    font-size:10px;
+    letter-spacing:.06em;
+    padding:1px 6px;
+    border-radius:3px;
+    vertical-align:1px;
+    flex:none;
+  }
+  .hot{background:#fbe9e7;color:#b03a2e;}
+  .cold{background:#eef2f6;color:#8b9bad;}
+
+  /* ---------- 公式块 ---------- */
+  .formula{
+    background:var(--tint);
+    border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0;
+    padding:13px 18px;
+    margin-bottom:12px;
+  }
+  .formula .lab{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    margin-bottom:5px;
+  }
+  .formula .f{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:14px;
+    color:var(--brand-deep);
+    line-height:1.95;
+  }
+  .formula .f em{font-style:italic;color:var(--accent);font-weight:700;}
+  .formula .f .zh{font-family:"Microsoft YaHei",sans-serif;font-size:12px;color:#7d8fa2;font-style:normal;}
+  .formula.alt{border-left-color:var(--accent);background:var(--tint-warm);}
+
+  /* ---------- 转换示例块 ---------- */
+  .conv{
+    border:1px solid var(--line);
+    border-radius:8px;
+    overflow:hidden;
+    margin-bottom:12px;
+  }
+  .conv .row{
+    display:grid;
+    grid-template-columns:74px 1fr;
+    padding:9px 14px;
+    align-items:baseline;
+    border-bottom:1px solid #eef3f8;
+  }
+  .conv .row:last-child{border-bottom:none;}
+  .conv .row .lab{
+    font-size:11px;
+    letter-spacing:.08em;
+    color:#8b9bad;
+    font-weight:700;
+    flex:none;
+  }
+  .conv .row.active{background:#fafcfe;}
+  .conv .row.passive{background:var(--tint);}
+  .conv .en{font-family:Georgia,"Times New Roman",serif;font-size:13.5px;color:var(--ink);}
+  .conv .en b{color:var(--brand-deep);}
+  .conv .en .mark{background:#ffe6d6;color:var(--accent);padding:0 4px;border-radius:3px;font-weight:700;}
+  .conv .zh{font-size:12px;color:#7d8fa2;}
+
+  /* ---------- 标识语徽章 ---------- */
+  .signs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:4px 0 16px;
+  }
+  .sign{
+    display:inline-flex;
+    align-items:baseline;
+    gap:6px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+    font-size:12px;
+    color:#40536a;
+  }
+  .sign b{
+    font-family:Georgia,"Times New Roman",serif;
+    color:var(--brand-deep);
+    font-size:12.5px;
+  }
+  .signs .cap{
+    flex:none;
+    align-self:center;
+    font-size:11px;
+    color:#8b9bad;
+    letter-spacing:.1em;
+  }
+
+  /* ---------- 易错点与页脚 ---------- */
+  .tips{
+    margin:6px 44px 0;
+    padding:18px 22px;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    font-size:12.5px;
+  }
+  .tips h3{
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+    margin-bottom:9px;
+    text-transform:uppercase;
+  }
+  .tips ul{list-style:none;}
+  .tips li{
+    position:relative;
+    padding-left:15px;
+    margin-bottom:6px;
+    color:#40536a;
+  }
+  .tips li::before{
+    content:"";
+    position:absolute;
+    left:0;top:9px;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:#9db3c8;
+  }
+  .tips b{color:var(--brand-deep);}
+  .tips .en{font-family:Georgia,"Times New Roman",serif;}
+  .tips .wrong{color:#b03a2e;}
+  .tips .right{color:var(--ok);}
+  .foot{
+    padding:20px 44px 26px;
+    font-size:11px;
+    color:#9fb0c0;
+    display:flex;
+    justify-content:space-between;
+    letter-spacing:.05em;
+  }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:720px){
+    .cards{grid-template-columns:1fr 1fr;}
+    .cards.c3{grid-template-columns:1fr;}
+    .hero,.howto,.group,.tips,.foot{padding-left:20px;padding-right:20px;}
+    .group-head{flex-wrap:wrap;}
+    .group-head .note{margin-left:0;width:100%;}
+    table{font-size:12px;}
+    .col-pat,.col-use{width:auto;}
+    .conv .row{grid-template-columns:1fr;gap:3px;}
+    .foot{flex-direction:column;gap:5px;}
+  }
+
+  /* ---------- 打印 ---------- */
+  @page{size:A4;margin:12mm 10mm;}
+  @media print{
+    body{background:#fff;padding:0;font-size:11.5px;}
+    .sheet{box-shadow:none;border-radius:0;max-width:none;}
+    .hero{padding:20px 22px 16px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .hero::after{display:none;}
+    .hero h1{font-size:21px;}
+    .hero p{font-size:11px;}
+    .howto,.group,.tips,.foot{padding-left:22px;padding-right:22px;}
+    .group{padding-top:14px;}
+    .group-head{break-after:avoid;}
+    table{font-size:10.5px;}
+    thead{display:table-header-group;}
+    tr{break-inside:avoid;}
+    tbody td{padding:5px 8px;}
+    .eg{line-height:1.6;}
+    .cards{grid-template-columns:repeat(4,1fr);}
+    .cards.c3{grid-template-columns:repeat(3,1fr);}
+    .card,.formula,.tips,.signs,.conv{break-inside:avoid;}
+    .group-head .no,.pat,.tagx,.sign,.card,.hot,.cold{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="hero">
+    <div class="kicker">CET-4 · Grammar Focus</div>
+    <h1>被动语态<span>考点全解</span></h1>
+    <p>一句话掌握核心：<b>被动语态 = be + 过去分词（done）</b>，be 负责时态和人称，done 保持不变。本页覆盖各时态被动式、主动转被动的完整步骤、双宾语与复合宾语等特殊结构、主动形式表被动意义，以及四级翻译与阅读中的高频考点。</p>
+    <div class="stats">
+      <div class="stat"><b>9</b><span>种常用时态被动式</span></div>
+      <div class="stat"><b>7</b><span>大语法板块</span></div>
+      <div class="stat"><b>60+</b><span>转换例句</span></div>
+      <div class="stat"><b>10</b><span>易错点</span></div>
+    </div>
+  </header>
+
+  <div class="howto">
+    <span class="tag">读法</span>
+    <span>先背第 1 节总公式 <b>be + done</b>，再把第 2 节的时态表和前面“时态专题”对照记忆。转换题按第 3 节的四步走；标 <b>高频</b> 的是四级翻译、写作常考结构，带 <b>⚠</b> 的是最容易丢分的坑。</span>
+  </div>
+
+  <!-- 一 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">1</span>
+      <h2>总纲：什么是被动语态</h2>
+      <span class="en">Passive Voice Overview</span>
+      <span class="note">主语是动作的承受者时用被动</span>
+    </div>
+    <p class="lead">英语有两种语态：<b>主动语态</b>（主语是动作的执行者）和<b>被动语态</b>（主语是动作的承受者）。当我们想强调动作的承受者、不知道或不必指出执行者时，就用被动语态。</p>
+    <div class="conv">
+      <div class="row active"><span class="lab">主动</span><span><span class="en"><b>We</b> <b>built</b> this bridge in 2010.</span> <span class="zh">我们 2010 年建了这座桥。（主语 we 是执行者）</span></span></div>
+      <div class="row passive"><span class="lab">被动</span><span><span class="en"><b>This bridge</b> <span class="mark">was built</span> <b>by us</b> in 2010.</span> <span class="zh">这座桥建于 2010 年。（主语 bridge 是承受者）</span></span></div>
+    </div>
+    <div class="formula">
+      <div class="lab">核心公式（背这一句就够了）</div>
+      <div class="f">
+        被动语态 = <em>be + done</em>（过去分词）<br>
+        <span class="zh">时态、人称、单复数全由</span> <em>be</em> <span class="zh">承担，</span><em>done</em> <span class="zh">永远不变：</span><br>
+        一般现在 is / am / are <em>done</em>　一般过去 was / were <em>done</em>　一般将来 will be <em>done</em><br>
+        现在进行 is / am / are being <em>done</em>　过去进行 was / were being <em>done</em><br>
+        现在完成 have / has been <em>done</em>　过去完成 had been <em>done</em>　将来完成 will have been <em>done</em>
+      </div>
+    </div>
+    <div class="cards c3">
+      <div class="card">
+        <span class="c-no">1</span>
+        <h3>强调承受者</h3>
+        <p>想突出动作的对象或结果，把它放到主语位置。</p>
+        <span class="e">The book was written by Lu Xun.</span>
+      </div>
+      <div class="card">
+        <span class="c-no">2</span>
+        <h3>不知 / 不必说执行者</h3>
+        <p>执行者未知、泛指（人们、大家）或显而易见时，省略 by 短语。</p>
+        <span class="e">English is spoken worldwide.</span>
+      </div>
+      <div class="card">
+        <span class="c-no">3</span>
+        <h3>客观 / 正式文体</h3>
+        <p>新闻、科技、说明文中常用被动，使语气客观。</p>
+        <span class="e">The meeting will be held on Friday.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 二 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">2</span>
+      <h2>各时态的被动语态</h2>
+      <span class="en">Passive in All Tenses</span>
+      <span class="note">以动词 build 为例，9 种常用时态</span>
+    </div>
+    <p class="lead">be 动词按时态变化，过去分词 built 始终不变。下表与“时态专题”的主动式一一对应，<b>被动式没有进行体之外的完成进行等复杂变化</b>，四级掌握这 9 种即可。</p>
+    <table>
+      <thead><tr><th class="col-no">#</th><th>时态</th><th class="col-pat">被动构成</th><th>例句（build → built）</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-no">1</td>
+          <td>一般现在时</td>
+          <td class="pat">am / is / are + done</td>
+          <td class="eg"><b>The bridge is built</b> by workers every year? <span class="zh">更自然的例子：</span><b>English is taught</b> in this school. <span class="zh">这所学校教英语。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">2</td>
+          <td>一般过去时 <span class="hot">高频</span></td>
+          <td class="pat">was / were + done</td>
+          <td class="eg"><b>The bridge was built</b> in 2010. <span class="zh">这座桥建于 2010 年。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">3</td>
+          <td>一般将来时 <span class="hot">高频</span></td>
+          <td class="pat">will be + done / shall be + done</td>
+          <td class="eg"><b>A new library will be built</b> next year. <span class="zh">明年将建一座新图书馆。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">4</td>
+          <td>过去将来时</td>
+          <td class="pat">would be + done</td>
+          <td class="eg">He said a new library <b>would be built</b> the next year. <span class="zh">他说次年将建一座新图书馆。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">5</td>
+          <td>现在进行时</td>
+          <td class="pat">am / is / are being + done</td>
+          <td class="eg"><b>The road is being repaired</b> now. <span class="zh">这条路正在修。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">6</td>
+          <td>过去进行时</td>
+          <td class="pat">was / were being + done</td>
+          <td class="eg"><b>The road was being repaired</b> at this time last month. <span class="zh">上个月这个时候这条路正在修。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">7</td>
+          <td>现在完成时 <span class="hot">高频</span></td>
+          <td class="pat">have / has been + done</td>
+          <td class="eg"><b>The project has been finished</b>. <span class="zh">这个项目已经完成了。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">8</td>
+          <td>过去完成时</td>
+          <td class="pat">had been + done</td>
+          <td class="eg"><b>The work had been finished</b> by the end of last month. <span class="zh">到上月底这项工作已完成。</span></td>
+        </tr>
+        <tr>
+          <td class="col-no">9</td>
+          <td>将来完成时</td>
+          <td class="pat">will have been + done</td>
+          <td class="eg"><b>The new library will have been built</b> by 2027. <span class="zh">到 2027 年新图书馆将已建成。</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="formula alt">
+      <div class="lab">含情态动词的被动（四级写作、翻译高频）</div>
+      <div class="f">
+        情态动词 + <em>be + done</em>：<br>
+        The work <em>must be finished</em> today. <span class="zh">这项工作必须今天完成。</span><br>
+        The question <em>should be discussed</em> at the meeting. <span class="zh">这个问题应该在会上讨论。</span><br>
+        The problem <em>can be solved</em> in this way. <span class="zh">这个问题可以这样解决。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">3</span>
+      <h2>主动句转被动句：四步法</h2>
+      <span class="en">Active → Passive</span>
+      <span class="note">翻译与改写题的标准操作</span>
+    </div>
+    <div class="cards c3">
+      <div class="card">
+        <span class="c-no">1</span>
+        <h3>找宾语作新主语</h3>
+        <p>把主动句的宾语提到句首，作被动句的主语（注意代词变主格：me → I，him → he）。</p>
+      </div>
+      <div class="card">
+        <span class="c-no">2</span>
+        <h3>加 be + done</h3>
+        <p>谓语改为 be + 过去分词，be 随时态和新主语的人称/数变化。</p>
+      </div>
+      <div class="card">
+        <span class="c-no">3</span>
+        <h3>原主语放 by 后</h3>
+        <p>原主语（执行者）变成 by + 宾格，不知道或不必说可省略。</p>
+      </div>
+    </div>
+    <div class="conv">
+      <div class="row active"><span class="lab">主动</span><span><span class="en"><b>Tom</b> <b>invited</b> <b>me</b> to the party yesterday.</span> <span class="zh">汤姆昨天邀请我去聚会。</span></span></div>
+      <div class="row passive"><span class="lab">步骤</span><span><span class="zh">① 宾语 me 提到句首 → I；② invited → was invited（一般过去）；③ Tom → by Tom。</span></span></div>
+      <div class="row passive"><span class="lab">被动</span><span><span class="en"><b>I</b> <span class="mark">was invited</span> to the party <b>by Tom</b> yesterday.</span> <span class="zh">我昨天被汤姆邀请去聚会。</span></span></div>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">句式</th><th>转换方式</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">肯定句</td>
+          <td class="pat">主语 + be + done (+ by...)</td>
+          <td class="eg"><b>We clean the room.</b> → <b>The room is cleaned (by us).</b></td>
+        </tr>
+        <tr>
+          <td class="col-use">否定句</td>
+          <td class="pat">主语 + be + not + done</td>
+          <td class="eg"><b>We don't clean the room.</b> → <b>The room isn't cleaned.</b></td>
+        </tr>
+        <tr>
+          <td class="col-use">一般疑问句</td>
+          <td class="pat">Be + 主语 + done?</td>
+          <td class="eg"><b>Do you clean the room?</b> → <b>Is the room cleaned?</b></td>
+        </tr>
+        <tr>
+          <td class="col-use">特殊疑问句</td>
+          <td class="pat">疑问词 + be + 主语 + done?</td>
+          <td class="eg"><b>What do you use it for?</b> → <b>What is it used for?</b></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 四 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">4</span>
+      <h2>特殊结构的被动转换</h2>
+      <span class="en">Special Patterns</span>
+      <span class="note">双宾语、复合宾语、短语动词是高频考点</span>
+    </div>
+
+    <div class="formula">
+      <div class="lab">4.1 双宾语（SVOO）：两个宾语都可作主语 ⚠</div>
+      <div class="f">
+        give / show / send / teach / tell / buy / make 等带两个宾语：<br>
+        <em>He gave me a book.</em> <span class="zh">他给了我一本书。</span><br>
+        → 间接宾语（人）提前：<em>I was given a book (by him).</em><br>
+        → 直接宾语（物）提前：<em>A book was given to me (by him).</em> <span class="zh">（人作宾语时要加 to / for）</span>
+      </div>
+    </div>
+    <div class="conv">
+      <div class="row active"><span class="lab">主动</span><span><span class="en">The teacher <b>teaches us English</b>.</span> <span class="zh">老师教我们英语。</span></span></div>
+      <div class="row passive"><span class="lab">被动①</span><span><span class="en"><b>We</b> <span class="mark">are taught</span> English by the teacher.</span></span></div>
+      <div class="row passive"><span class="lab">被动②</span><span><span class="en"><b>English</b> <span class="mark">is taught</span> to us by the teacher.</span></span></div>
+    </div>
+
+    <div class="formula">
+      <div class="lab">4.2 复合宾语（SVOC）：只把宾语提前 ⚠</div>
+      <div class="f">
+        find / make / call / name / consider 等“宾语 + 宾补”结构，只把宾语提为主语，<span class="zh">宾补原位不动：</span><br>
+        <em>We made him monitor.</em> → <em>He was made monitor (by us).</em> <span class="zh">我们选他当班长。</span>
+      </div>
+    </div>
+    <div class="conv">
+      <div class="row active"><span class="lab">主动</span><span><span class="en">We <b>found the box empty</b>.</span> <span class="zh">我们发现盒子是空的。</span></span></div>
+      <div class="row passive"><span class="lab">被动</span><span><span class="en"><b>The box</b> <span class="mark">was found</span> empty (by us).</span></span></div>
+    </div>
+
+    <div class="formula">
+      <div class="lab">4.3 短语动词（动词 + 介词 / 副词）：不能拆开 ⚠</div>
+      <div class="f">
+        look after, take care of, put off, turn on 等<span class="zh">是一个整体，变被动时介词 / 副词必须保留：</span><br>
+        <em>She looks after the children well.</em> → <em>The children are well looked after (by her).</em> <span class="zh">不是 are looked ✗</span><br>
+        <em>We have put off the meeting.</em> → <em>The meeting has been put off.</em>
+      </div>
+    </div>
+    <div class="conv">
+      <div class="row active"><span class="lab">主动</span><span><span class="en">People <b>speak highly of</b> the young doctor.</span> <span class="zh">人们高度评价这位年轻医生。</span></span></div>
+      <div class="row passive"><span class="lab">被动</span><span><span class="en"><b>The young doctor</b> <span class="mark">is highly spoken of</span>.</span></span></div>
+    </div>
+
+    <div class="formula alt">
+      <div class="lab">4.4 使役 / 感官动词：不定式被动要还原 to ⚠</div>
+      <div class="f">
+        make / let / have / see / hear / watch / notice / feel <span class="zh">主动句中不定式不带 to，变被动后要</span><em>还原 to</em>：<br>
+        <em>The boss made him work overtime.</em> → <em>He was made to work overtime (by the boss).</em> <span class="zh">老板让他加班。</span><br>
+        <em>I saw him enter the room.</em> → <em>He was seen to enter the room.</em>
+      </div>
+    </div>
+    <div class="conv">
+      <div class="row active"><span class="lab">主动</span><span><span class="en">We <b>heard him sing</b> in the next room.</span> <span class="zh">我们听见他在隔壁唱歌。</span></span></div>
+      <div class="row passive"><span class="lab">被动</span><span><span class="en"><b>He</b> <span class="mark">was heard to sing</span> in the next room.</span></span></div>
+    </div>
+
+    <div class="formula">
+      <div class="lab">4.5 “据说 / 据报道”句型（四级阅读高频）</div>
+      <div class="f">
+        <em>It is said / reported / believed / known / thought that...</em> <span class="zh">据说 / 据报道 / 人们认为 / 众所周知 / 据认为</span><br>
+        = 主语 + <em>be said / reported ... to do</em>：<br>
+        <em>It is said that he is rich.</em> = <em>He is said to be rich.</em> <span class="zh">据说他很有钱。</span><br>
+        若不定式动作已发生，用 <em>to have done</em>：<em>He is said to have written a novel.</em> <span class="zh">据说他写了一部小说。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 五 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">5</span>
+      <h2>主动形式表被动意义</h2>
+      <span class="en">Active Form, Passive Meaning</span>
+      <span class="note">形式是主动，含义是被动，别硬套 be done</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-pat">结构</th><th class="col-use">含义</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="pat">sell / write / read / wash / clean + well / easily</td>
+          <td class="col-use">事物本身的属性、性能</td>
+          <td class="eg"><b>The book sells well.</b><span class="zh"> 这本书很畅销。（不说 is sold well）</span><i>·</i><b>The cloth washes easily.</b><span class="zh"> 这布料好洗。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">need / want / require + doing</td>
+          <td class="col-use">需要被……（主动形式表被动）</td>
+          <td class="eg"><b>The room needs cleaning.</b><span class="zh"> = The room needs to be cleaned. 房间需要打扫。</span></td>
+        </tr>
+        <tr>
+          <td class="pat">be worth doing</td>
+          <td class="col-use">值得被……</td>
+          <td class="eg"><b>The film is worth watching.</b><span class="zh"> 这部电影值得看。（不说 is worth being watched）</span></td>
+        </tr>
+        <tr>
+          <td class="pat">be to blame</td>
+          <td class="col-use">该受责备（主动表被动）</td>
+          <td class="eg"><b>Who is to blame for the mistake?</b><span class="zh"> 这个错误该怪谁？（不说 is to be blamed）</span></td>
+        </tr>
+        <tr>
+          <td class="pat">cook / bake / print 等进行时</td>
+          <td class="col-use">正在被……（口语中常用主动进行）</td>
+          <td class="eg"><b>The dinner is cooking.</b><span class="zh"> 晚饭正在做。= The dinner is being cooked.</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 六 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">6</span>
+      <h2>不能用被动语态的情况</h2>
+      <span class="en">No Passive Allowed</span>
+      <span class="note">看到这些动词，直接排除被动选项</span>
+    </div>
+    <div class="cards c3">
+      <div class="card">
+        <span class="c-no">1</span>
+        <h3>不及物动词</h3>
+        <p>没有宾语，无法变被动。常见：happen, occur, take place, break out, appear, rise, arrive。</p>
+        <span class="e">Great changes have taken place. ✔</span>
+      </div>
+      <div class="card">
+        <span class="c-no">2</span>
+        <h3>系动词</h3>
+        <p>be, seem, look, sound, taste, smell, feel, become, get 后跟表语，不被动。</p>
+        <span class="e">The idea sounds good. ✔</span>
+      </div>
+      <div class="card">
+        <span class="c-no">3</span>
+        <h3>反身 / 相互代词宾语</h3>
+        <p>宾语是 oneself / each other 时不能提前作主语。</p>
+        <span class="e">He hurt himself. ✔</span>
+      </div>
+      <div class="card">
+        <span class="c-no">4</span>
+        <h3>宾语是抽象 / 同源</h3>
+        <p>同源宾语（live a life, dream a dream）及某些抽象宾语不被动。</p>
+        <span class="e">He lived a happy life. ✔</span>
+      </div>
+      <div class="card">
+        <span class="c-no">5</span>
+        <h3>表状态的及物动词</h3>
+        <p>have, hold（容纳）, suit, fit, cost, weigh, lack 等表状态时不用被动。</p>
+        <span class="e">The hall holds 500 people. ✔</span>
+      </div>
+      <div class="card">
+        <span class="c-no">6</span>
+        <h3>无执行者时的不及物</h3>
+        <p>belong to, consist of, date from 等无被动形式。</p>
+        <span class="e">The book belongs to me. ✔</span>
+      </div>
+    </div>
+    <div class="formula alt">
+      <div class="lab">易错提醒</div>
+      <div class="f">
+        <span class="wrong en">✗ The accident was happened yesterday.</span><br>
+        <span class="right en">✓ The accident happened yesterday.</span> <span class="zh">happen 是不及物动词，无被动。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 七 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">7</span>
+      <h2>四级考场应用</h2>
+      <span class="en">Exam Applications</span>
+      <span class="note">翻译、写作、阅读怎么用</span>
+    </div>
+    <div class="cards c3">
+      <div class="card">
+        <span class="c-no">译</span>
+        <h3>汉译英</h3>
+        <p>中文“被 / 受 / 遭 / 由 / 为……所”或无主语句，优先用被动。</p>
+        <span class="e">长城建于公元前 → The Great Wall was built...</span>
+      </div>
+      <div class="card">
+        <span class="c-no">写</span>
+        <h3>写作</h3>
+        <p>图表作文、议论文用被动提升客观性与正式感。</p>
+        <span class="e">It is widely believed that...</span>
+      </div>
+      <div class="card">
+        <span class="c-no">读</span>
+        <h3>阅读</h3>
+        <p>被动句常省略 by 短语，需根据上下文还原动作执行者。</p>
+        <span class="e">The data was collected in 2020.</span>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">中文信号</th><th class="col-pat">英文对应</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-use">被 / 受 / 遭到</td>
+          <td class="pat">be + done</td>
+          <td class="eg"><b>他被一所名校录取了。</b> → <b>He was admitted to a famous university.</b></td>
+        </tr>
+        <tr>
+          <td class="col-use">由……制作 / 建造</td>
+          <td class="pat">be made / built by</td>
+          <td class="eg"><b>这辆车是中国制造的。</b> → <b>This car is made in China.</b></td>
+        </tr>
+        <tr>
+          <td class="col-use">据说 / 据报道 / 众所周知</td>
+          <td class="pat">It is said / reported / well known that...</td>
+          <td class="eg"><b>据说他出国了。</b> → <b>It is said that he has gone abroad.</b></td>
+        </tr>
+        <tr>
+          <td class="col-use">应该 / 必须 / 可以被</td>
+          <td class="pat">情态动词 + be done</td>
+          <td class="eg"><b>这个问题应该重视。</b> → <b>This problem should be paid attention to.</b></td>
+        </tr>
+        <tr>
+          <td class="col-use">无主语句（“必须指出”）</td>
+          <td class="pat">It + be + done + that...</td>
+          <td class="eg"><b>必须指出……</b> → <b>It must be pointed out that...</b></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="tips">
+    <h3>易错点清单 · 10 条</h3>
+    <ul>
+      <li><b>不及物动词无被动</b>：<span class="wrong en">was happened ✗</span> → <span class="right en">happened ✓</span>；同类：occur, take place, break out, rise, appear。</li>
+      <li><b>be 的时态要对</b>：被动式的时态由 be 体现，<span class="en">The bridge was built in 2010.</span> 不能写成 is built（2010 是过去）。</li>
+      <li><b>过去分词别写错</b>：不规则动词必须准确——<span class="wrong en">was writed ✗</span> → <span class="right en">was written ✓</span>；<span class="wrong en">was breaked ✗</span> → <span class="right en">was broken ✓</span>。</li>
+      <li><b>短语动词的介词不能丢</b>：<span class="wrong en">The children are looked. ✗</span> → <span class="right en">The children are looked after. ✓</span></li>
+      <li><b>使役/感官动词被动还原 to</b>：主动 make him work → 被动 <span class="en">he was made to work</span>，不能漏 to。</li>
+      <li><b>双宾语变被动注意介词</b>：物作主语时人前要加 to / for —— <span class="en">A book was given to me.</span>（不是 given me）。</li>
+      <li><b>主动形式表被动别硬加 be</b>：<span class="en">The book sells well.</span> 不说 is sold well；<span class="en">The room needs cleaning.</span> 不说 needs being cleaned（可说 needs to be cleaned）。</li>
+      <li><b>be worth doing 主动表被动</b>：<span class="wrong en">is worth being read ✗</span> → <span class="right en">is worth reading ✓</span>。</li>
+      <li><b>by 短语可省但别乱加</b>：执行者未知或泛指时省略 by 短语更自然：<span class="en">English is spoken all over the world.</span> 不必加 by people。</li>
+      <li><b>被动没有完成进行体</b>：四级范围不考 have been being done 这类结构，遇到不必纠结。</li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    <span>CET-4 语法专题 · 被动语态考点全解</span>
+    <span>建议配合时态专题与真题翻译对照练习</span>
+  </div>
+
+</div>
+</body>
+</html>

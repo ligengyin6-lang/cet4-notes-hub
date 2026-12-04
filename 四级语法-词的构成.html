@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学英语四级 · 词的构成（构词法考点全解）</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --ink-soft:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+    --tint:#f5f8fc;
+    --tint-warm:#fbf6f2;
+    --ok:#2f7a54;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;
+    color:var(--ink);
+    line-height:1.6;
+    padding:28px 16px 56px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:960px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);
+    overflow:hidden;
+  }
+
+  /* ---------- 页眉 ---------- */
+  .hero{
+    padding:34px 44px 28px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"ABC";
+    position:absolute;
+    right:24px;
+    top:-30px;
+    font-family:Georgia,serif;
+    font-size:160px;
+    font-weight:700;
+    letter-spacing:-8px;
+    color:rgba(255,255,255,.06);
+    line-height:1;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:#9fc3e0;
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:.02em;
+    line-height:1.3;
+  }
+  .hero h1 span{color:#ffb98a;}
+  .hero p{
+    margin-top:9px;
+    font-size:13.5px;
+    color:#c9dceb;
+    max-width:660px;
+  }
+  .stats{
+    display:flex;
+    gap:26px;
+    margin-top:20px;
+    flex-wrap:wrap;
+  }
+  .stat b{
+    display:block;
+    font-size:22px;
+    font-family:Georgia,serif;
+    color:#ffd0ae;
+    line-height:1.2;
+  }
+  .stat span{font-size:11.5px;color:#a9c4da;letter-spacing:.06em;}
+
+  /* ---------- 使用说明 ---------- */
+  .howto{
+    display:flex;
+    gap:14px;
+    padding:16px 44px;
+    background:var(--tint-warm);
+    border-bottom:1px solid var(--line);
+    font-size:12.5px;
+    color:#6b5142;
+  }
+  .howto .tag{
+    flex:none;
+    font-weight:700;
+    color:var(--accent);
+    letter-spacing:.04em;
+  }
+  .howto b{color:#8f4426;}
+
+  /* ---------- 分组 ---------- */
+  .group{padding:26px 44px 4px;}
+  .group:last-of-type{padding-bottom:22px;}
+  .group-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding-bottom:9px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--brand);
+  }
+  .group-head .no{
+    font-family:Georgia,serif;
+    font-size:12px;
+    font-weight:700;
+    color:#fff;
+    background:var(--brand);
+    width:22px;height:22px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex:none;
+    transform:translateY(-1px);
+  }
+  .group-head h2{
+    font-size:16.5px;
+    font-weight:700;
+    letter-spacing:.04em;
+  }
+  .group-head .en{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#93a7bb;
+  }
+  .group-head .note{
+    margin-left:auto;
+    font-size:11.5px;
+    color:var(--ink-soft);
+    font-weight:400;
+  }
+
+  /* ---------- 段落与卡片 ---------- */
+  .lead{
+    font-size:13px;
+    color:#40536a;
+    margin-bottom:14px;
+  }
+  .lead b{color:var(--brand-deep);}
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    margin-bottom:14px;
+  }
+  .card{
+    background:var(--tint);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 13px;
+  }
+  .card .c-no{
+    font-family:Georgia,serif;
+    font-size:11px;
+    color:#fff;
+    background:#5b7f9e;
+    width:18px;height:18px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:7px;
+  }
+  .card h3{font-size:13px;margin-bottom:4px;letter-spacing:.02em;}
+  .card h3 .en{font-family:Georgia,serif;font-style:italic;font-weight:400;color:#93a7bb;font-size:11px;}
+  .card p{font-size:11.5px;color:var(--ink-soft);line-height:1.65;}
+  .card .e{
+    display:block;
+    margin-top:6px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:12.5px;
+    font-style:italic;
+    color:var(--brand-deep);
+  }
+  .hot,.cold{
+    display:inline-block;
+    font-size:10px;
+    letter-spacing:.06em;
+    padding:1px 6px;
+    border-radius:3px;
+    vertical-align:1px;
+    flex:none;
+  }
+  .hot{background:#fbe9e7;color:#b03a2e;}
+  .cold{background:#eef2f6;color:#8b9bad;}
+
+  /* ---------- 表格 ---------- */
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    margin-bottom:6px;
+  }
+  thead th{
+    text-align:left;
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    font-weight:600;
+    padding:0 10px 6px;
+    border-bottom:1px solid var(--line);
+  }
+  tbody tr{border-bottom:1px solid #eef3f8;}
+  tbody tr:nth-child(even){background:#fafcfe;}
+  tbody td{
+    padding:9px 10px;
+    vertical-align:top;
+  }
+  .col-no{width:34px;color:#9fb0c0;font-family:Georgia,serif;}
+  .col-pat{width:190px;}
+  .col-use{width:150px;color:var(--brand-deep);font-weight:600;}
+  .pat{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:13px;
+    color:var(--brand-deep);
+    font-weight:700;
+  }
+  .pat .opt{font-style:italic;font-weight:400;color:#7d8fa2;}
+  .eg{color:#33475b;line-height:1.85;}
+  .eg b{font-weight:700;color:var(--ink);font-family:Georgia,"Times New Roman",serif;}
+  .eg .zh{color:#7d8fa2;font-size:12px;}
+  .eg i{color:#c0cbd7;font-style:normal;padding:0 3px;}
+  .eg.wrong b{color:#b03a2e;}
+  .eg.right b{color:var(--ok);}
+  .rowh{font-weight:700;color:var(--brand-deep);background:var(--tint);font-size:12px;}
+  .tagx{
+    display:inline-block;
+    font-size:10px;
+    letter-spacing:.08em;
+    padding:0 5px;
+    border-radius:3px;
+    margin-right:4px;
+    vertical-align:1px;
+  }
+  .tagx.bad{background:#fbe9e7;color:#b03a2e;}
+  .tagx.good{background:#e6f3ec;color:var(--ok);}
+
+  /* ---------- 公式块 ---------- */
+  .formula{
+    background:var(--tint);
+    border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0;
+    padding:13px 18px;
+    margin:12px 0;
+  }
+  .formula .lab{
+    font-size:10.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#8b9bad;
+    margin-bottom:5px;
+  }
+  .formula .f{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:14px;
+    color:var(--brand-deep);
+    line-height:1.95;
+  }
+  .formula .f em{font-style:italic;color:var(--accent);font-weight:700;}
+  .formula .f .zh{font-family:"Microsoft YaHei",sans-serif;font-size:12px;color:#7d8fa2;font-style:normal;}
+  .formula.alt{border-left-color:var(--accent);background:var(--tint-warm);}
+
+  /* ---------- 徽章 ---------- */
+  .signs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:4px 0 16px;
+  }
+  .sign{
+    display:inline-flex;
+    align-items:baseline;
+    gap:6px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+    font-size:12px;
+    color:#40536a;
+  }
+  .sign b{
+    font-family:Georgia,"Times New Roman",serif;
+    color:var(--brand-deep);
+    font-size:12.5px;
+  }
+  .signs .cap{
+    flex:none;
+    align-self:center;
+    font-size:11px;
+    color:#8b9bad;
+    letter-spacing:.1em;
+  }
+
+  /* ---------- 易错点与页脚 ---------- */
+  .tips{
+    margin:6px 44px 0;
+    padding:18px 22px;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    font-size:12.5px;
+  }
+  .tips h3{
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+    margin-bottom:9px;
+    text-transform:uppercase;
+  }
+  .tips ul{list-style:none;}
+  .tips li{
+    position:relative;
+    padding-left:15px;
+    margin-bottom:6px;
+    color:#40536a;
+  }
+  .tips li::before{
+    content:"";
+    position:absolute;
+    left:0;top:9px;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:#9db3c8;
+  }
+  .tips b{color:var(--brand-deep);}
+  .tips .en{font-family:Georgia,"Times New Roman",serif;}
+  .tips .wrong{color:#b03a2e;}
+  .tips .right{color:var(--ok);}
+  .foot{
+    padding:20px 44px 26px;
+    font-size:11px;
+    color:#9fb0c0;
+    display:flex;
+    justify-content:space-between;
+    letter-spacing:.05em;
+  }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:720px){
+    .cards{grid-template-columns:1fr;}
+    .hero,.howto,.group,.tips,.foot{padding-left:20px;padding-right:20px;}
+    .group-head{flex-wrap:wrap;}
+    .group-head .note{margin-left:0;width:100%;}
+    table{font-size:12px;}
+    .col-pat,.col-use{width:auto;}
+    .foot{flex-direction:column;gap:5px;}
+  }
+
+  /* ---------- 打印 ---------- */
+  @page{size:A4;margin:12mm 10mm;}
+  @media print{
+    body{background:#fff;padding:0;font-size:11.5px;}
+    .sheet{box-shadow:none;border-radius:0;max-width:none;}
+    .hero{padding:20px 22px 16px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .hero::after{display:none;}
+    .hero h1{font-size:21px;}
+    .hero p{font-size:11px;}
+    .howto,.group,.tips,.foot{padding-left:22px;padding-right:22px;}
+    .tips{margin-left:22px;margin-right:22px;}
+    .group{padding-top:14px;}
+    .group-head{break-after:avoid;}
+    table{font-size:10.5px;}
+    thead{display:table-header-group;}
+    tr{break-inside:avoid;}
+    tbody td{padding:5px 8px;}
+    .eg{line-height:1.6;}
+    .cards{grid-template-columns:repeat(3,1fr);}
+    .card,.formula,.tips,.signs{break-inside:avoid;}
+    .group-head .no,.pat,.tagx,.sign,.card,.hot,.cold,.rowh{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="hero">
+    <div class="kicker">CET-4 · Grammar Focus · Word Formation</div>
+    <h1>词的构成<span>构词法考点全解</span></h1>
+    <p>英语构词法 = 派生（词根 + 词缀）+ 合成（词 + 词）+ 转化（词性转换）。本页先给三法总览，再重点拆解四级最高频的派生法（前缀 / 后缀 / 词根），最后落到选词填空、阅读猜词与写作词形转换的考场用法。</p>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>大构词法</span></div>
+      <div class="stat"><b>8</b><span>大讲解板块</span></div>
+      <div class="stat"><b>150+</b><span>高频例词</span></div>
+      <div class="stat"><b>10</b><span>条易错点</span></div>
+    </div>
+  </header>
+
+  <div class="howto">
+    <span class="tag">读法</span>
+    <span>先记一句总纲：<b>前缀改词义、后缀改词性、词根定本义</b>。考频排序为 <b>派生法 &gt; 转化法 &gt; 合成法</b>：第 2–5 节派生法是选词填空与阅读猜词的核心，必须熟背；标 <b>高频</b> 的是四级重点，标 <b>⚠</b> 的是高频坑。</span>
+  </div>
+
+  <!-- 一 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">1</span>
+      <h2>总览：三大构词法</h2>
+      <span class="en">Three Ways of Word Formation</span>
+      <span class="note">四级词法的第一块基石</span>
+    </div>
+    <p class="lead">绝大多数四级词汇都不是孤立的，而是由「<b>词根 / 词缀 / 已有单词</b>」按规律组合或转换而来。掌握构词法，等于把死记硬背的单词变成可以推导的网络。</p>
+    <div class="cards">
+      <div class="card">
+        <span class="c-no">1</span>
+        <h3>派生法 <span class="en">Derivation</span> <span class="hot">高频</span></h3>
+        <p>在词根上加前缀或后缀构成新词。前缀主要改变词义，后缀主要改变词性。</p>
+        <span class="e">happy → unhappy → happiness</span>
+      </div>
+      <div class="card">
+        <span class="c-no">2</span>
+        <h3>转化法 <span class="en">Conversion</span></h3>
+        <p>单词拼写不变，直接由一种词性转为另一种词性，部分词伴随重音变化。</p>
+        <span class="e">water n. 水 → v. 浇水</span>
+      </div>
+      <div class="card">
+        <span class="c-no">3</span>
+        <h3>合成法 <span class="en">Compounding</span></h3>
+        <p>把两个（或以上）词合并成一个新词，词义通常可由各部分推导出。</p>
+        <span class="e">green + house → greenhouse</span>
+      </div>
+    </div>
+    <div class="formula">
+      <div class="lab">一法串记</div>
+      <div class="f">
+        派生 = <em>词根 + 词缀</em>　<span class="zh">un + predict + able → unpredictable 不可预测的</span><br>
+        转化 = <em>换词性不换拼写</em>　<span class="zh">email n. 邮件 → v. 发邮件</span><br>
+        合成 = <em>词 + 词</em>　<span class="zh">dead + line → deadline 截止日期</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 二 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">2</span>
+      <h2>派生法（一）：否定前缀</h2>
+      <span class="en">Negative Prefixes</span>
+      <span class="note">最高频前缀类别</span>
+    </div>
+    <p class="lead">否定前缀把词义反转或表示相反动作，<b>一般不改变词性</b>。阅读选项常利用否定前缀制造「正反颠倒」的干扰项。</p>
+    <table>
+      <thead><tr><th class="col-no">#</th><th class="col-pat">前缀</th><th class="col-use">含义</th><th>例词</th></tr></thead>
+      <tbody>
+        <tr><td class="col-no">1</td><td class="pat">un-</td><td class="col-use">不；相反动作</td><td class="eg"><b>unhappy</b> <span class="zh">不高兴的</span> <i>·</i> <b>unfair</b> <span class="zh">不公平的</span> <i>·</i> <b>undo</b> <span class="zh">撤销</span> <i>·</i> <b>unlock</b> <span class="zh">解锁</span></td></tr>
+        <tr><td class="col-no">2</td><td class="pat">dis-</td><td class="col-use">不；取消；分开</td><td class="eg"><b>disagree</b> <span class="zh">不同意</span> <i>·</i> <b>disappear</b> <span class="zh">消失</span> <i>·</i> <b>dishonest</b> <span class="zh">不诚实的</span></td></tr>
+        <tr><td class="col-no">3</td><td class="pat">in-<span class="opt">（im-/il-/ir-）</span></td><td class="col-use">不、非</td><td class="eg"><b>incorrect</b> <span class="zh">不正确的</span> <i>·</i> <b>invisible</b> <span class="zh">看不见的</span> <i>·</i> <b>informal</b> <span class="zh">非正式的</span></td></tr>
+        <tr><td class="col-no">4</td><td class="pat">non-</td><td class="col-use">非、无</td><td class="eg"><b>nonsense</b> <span class="zh">胡说</span> <i>·</i> <b>nonstop</b> <span class="zh">不停的</span> <i>·</i> <b>nonprofit</b> <span class="zh">非营利的</span></td></tr>
+        <tr><td class="col-no">5</td><td class="pat">mis-</td><td class="col-use">错误地</td><td class="eg"><b>misunderstand</b> <span class="zh">误解</span> <i>·</i> <b>mislead</b> <span class="zh">误导</span> <i>·</i> <b>misuse</b> <span class="zh">误用</span></td></tr>
+      </tbody>
+    </table>
+    <div class="formula alt">
+      <div class="lab">⚠ 拼写同化规则（易考点）：in- 随词根首字母变形</div>
+      <div class="f">
+        <em>im-</em> 用于 b / m / p 前　<span class="zh">impossible 不可能的 · impolite 不礼貌的 · imbalance 不平衡</span><br>
+        <em>il-</em> 用于 l 前　<span class="zh">illegal 非法的 · illogical 不合逻辑的</span><br>
+        <em>ir-</em> 用于 r 前　<span class="zh">irregular 不规则的 · irrelevant 不相关的 · irresponsible 不负责任的</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">3</span>
+      <h2>派生法（二）：其他高频前缀</h2>
+      <span class="en">Other Common Prefixes</span>
+      <span class="note">按语义记忆，成串扩词</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-no">#</th><th class="col-pat">前缀</th><th class="col-use">含义</th><th>例词</th></tr></thead>
+      <tbody>
+        <tr><td class="col-no">1</td><td class="pat">re-</td><td class="col-use">再、重新、回</td><td class="eg"><b>review</b> <span class="zh">复习</span> <i>·</i> <b>recycle</b> <span class="zh">回收利用</span> <i>·</i> <b>rebuild</b> <span class="zh">重建</span></td></tr>
+        <tr><td class="col-no">2</td><td class="pat">pre-</td><td class="col-use">预先、在前</td><td class="eg"><b>preview</b> <span class="zh">预览</span> <i>·</i> <b>predict</b> <span class="zh">预测</span> <i>·</i> <b>precaution</b> <span class="zh">预防措施</span></td></tr>
+        <tr><td class="col-no">3</td><td class="pat">over-</td><td class="col-use">过度；在……之上</td><td class="eg"><b>overwork</b> <span class="zh">过度劳累</span> <i>·</i> <b>overestimate</b> <span class="zh">高估</span> <i>·</i> <b>overcome</b> <span class="zh">克服</span></td></tr>
+        <tr><td class="col-no">4</td><td class="pat">under-</td><td class="col-use">不足；在……之下</td><td class="eg"><b>underestimate</b> <span class="zh">低估</span> <i>·</i> <b>underground</b> <span class="zh">地下的</span> <i>·</i> <b>undergo</b> <span class="zh">经历</span></td></tr>
+        <tr><td class="col-no">5</td><td class="pat">inter-</td><td class="col-use">在……之间；相互</td><td class="eg"><b>international</b> <span class="zh">国际的</span> <i>·</i> <b>interact</b> <span class="zh">互动</span> <i>·</i> <b>interview</b> <span class="zh">面试；采访</span></td></tr>
+        <tr><td class="col-no">6</td><td class="pat">trans-</td><td class="col-use">横跨；转移；变换</td><td class="eg"><b>transport</b> <span class="zh">运输</span> <i>·</i> <b>transform</b> <span class="zh">改变形态</span> <i>·</i> <b>translate</b> <span class="zh">翻译</span></td></tr>
+        <tr><td class="col-no">7</td><td class="pat">sub-</td><td class="col-use">下、次、亚</td><td class="eg"><b>subway</b> <span class="zh">地铁</span> <i>·</i> <b>subtitle</b> <span class="zh">字幕；副标题</span> <i>·</i> <b>subconscious</b> <span class="zh">潜意识的</span></td></tr>
+        <tr><td class="col-no">8</td><td class="pat">ex-</td><td class="col-use">前；向外</td><td class="eg"><b>ex-president</b> <span class="zh">前总统</span> <i>·</i> <b>export</b> <span class="zh">出口</span> <i>·</i> <b>exclude</b> <span class="zh">排除在外</span></td></tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:10px;">与「四级高频前缀速查表」配合使用：速查表按语义归类用于快速查词，本页侧重构词规律与考场应用。</p>
+  </section>
+
+  <!-- 四 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">4</span>
+      <h2>派生法（三）：后缀 —— 词性判断的钥匙</h2>
+      <span class="en">Suffixes &amp; Parts of Speech</span>
+      <span class="note">选词填空必考</span>
+    </div>
+    <p class="lead">后缀最主要的作用是<b>决定词性</b>。选词填空中，给 15 个备选词标注词性的第一依据就是后缀，必须做到「见后缀即知词性」。</p>
+    <table>
+      <thead><tr><th class="col-use">词性</th><th class="col-pat">后缀</th><th>例词</th></tr></thead>
+      <tbody>
+        <tr><td class="rowh" rowspan="6">名词<br>n.</td><td class="pat">-tion / -sion</td><td class="eg"><b>education</b> <span class="zh">教育</span> <i>·</i> <b>decision</b> <span class="zh">决定</span> <i>·</i> <b>conclusion</b> <span class="zh">结论</span></td></tr>
+        <tr><td class="pat">-ment</td><td class="eg"><b>development</b> <span class="zh">发展</span> <i>·</i> <b>movement</b> <span class="zh">运动</span> <i>·</i> <b>argument</b> <span class="zh">争论</span></td></tr>
+        <tr><td class="pat">-ness</td><td class="eg"><b>happiness</b> <span class="zh">幸福</span> <i>·</i> <b>darkness</b> <span class="zh">黑暗</span> <i>·</i> <b>awareness</b> <span class="zh">意识</span></td></tr>
+        <tr><td class="pat">-ity / -ty</td><td class="eg"><b>ability</b> <span class="zh">能力</span> <i>·</i> <b>reality</b> <span class="zh">现实</span> <i>·</i> <b>safety</b> <span class="zh">安全</span></td></tr>
+        <tr><td class="pat">-ance / -ence</td><td class="eg"><b>importance</b> <span class="zh">重要性</span> <i>·</i> <b>confidence</b> <span class="zh">信心</span> <i>·</i> <b>difference</b> <span class="zh">差异</span></td></tr>
+        <tr><td class="pat">-er / -or / -ist / -ian</td><td class="eg"><span class="zh">表人：</span><b>teacher</b> <span class="zh">教师</span> <i>·</i> <b>actor</b> <span class="zh">演员</span> <i>·</i> <b>artist</b> <span class="zh">艺术家</span> <i>·</i> <b>musician</b> <span class="zh">音乐家</span></td></tr>
+        <tr><td class="rowh" rowspan="3">动词<br>v.</td><td class="pat">-ize / -ise</td><td class="eg"><b>realize</b> <span class="zh">实现；意识到</span> <i>·</i> <b>modernize</b> <span class="zh">使现代化</span> <i>·</i> <b>apologize</b> <span class="zh">道歉</span></td></tr>
+        <tr><td class="pat">-ify</td><td class="eg"><b>simplify</b> <span class="zh">简化</span> <i>·</i> <b>identify</b> <span class="zh">识别</span> <i>·</i> <b>satisfy</b> <span class="zh">使满意</span></td></tr>
+        <tr><td class="pat">-en</td><td class="eg"><b>widen</b> <span class="zh">加宽</span> <i>·</i> <b>strengthen</b> <span class="zh">加强</span> <i>·</i> <b>shorten</b> <span class="zh">缩短</span></td></tr>
+        <tr><td class="rowh" rowspan="5">形容词<br>adj.</td><td class="pat">-ful / -less</td><td class="eg"><span class="zh">一对反义：</span><b>careful</b> ↔ <b>careless</b> <span class="zh">仔细的 ↔ 粗心的</span> <i>·</i> <b>useful</b> ↔ <b>useless</b> <span class="zh">有用的 ↔ 无用的</span></td></tr>
+        <tr><td class="pat">-ous</td><td class="eg"><b>dangerous</b> <span class="zh">危险的</span> <i>·</i> <b>various</b> <span class="zh">各种各样的</span> <i>·</i> <b>nervous</b> <span class="zh">紧张的</span></td></tr>
+        <tr><td class="pat">-ive</td><td class="eg"><b>active</b> <span class="zh">积极的</span> <i>·</i> <b>effective</b> <span class="zh">有效的</span> <i>·</i> <b>creative</b> <span class="zh">有创造力的</span></td></tr>
+        <tr><td class="pat">-able / -ible</td><td class="eg"><b>comfortable</b> <span class="zh">舒适的</span> <i>·</i> <b>responsible</b> <span class="zh">负责的</span> <i>·</i> <b>possible</b> <span class="zh">可能的</span></td></tr>
+        <tr><td class="pat">-al / -ic</td><td class="eg"><b>cultural</b> <span class="zh">文化的</span> <i>·</i> <b>natural</b> <span class="zh">自然的</span> <i>·</i> <b>economic</b> <span class="zh">经济的</span> <i>·</i> <b>scientific</b> <span class="zh">科学的</span></td></tr>
+        <tr><td class="rowh">副词<br>adv.</td><td class="pat">-ly</td><td class="eg"><b>quickly</b> <span class="zh">快速地</span> <i>·</i> <b>extremely</b> <span class="zh">极其</span> <i>·</i> <b>frequently</b> <span class="zh">频繁地</span></td></tr>
+      </tbody>
+    </table>
+    <div class="formula alt">
+      <div class="lab">⚠ 高频陷阱：-ly 加在名词后构成的是形容词，不是副词</div>
+      <div class="f">
+        <em>friendly</em> <span class="zh">友好的</span>　<em>lively</em> <span class="zh">活泼的</span>　<em>lovely</em> <span class="zh">可爱的</span>　<em>costly</em> <span class="zh">昂贵的</span>　<em>deadly</em> <span class="zh">致命的</span><br>
+        <span class="zh">这些词修饰名词、作表语，不能当副词修饰动词；「友好地」要说 in a friendly way。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 五 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">5</span>
+      <h2>派生法（四）：四级高频词根</h2>
+      <span class="en">High-frequency Roots</span>
+      <span class="note">阅读猜生词的底牌</span>
+    </div>
+    <p class="lead">词根承载单词的<b>核心含义</b>。同一个词根加上不同词缀，就派生出一整串「同根词」，记一根可带一串。</p>
+    <table>
+      <thead><tr><th class="col-no">#</th><th class="col-pat">词根</th><th class="col-use">含义</th><th>派生词</th></tr></thead>
+      <tbody>
+        <tr><td class="col-no">1</td><td class="pat">spect / spic</td><td class="col-use">看</td><td class="eg"><b>inspect</b> <span class="zh">检查</span> <i>·</i> <b>respect</b> <span class="zh">尊重</span> <i>·</i> <b>prospect</b> <span class="zh">前景</span> <i>·</i> <b>suspicious</b> <span class="zh">怀疑的</span></td></tr>
+        <tr><td class="col-no">2</td><td class="pat">port</td><td class="col-use">拿、运</td><td class="eg"><b>transport</b> <span class="zh">运输</span> <i>·</i> <b>import</b> <span class="zh">进口</span> <i>·</i> <b>export</b> <span class="zh">出口</span> <i>·</i> <b>support</b> <span class="zh">支持</span></td></tr>
+        <tr><td class="col-no">3</td><td class="pat">dict / dic</td><td class="col-use">说</td><td class="eg"><b>predict</b> <span class="zh">预测</span> <i>·</i> <b>dictate</b> <span class="zh">口述；命令</span> <i>·</i> <b>contradict</b> <span class="zh">反驳</span></td></tr>
+        <tr><td class="col-no">4</td><td class="pat">vis / vid</td><td class="col-use">看</td><td class="eg"><b>visible</b> <span class="zh">可见的</span> <i>·</i> <b>vision</b> <span class="zh">视力；愿景</span> <i>·</i> <b>revise</b> <span class="zh">修订；复习</span> <i>·</i> <b>evidence</b> <span class="zh">证据</span></td></tr>
+        <tr><td class="col-no">5</td><td class="pat">duc / duct</td><td class="col-use">引导</td><td class="eg"><b>introduce</b> <span class="zh">介绍；引入</span> <i>·</i> <b>produce</b> <span class="zh">生产</span> <i>·</i> <b>conduct</b> <span class="zh">实施；引导</span> <i>·</i> <b>educate</b> <span class="zh">教育</span></td></tr>
+        <tr><td class="col-no">6</td><td class="pat">scrib / script</td><td class="col-use">写</td><td class="eg"><b>describe</b> <span class="zh">描述</span> <i>·</i> <b>prescribe</b> <span class="zh">开处方；规定</span> <i>·</i> <b>manuscript</b> <span class="zh">手稿</span></td></tr>
+        <tr><td class="col-no">7</td><td class="pat">ject</td><td class="col-use">投掷</td><td class="eg"><b>project</b> <span class="zh">项目；投射</span> <i>·</i> <b>reject</b> <span class="zh">拒绝</span> <i>·</i> <b>inject</b> <span class="zh">注射</span> <i>·</i> <b>subject</b> <span class="zh">主题；使服从</span></td></tr>
+        <tr><td class="col-no">8</td><td class="pat">form</td><td class="col-use">形状、形成</td><td class="eg"><b>reform</b> <span class="zh">改革</span> <i>·</i> <b>transform</b> <span class="zh">改变</span> <i>·</i> <b>perform</b> <span class="zh">执行；表演</span> <i>·</i> <b>formal</b> <span class="zh">正式的</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 六 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">6</span>
+      <h2>转化法：拼写不变，词性改变</h2>
+      <span class="en">Conversion</span>
+      <span class="note">听力 / 阅读常考重音变化</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">转化方向</th><th>例词</th></tr></thead>
+      <tbody>
+        <tr><td class="rowh">名词 → 动词</td><td class="eg"><b>water</b> <span class="zh">水 → 浇水</span> <i>·</i> <b>email</b> <span class="zh">邮件 → 发邮件</span> <i>·</i> <b>text</b> <span class="zh">文本 → 发短信</span></td></tr>
+        <tr><td class="rowh">动词 → 名词</td><td class="eg"><b>look</b> <span class="zh">看 → have a look 看一看</span> <i>·</i> <b>try</b> <span class="zh">尝试 → have a try</span> <i>·</i> <b>increase</b> <span class="zh">增加 → 增长（量）</span></td></tr>
+        <tr><td class="rowh">形容词 → 动词</td><td class="eg"><b>empty</b> <span class="zh">空的 → 倒空</span> <i>·</i> <b>clean</b> <span class="zh">干净的 → 打扫</span> <i>·</i> <b>slow</b> <span class="zh">慢的 → 放慢</span></td></tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:12px;">四级听力与阅读常考一组「<b>名动同形、重音不同</b>」的词：<b>名词重音在前，动词重音在后</b>。听力中凭重音即可判断词性。</p>
+    <table>
+      <thead><tr><th class="col-pat">单词</th><th>名词（前重音）</th><th>动词（后重音）</th></tr></thead>
+      <tbody>
+        <tr><td class="pat">record</td><td class="eg"><b>/ˈrekɔːd/</b> <span class="zh">记录；唱片</span></td><td class="eg"><b>/rɪˈkɔːd/</b> <span class="zh">录制；记录</span></td></tr>
+        <tr><td class="pat">present</td><td class="eg"><b>/ˈpreznt/</b> <span class="zh">礼物</span></td><td class="eg"><b>/prɪˈzent/</b> <span class="zh">呈现；赠送</span></td></tr>
+        <tr><td class="pat">conduct</td><td class="eg"><b>/ˈkɒndʌkt/</b> <span class="zh">行为</span></td><td class="eg"><b>/kənˈdʌkt/</b> <span class="zh">实施；指挥</span></td></tr>
+        <tr><td class="pat">increase</td><td class="eg"><b>/ˈɪŋkriːs/</b> <span class="zh">增长</span></td><td class="eg"><b>/ɪnˈkriːs/</b> <span class="zh">增加</span></td></tr>
+        <tr><td class="pat">permit</td><td class="eg"><b>/ˈpɜːmɪt/</b> <span class="zh">许可证</span></td><td class="eg"><b>/pəˈmɪt/</b> <span class="zh">允许</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 七 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">7</span>
+      <h2>合成法：两个词合成一个词</h2>
+      <span class="en">Compounding</span>
+      <span class="note">拆开即可理解</span>
+    </div>
+    <table>
+      <thead><tr><th class="col-use">类别</th><th>例词</th></tr></thead>
+      <tbody>
+        <tr><td class="rowh">合成名词</td><td class="eg"><b>greenhouse</b> <span class="zh">温室</span> <i>·</i> <b>deadline</b> <span class="zh">截止日期</span> <i>·</i> <b>breakthrough</b> <span class="zh">突破</span> <i>·</i> <b>well-being</b> <span class="zh">幸福</span></td></tr>
+        <tr><td class="rowh">合成形容词</td><td class="eg"><b>well-known</b> <span class="zh">著名的</span> <i>·</i> <b>man-made</b> <span class="zh">人造的</span> <i>·</i> <b>high-tech</b> <span class="zh">高科技的</span> <i>·</i> <b>part-time</b> <span class="zh">兼职的</span></td></tr>
+        <tr><td class="rowh">合成动词</td><td class="eg"><b>overcome</b> <span class="zh">克服</span> <i>·</i> <b>undergo</b> <span class="zh">经历</span> <i>·</i> <b>download</b> <span class="zh">下载</span></td></tr>
+      </tbody>
+    </table>
+    <div class="formula">
+      <div class="lab">阅读中遇到合成词：拆开推导</div>
+      <div class="f">
+        deadline = <em>dead</em> <span class="zh">死</span> + <em>line</em> <span class="zh">线</span> → <span class="zh">「死线」→ 截止日期</span><br>
+        breakthrough = <em>break</em> <span class="zh">打破</span> + <em>through</em> <span class="zh">穿过</span> → <span class="zh">「破壁而过」→ 突破</span>
+      </div>
+    </div>
+    <div class="formula alt">
+      <div class="lab">⚠ 数词合成形容词作定语：名词一律用单数，词间加连字符</div>
+      <div class="f">
+        a <em>ten-year-old</em> boy <span class="zh">一个十岁的男孩</span>　✗ <span class="zh">ten-years-old</span><br>
+        a <em>five-minute</em> walk <span class="zh">五分钟的步行路程</span>　<span class="zh">对比：The boy is ten years old.（作表语，无连字符，year 用复数）</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 八 -->
+  <section class="group">
+    <div class="group-head">
+      <span class="no">8</span>
+      <h2>考场实战：构词法三大用途</h2>
+      <span class="en">Exam Applications</span>
+      <span class="note">选词填空 · 阅读 · 写作</span>
+    </div>
+    <p class="lead"><b>用途一：选词填空 —— 后缀定词性，两步走。</b>第一步通读选项，按后缀给 15 个词标注词性（-tion→n.，-ive→adj.，-ize→v.……）；第二步看空格位置，确定所需词性再筛选。</p>
+    <table>
+      <thead><tr><th>空格位置信号</th><th class="col-use">所需词性</th><th>示例</th></tr></thead>
+      <tbody>
+        <tr><td class="eg">冠词 / 形容词后：a ___、the ___、effective ___</td><td class="col-use">名词</td><td class="eg">a great <b>achievement</b></td></tr>
+        <tr><td class="eg">主语后、宾语前；情态动词后：can ___、should ___</td><td class="col-use">动词</td><td class="eg">can <b>improve</b></td></tr>
+        <tr><td class="eg">系动词后：be / become / feel ___；名词前作定语</td><td class="col-use">形容词</td><td class="eg">is <b>essential</b></td></tr>
+        <tr><td class="eg">修饰动词 / 形容词 / 整句，常可挪动位置</td><td class="col-use">副词</td><td class="eg">___<b>,</b> it works. → <b>Fortunately</b></td></tr>
+      </tbody>
+    </table>
+    <div class="formula">
+      <div class="lab">用途二：阅读理解 —— 拆词猜义</div>
+      <div class="f">
+        <em>unpredictable</em> = un<span class="zh">（不）</span> + pre<span class="zh">（预先）</span> + dict<span class="zh">（说）</span> + able<span class="zh">（能……的）</span><br>
+        → <span class="zh">「不能预先说出的」→ 不可预测的。即使没见过这个词，也能推出大意。</span>
+      </div>
+    </div>
+    <div class="formula">
+      <div class="lab">用途三：写作翻译 —— 词形准确转换</div>
+      <div class="f">
+        <em>succeed</em> <span class="zh">v. 成功</span> → <em>success</em> <span class="zh">n.</span> → <em>successful</em> <span class="zh">adj.</span> → <em>successfully</em> <span class="zh">adv.</span><br>
+        <span class="zh">「取得成功」= achieve </span>success<span class="zh">（名词作宾语），✗ achieve successful（形容词不能作宾语）。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 易错点 -->
+  <div class="tips">
+    <h3>易错点清单 · Top 10</h3>
+    <ul>
+      <li>总纲：<b>前缀改词义、后缀改词性</b>是一般规律；<span class="en">en-</span> 是常见例外，加在名词 / 形容词前构成动词：<span class="en">enable 使能够 · enlarge 扩大 · enrich 丰富</span>。</li>
+      <li>否定前缀不能随意互换：<span class="wrong">✗ inhappy</span> <span class="right">✓ unhappy</span>；用 in- 的变体时看词根首字母选 <span class="en">im- / il- / ir-</span>。</li>
+      <li><span class="en">friendly / lively / lovely / costly / deadly</span> 是<b>形容词</b>，不能当副词修饰动词。</li>
+      <li>同根形容词辨析：<span class="en">economic</span> 经济的 ≠ <span class="en">economical</span> 节俭的；<span class="en">historic</span> 有历史意义的 ≠ <span class="en">historical</span> 历史上的。</li>
+      <li><span class="en">considerate</span> 体贴的 ≠ <span class="en">considerable</span> 相当大的，写作中极易混用。</li>
+      <li>数词合成形容词作定语，名词用<b>单数</b>并加连字符：<span class="wrong">✗ a ten-years-old boy</span> <span class="right">✓ a ten-year-old boy</span>。</li>
+      <li>名动同形词靠<b>重音位置</b>判词性：<span class="en">REcord</span> 是名词，<span class="en">reCORD</span> 是动词，听力中不要听错。</li>
+      <li>词性转换要配套：<span class="wrong">✗ achieve successful</span> <span class="right">✓ achieve success</span>；及物动词后接名词作宾语。</li>
+      <li>派生时拼写可能变化：<span class="en">happy → happiness</span>（y→i），<span class="en">true → truly</span>（去 e），不要机械叠加。</li>
+      <li>合成词词义多为「各部分相加」但也有引申：<span class="en">deadline</span> 不是「死亡的线」，而是「截止日期」，猜义后须回原文验证。</li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    <span>CET-4 WORD FORMATION · 派生 / 转化 / 合成</span>
+    <span>个人学习资料 · 仅供学习交流</span>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年6月四级选择题答案速查</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --muted:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+    --tint:#f5f8fc;
+    --ok:#2f7a54;
+    --bad:#c0392b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;
+    color:var(--ink);
+    line-height:1.65;
+    padding:28px 16px 56px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:980px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);
+    overflow:hidden;
+  }
+  /* ---------- 页眉 ---------- */
+  .hero{
+    padding:36px 44px 30px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"KEY";
+    position:absolute;
+    right:16px;
+    top:-34px;
+    font-family:Georgia,serif;
+    font-size:168px;
+    font-weight:700;
+    letter-spacing:-6px;
+    color:rgba(255,255,255,.06);
+    line-height:1;
+  }
+  .kicker{
+    font-size:11px;
+    letter-spacing:.3em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,.7);
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:29px;
+    font-weight:700;
+    letter-spacing:.5px;
+    margin-bottom:10px;
+    position:relative;
+  }
+  .hero p{
+    font-size:14px;
+    color:rgba(255,255,255,.82);
+    max-width:640px;
+    position:relative;
+  }
+  .hero .tags{
+    margin-top:16px;
+    display:flex;
+    gap:9px;
+    flex-wrap:wrap;
+    position:relative;
+  }
+  .tag{
+    font-size:12px;
+    padding:4px 11px;
+    border-radius:999px;
+    background:rgba(255,255,255,.13);
+    border:1px solid rgba(255,255,255,.22);
+    color:rgba(255,255,255,.92);
+  }
+  /* ---------- 工具栏 ---------- */
+  .toolbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+    flex-wrap:wrap;
+    padding:14px 44px;
+    background:var(--tint);
+    border-bottom:1px solid var(--line);
+    font-size:13px;
+    color:var(--muted);
+  }
+  .toolbar b{color:var(--brand);}
+  .toolbar button{
+    font:inherit;
+    font-size:13px;
+    padding:7px 15px;
+    border-radius:8px;
+    border:1px solid var(--line);
+    background:#fff;
+    color:var(--brand);
+    cursor:pointer;
+    transition:background .15s,border-color .15s;
+  }
+  .toolbar button:hover{background:#eef4fa;border-color:#b9cbdd;}
+  /* ---------- 主体 ---------- */
+  .body{padding:26px 44px 46px;}
+  .paper{
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:22px 24px 24px;
+    margin-bottom:26px;
+    background:#fff;
+  }
+  .paper:last-child{margin-bottom:0;}
+  .paper-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    flex-wrap:wrap;
+    padding-bottom:12px;
+    border-bottom:2px solid var(--line);
+    margin-bottom:18px;
+  }
+  .set-no{
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.12em;
+    color:#fff;
+    background:var(--accent);
+    padding:3px 10px;
+    border-radius:5px;
+  }
+  .paper-head h2{
+    font-size:19px;
+    color:var(--brand);
+    font-weight:700;
+  }
+  .paper-head .hint{
+    margin-left:auto;
+    font-size:12.5px;
+    color:var(--muted);
+  }
+  .block{margin-bottom:20px;}
+  .block:last-child{margin-bottom:0;}
+  .block h3{
+    font-size:14.5px;
+    color:var(--brand);
+    margin-bottom:10px;
+    display:flex;
+    align-items:baseline;
+    gap:9px;
+  }
+  .block h3 .range{
+    font-size:12px;
+    font-weight:400;
+    color:var(--muted);
+    font-family:Georgia,serif;
+  }
+  .block h3 .same{
+    font-size:11.5px;
+    font-weight:400;
+    color:var(--ok);
+    background:#eef8f2;
+    border:1px solid #cfe8da;
+    border-radius:999px;
+    padding:1px 9px;
+    margin-left:auto;
+  }
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(66px,1fr));
+    gap:8px;
+  }
+  .ans{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:7px;
+    padding:8px 6px;
+    border:1px solid var(--line);
+    border-radius:8px;
+    background:#fff;
+    cursor:pointer;
+    font:inherit;
+    transition:background .12s,border-color .12s,transform .12s;
+    -webkit-user-select:none;
+    user-select:none;
+  }
+  .ans:hover{background:var(--tint);border-color:#b9cbdd;}
+  .ans:active{transform:scale(.96);}
+  .ans .q{
+    font-size:11.5px;
+    color:var(--muted);
+    font-family:Georgia,serif;
+    min-width:19px;
+    text-align:right;
+  }
+  .ans .a{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:21px;
+    font-weight:700;
+    line-height:1;
+    color:var(--brand);
+  }
+  .ans.wrong{
+    background:#fdf1ee;
+    border-color:#e7b3a5;
+  }
+  .ans.wrong .q{color:#b98577;}
+  .ans.wrong .a{color:var(--bad);text-decoration:line-through;}
+  /* ---------- 页脚 ---------- */
+  .foot{
+    padding:18px 44px 26px;
+    border-top:1px solid var(--line);
+    font-size:12.5px;
+    color:var(--muted);
+    text-align:center;
+    line-height:1.9;
+  }
+  .foot b{color:var(--brand);font-weight:600;}
+  /* ---------- 打印 ---------- */
+  @page{size:A4;margin:12mm;}
+  @media print{
+    body{background:#fff;padding:0;font-size:12px;}
+    .sheet{box-shadow:none;border-radius:0;max-width:100%;}
+    .hero{padding:18px 0 14px;background:#fff;color:var(--ink);border-bottom:2px solid var(--brand);}
+    .hero::after{display:none;}
+    .kicker{color:var(--muted);}
+    .hero p{color:var(--muted);}
+    .hero .tags{display:none;}
+    .tag{color:var(--ink);border-color:var(--line);background:var(--tint);}
+    .toolbar{display:none;}
+    .body{padding:10px 0 0;}
+    .paper{border:none;border-radius:0;padding:0 0 10px;margin-bottom:12px;page-break-inside:avoid;}
+    .paper + .paper{page-break-before:always;}
+    .ans{background:#fff !important;border-color:#c9d4e0;}
+    .ans.wrong{background:#fff !important;}
+    .ans.wrong .a{color:var(--brand);text-decoration:none;}
+    .foot{border-top:1px solid var(--line);}
+  }
+  @media (max-width:640px){
+    .hero,.toolbar,.body,.foot{padding-left:20px;padding-right:20px;}
+    .hero h1{font-size:23px;}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(58px,1fr));}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="hero">
+    <div class="kicker">CET-4 · 2026 年 6 月</div>
+    <h1>2026 年 6 月四级选择题答案速查</h1>
+    <p>只保留客观题答案：听力 1–25、选词填空 26–35、长篇阅读 36–45、仔细阅读 46–55。作文与翻译不含在内。点击任一答案即可标记错题，便于复盘。</p>
+    <div class="tags">
+      <span class="tag">共 3 套</span>
+      <span class="tag">165 个答案</span>
+      <span class="tag">第 3 套听力与第 1 套相同</span>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <span>对答案时可点击方块标记错题；<b>标记仅保存在当前页面</b>，刷新后清空。</span>
+    <button type="button" id="clearBtn">清除错题标记</button>
+  </div>
+
+  <main class="body">
+
+    <!-- ================= 第 1 套 ================= -->
+    <section class="paper">
+      <div class="paper-head">
+        <span class="set-no">第 1 套</span>
+        <h2>2026 年 6 月 · 第 1 套</h2>
+        <span class="hint">听力 + 阅读 · 55 题</span>
+      </div>
+
+      <div class="block">
+        <h3>听力理解 <span class="range">1–25</span></h3>
+        <div class="grid">
+          <button class="ans" type="button"><span class="q">1</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">2</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">3</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">4</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">5</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">6</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">7</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">8</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">9</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">10</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">11</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">12</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">13</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">14</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">15</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">16</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">17</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">18</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">19</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">20</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">21</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">22</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">23</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">24</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">25</span><span class="a">D</span></button>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>选词填空 <span class="range">26–35</span></h3>
+        <div class="grid">
+          <button class="ans" type="button"><span class="q">26</span><span class="a">N</span></button>
+          <button class="ans" type="button"><span class="q">27</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">28</span><span class="a">I</span></button>
+          <button class="ans" type="button"><span class="q">29</span><span class="a">K</span></button>
+          <button class="ans" type="button"><span class="q">30</span><span class="a">F</span></button>
+          <button class="ans" type="button"><span class="q">31</span><span class="a">O</span></button>
+          <button class="ans" type="button"><span class="q">32</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">33</span><span class="a">G</span></button>
+          <button class="ans" type="button"><span class="q">34</span><span class="a">J</span></button>
+          <button class="ans" type="button"><span class="q">35</span><span class="a">D</span></button>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>长篇阅读（信息匹配） <span class="range">36–45</span></h3>
+        <div class="grid">
+          <button class="ans" type="button"><span class="q">36</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">37</span><span class="a">I</span></button>
+          <button class="ans" type="button"><span class="q">38</span><span class="a">E</span></button>
+          <button class="ans" type="button"><span class="q">39</span><span class="a">L</span></button>
+          <button class="ans" type="button"><span class="q">40</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">41</span><span class="a">F</span></button>
+          <button class="ans" type="button"><span class="q">42</span><span class="a">J</span></button>
+          <button class="ans" type="button"><span class="q">43</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">44</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">45</span><span class="a">G</span></button>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>仔细阅读 <span class="range">46–55</span></h3>
+        <div class="grid">
+          <button class="ans" type="button"><span class="q">46</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">47</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">48</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">49</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">50</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">51</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">52</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">53</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">54</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">55</span><span class="a">D</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 第 2 套 ================= -->
+    <section class="paper">
+      <div class="paper-head">
+        <span class="set-no">第 2 套</span>
+        <h2>2026 年 6 月 · 第 2 套</h2>
+        <span class="hint">听力 + 阅读 · 55 题</span>
+      </div>
+
+      <div class="block">
+        <h3>听力理解 <span class="range">1–25</span></h3>
+        <div class="grid">
+          <button class="ans" type="button"><span class="q">1</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">2</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">3</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">4</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">5</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">6</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">7</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">8</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">9</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">10</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">11</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">12</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">13</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">14</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">15</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">16</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">17</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">18</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">19</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">20</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">21</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">22</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">23</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">24</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">25</span><span class="a">D</span></button>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>选词填空 <span class="range">26–35</span></h3>
+        <div class="grid">
+          <button class="ans" type="button"><span class="q">26</span><span class="a">N</span></button>
+          <button class="ans" type="button"><span class="q">27</span><span class="a">I</span></button>
+          <button class="ans" type="button"><span class="q">28</span><span class="a">L</span></button>
+          <button class="ans" type="button"><span class="q">29</span><span class="a">G</span></button>
+          <button class="ans" type="button"><span class="q">30</span><span class="a">F</span></button>
+          <button class="ans" type="button"><span class="q">31</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">32</span><span class="a">J</span></button>
+          <button class="ans" type="button"><span class="q">33</span><span class="a">M</span></button>
+          <button class="ans" type="button"><span class="q">34</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">35</span><span class="a">C</span></button>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>长篇阅读（信息匹配） <span class="range">36–45</span></h3>
+        <div class="grid">
+          <button class="ans" type="button"><span class="q">36</span><span class="a">F</span></button>
+          <button class="ans" type="button"><span class="q">37</span><span class="a">L</span></button>
+          <button class="ans" type="button"><span class="q">38</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">39</span><span class="a">H</span></button>
+          <button class="ans" type="button"><span class="q">40</span><span class="a">O</span></button>
+          <button class="ans" type="button"><span class="q">41</span><span class="a">E</span></button>
+          <button class="ans" type="button"><span class="q">42</span><span class="a">K</span></button>
+          <button class="ans" type="button"><span class="q">43</span><span class="a">M</span></button>
+          <button class="ans" type="button"><span class="q">44</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">45</span><span class="a">I</span></button>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>仔细阅读 <span class="range">46–55</span></h3>
+        <div class="grid">
+          <button class="ans" type="button"><span class="q">46</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">47</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">48</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">49</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">50</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">51</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">52</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">53</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">54</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">55</span><span class="a">D</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 第 3 套 ================= -->
+    <section class="paper">
+      <div class="paper-head">
+        <span class="set-no">第 3 套</span>
+        <h2>2026 年 6 月 · 第 3 套</h2>
+        <span class="hint">听力与前套共用 · 阅读 30 题</span>
+      </div>
+
+      <div class="block">
+        <h3>听力理解 <span class="range">1–25</span><span class="same">与第 1 套相同</span></h3>
+        <div class="grid">
+          <button class="ans" type="button"><span class="q">1</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">2</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">3</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">4</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">5</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">6</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">7</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">8</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">9</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">10</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">11</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">12</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">13</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">14</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">15</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">16</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">17</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">18</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">19</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">20</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">21</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">22</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">23</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">24</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">25</span><span class="a">D</span></button>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>选词填空 <span class="range">26–35</span></h3>
+        <div class="grid">
+          <button class="ans" type="button"><span class="q">26</span><span class="a">I</span></button>
+          <button class="ans" type="button"><span class="q">27</span><span class="a">L</span></button>
+          <button class="ans" type="button"><span class="q">28</span><span class="a">F</span></button>
+          <button class="ans" type="button"><span class="q">29</span><span class="a">N</span></button>
+          <button class="ans" type="button"><span class="q">30</span><span class="a">G</span></button>
+          <button class="ans" type="button"><span class="q">31</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">32</span><span class="a">O</span></button>
+          <button class="ans" type="button"><span class="q">33</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">34</span><span class="a">J</span></button>
+          <button class="ans" type="button"><span class="q">35</span><span class="a">M</span></button>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>长篇阅读（信息匹配） <span class="range">36–45</span></h3>
+        <div class="grid">
+          <button class="ans" type="button"><span class="q">36</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">37</span><span class="a">J</span></button>
+          <button class="ans" type="button"><span class="q">38</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">39</span><span class="a">E</span></button>
+          <button class="ans" type="button"><span class="q">40</span><span class="a">G</span></button>
+          <button class="ans" type="button"><span class="q">41</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">42</span><span class="a">K</span></button>
+          <button class="ans" type="button"><span class="q">43</span><span class="a">F</span></button>
+          <button class="ans" type="button"><span class="q">44</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">45</span><span class="a">H</span></button>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>仔细阅读 <span class="range">46–55</span></h3>
+        <div class="grid">
+          <button class="ans" type="button"><span class="q">46</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">47</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">48</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">49</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">50</span><span class="a">A</span></button>
+          <button class="ans" type="button"><span class="q">51</span><span class="a">C</span></button>
+          <button class="ans" type="button"><span class="q">52</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">53</span><span class="a">D</span></button>
+          <button class="ans" type="button"><span class="q">54</span><span class="a">B</span></button>
+          <button class="ans" type="button"><span class="q">55</span><span class="a">A</span></button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <b>2026 年 6 月英语四级 · 选择题答案速查</b><br>
+    答案依据真题解析逐题整理，仅供个人学习交流使用。
+  </footer>
+
+</div>
+
+<script>
+  (function () {
+    document.querySelectorAll('.ans').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        btn.classList.toggle('wrong');
+      });
+    });
+
+    var clearBtn = document.getElementById('clearBtn');
+    clearBtn.addEventListener('click', function () {
+      document.querySelectorAll('.ans.wrong').forEach(function (btn) {
+        btn.classList.remove('wrong');
+      });
+    });
+  })();
+</script>
+</body>
+</html>
